@@ -5,7 +5,7 @@ Robocze notatki do gry. Pełna wizja gry powstanie później.
 ## Klimat
 
 - Styl pulpowy, ale z mechaniką twardej science fiction.
-- Plansza: [Hayabusa](https://github.com/bsulkowski/inner-solar-system-board) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/inner-solar-system-board/blob/main/docs/ideas_pl.md).
+- Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Nazwa
 
@@ -17,5 +17,5 @@ Robocze notatki do gry. Pełna wizja gry powstanie później.
 
 ## Statki
 
-- **Prom kosmiczny klasy Ceres** (*Ceres-class shuttle*) – główny statek, lata z Ziemi do pasa planetoid. „Klasa Ceres” ma sugerować, że chodzi o coś większego. Pionek: [statek transportowy](https://github.com/bsulkowski/inner-solar-system-board/tree/main/models) z repo planszy.
+- **Prom kosmiczny klasy Ceres** (*Ceres-class shuttle*) – główny statek, lata z Ziemi do pasa planetoid. „Klasa Ceres” ma sugerować, że chodzi o coś większego. Pionek: [statek transportowy](https://github.com/bsulkowski/hayabusa/tree/main/models) z repo planszy.
 - Pojazdy schodzące na powierzchnię to **lądowniki** (*landers*) – tak jak w opisie planszy.
