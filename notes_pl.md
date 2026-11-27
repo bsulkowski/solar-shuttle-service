@@ -5,7 +5,7 @@ Robocze notatki do gry. Pełna wizja gry powstanie później.
 ## Klimat
 
 - Styl pulpowy, ale z mechaniką twardej science fiction.
-- Plansza: [Synodic Board](https://github.com/bsulkowski/inner-solar-system-board) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/inner-solar-system-board/blob/main/docs/ideas_pl.md).
+- Plansza: [Hayabusa](https://github.com/bsulkowski/inner-solar-system-board) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/inner-solar-system-board/blob/main/docs/ideas_pl.md).
 
 ## Nazwa
 
