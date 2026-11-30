@@ -1,11 +1,20 @@
 # S³: Solar Shuttle Service – notatki
 
-Robocze notatki do gry. Pełna wizja gry powstanie później.
+Robocze notatki do gry.
 
 ## Klimat
 
 - Styl pulpowy, ale z mechaniką twardej science fiction.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
+
+## Świat gry
+
+- „S³: Solar Shuttle Service” to nazwa gry, ale zarazem nazwa mega-korporacji (exo-korporacji?), która ma monopol na transport do pasa planetoid i z powrotem.
+- Koszty i zależności czasowe takich lotów są dosłownie astronomiczne, więc potrzeby jednostek są podporządkowane ekonomii lotów:
+  - nie ma lotów indywidualnych, a nawet celów podróży,
+  - specjalista albo zespół, który zgłosi się do programu lotów na pas planetoid, zostaje zaokrętowany na najbliższy prom i dostarczony na pierwszą (według kolejki) pasującą planetoidę; taka podróż może zająć do kilku lat,
+  - podobnie przy powrotach na Ziemię – czas oczekiwania i podróży nie jest z góry określony.
+- Korporacja nie narzuca sztywnego grafiku lotów. Zamiast tego stosuje system zachęt dla promów, który gwarantuje, że każdego pasażera i każdą placówkę w pasie planetoid w końcu opłaca się obsłużyć.
 
 ## Nazwa
 
@@ -19,3 +28,56 @@ Robocze notatki do gry. Pełna wizja gry powstanie później.
 
 - **Prom kosmiczny klasy Ceres** (*Ceres-class shuttle*) – główny statek, lata z Ziemi do pasa planetoid. „Klasa Ceres” ma sugerować, że chodzi o coś większego. Pionek: [statek transportowy](https://github.com/bsulkowski/hayabusa/tree/main/models) z repo planszy.
 - Pojazdy schodzące na powierzchnię to **lądowniki** (*landers*) – tak jak w opisie planszy.
+
+## Mechanika
+
+### Gracze i promy
+
+- 2–5 graczy.
+- Każdy gracz jest kapitanem jednego promu, który zaczyna przy ziemskiej stacji kosmicznej.
+- Promy latają według [modelu referencyjnego](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#model-referencyjny) planszy Hayabusa.
+
+### Paliwo
+
+- Zbiornik: 20 jednostek (jednostka to 5% pełnego zbiornika).
+- Tankowanie przy Ziemi: do pełna, za darmo.
+- Awaryjne tankowanie w pasie planetoid: 2 jednostki za pełną turę dokowania.
+- Dodatkowe przepisy lotów:
+  - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
+  - bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach (chyba że przy stacji kosmicznej).
+
+### Kolejność tur
+
+- Gracz z żetonem **Mistrza Sfer** (Mistrza Orbit?) wykonuje turę neutralną, po czym przekazuje żeton graczowi po lewej. Ten wykonuje swoją turę, a po nim kolejni gracze.
+- W każdej rundzie rola Mistrza Sfer przechodzi więc na kolejnego gracza, a Mistrz jest zarazem ostatnim graczem wykonującym turę w rundzie.
+
+### Placówki i zarobki
+
+- Gracze zarabiają solarne kredyty za obsługę placówek w pasie planetoid. Ładunek statku nie jest śledzony.
+- Na początku gry losuje się placówki do odwiedzenia (6 × liczba graczy) i oznacza je pionkami na planszy. Po obsłużeniu placówki losuje się kolejną, tak żeby liczba placówek była stała przez całą grę.
+- Każda placówka ma stawkę, wypłacaną graczowi, który ją odwiedzi.
+- Gra nie śledzi, kiedy statek wróci z placówki na Ziemię – przy ograniczonym paliwie wiadomo, że prędzej czy później to nastąpi.
+
+### Stawki
+
+- Stawki idą według [HSN](https://github.com/bsulkowski/human-scale-numbers), od 10 w górę (12,5 zaokrąglone do 13).
+- Placówki z początku gry: po 1/3 ze stawkami 10, 13 i 16.
+- Placówki losowane w trakcie gry dostają najniższą stawkę, 10.
+- Wzrost stawek:
+  - co rundę – placówki w 2 sektorach najbliższych Ziemi o 1 poziom HSN,
+  - co 6 rund – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
+  - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek wszystkich placówek.
+- Stawki oznacza się kolorami pionków:
+
+| Oznaczenie | Stawka |
+|------------|--------|
+| biały pionek | 10 |
+| żółty pionek | 13 |
+| pomarańczowy pionek | 16 |
+| pionek + czerwony pierścień | ×2 |
+| pionek + fioletowy pierścień | ×4 |
+| pionek + czarny pierścień | ×8 |
+
+### Śledzenie
+
+- Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
