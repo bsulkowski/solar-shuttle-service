@@ -68,6 +68,7 @@ Robocze notatki do gry.
 - W dłuższym czasie daje to:
   - co 6 rund – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
+- Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Stawki oznacza się kolorami pionków:
 
 | Oznaczenie | Stawka |
