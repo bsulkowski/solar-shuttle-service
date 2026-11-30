@@ -20,7 +20,7 @@ Robocze notatki do gry.
   - podobnie przy powrotach na Ziemię – czas oczekiwania i podróży nie jest z góry określony.
 - Korporacja nie narzuca sztywnego grafiku lotów. Zamiast tego stosuje system zachęt dla promów, który gwarantuje, że każdego pasażera i każdą placówkę w pasie planetoid w końcu opłaca się obsłużyć.
 - Zamówienie na kurs do placówki w pasie planetoid może oznaczać bardzo różne potrzeby: wymianę personelu w jedną albo drugą stronę, wysłanie policji korporacyjnej w celu zaprowadzenia porządku, dostarczenie cennych materiałów, wydobycie odkrytego złoża rzadkich surowców, pobranie próbek do badań.
-- Zasoby potrzebne do tych zadań są cały czas przewożone na statku, z nadwyżką – na wszelki wypadek.
+- Zasoby potrzebne do tych zadań są cały czas przewożone na statku, z nadwyżką – na wszelki wypadek. To tłumaczy też pulpowy klimat działania korporacji: statek latami wozi jakichś ludzi lub materiały, o których nie wiadomo, czy i gdzie w ogóle będą potrzebne.
 - Arbitralny limit liczby placówek oczekujących na obsługę wynika po prostu z korporacyjnych zarządzeń.
 
 ## Nazwa
