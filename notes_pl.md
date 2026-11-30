@@ -22,6 +22,8 @@ Robocze notatki do gry.
 - Zamówienie na kurs do placówki w pasie planetoid może oznaczać bardzo różne potrzeby: wymianę personelu w jedną albo drugą stronę, wysłanie policji korporacyjnej w celu zaprowadzenia porządku, dostarczenie cennych materiałów, wydobycie odkrytego złoża rzadkich surowców, pobranie próbek do badań.
 - Zasoby potrzebne do tych zadań są cały czas przewożone na statku, z nadwyżką – na wszelki wypadek. To tłumaczy też pulpowy klimat działania korporacji: statek latami wozi jakichś ludzi lub materiały, o których nie wiadomo, czy i gdzie w ogóle będą potrzebne.
 - Arbitralny limit liczby placówek oczekujących na obsługę wynika po prostu z korporacyjnych zarządzeń.
+- Solarne kredyty to waluta poza zasięgiem zwykłych śmiertelników.
+- Na statku jest sporo miejsca.
 
 ## Nazwa
 
@@ -107,7 +109,7 @@ Robocze notatki do gry.
 - Pozytywne, z brawurowego zachowania ludzi:
   - **brawurowy pilot** – w jednej połowie tury zmiana prędkości o 2 pola (paliwo płatne normalnie, limit prędkości bez zmian); lustro nawigatora,
   - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku,
-  - **pasażer spoza kolejki** – zapłacił „pod stołem” najniższą stawkę, 10,
+  - **migranci spoza kolejki** – duża grupa zapłaciła „pod stołem” najniższą stawkę, 10 (pojedynczej osoby nie stać na solarne kredyty; na statku jest sporo miejsca),
   - **siostrzeniec dyrektora korpo w placówce** – stawka placówki +1 poziom; lustro buntu.
 - Wyzwalacz (propozycja): nadmiarowe 6/96 z losowania pól – wynik 4 na k8 w sektorze nieparzystym, który i tak wymaga powtórnego rzutu. Zdarzenie dotyczy gracza, który właśnie obsłużył placówkę i losuje nową. Rzuty przy przygotowaniu gry się pomija.
 - Wybór zdarzenia: k8 z powtórnego rzutu (który i tak trzeba wykonać) według tabeli zdarzeń.
@@ -137,6 +139,10 @@ Lekkie zaburzenia na dźwigniach, które już są w grze, w parach, z wyjaśnien
 - **Dokowanie**
   - *kolejka do śluzy* – obsługa placówki wymaga pełnej tury postoju, bez postoju w przelocie; placówka ma jednego operatora śluzy, który akurat ma przerwę,
   - *szybki przeładunek* – awaryjne tankowanie możliwe w postoju w przelocie; załoga przeładowała po swojemu, z pominięciem procedur.
+- **Kolejność**
+  - *szpiegostwo przemysłowe* – gracz deklaruje ruch jako pierwszy w tej rundzie, ale wykonuje go jako ostatni.
+- **Oprogramowanie**
+  - *wdrożenie nowego „lepszego” oprogramowania* w systemach statku albo placówki i związane z tym komplikacje (efekt do ustalenia).
 - Wspólny wzór: biurokracja, znajomości, omijanie procedur – spójne z monopolem. Każde zdarzenie może mieć swój fikcyjny dokument (mandat, okólnik, list pochwalny).
 - Uwaga: strajk i kolejka do śluzy działają przy następnej okazji, a nie od razu – wymagają znacznika, kogo dotyczą.
 
