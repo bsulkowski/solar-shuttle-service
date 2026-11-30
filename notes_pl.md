@@ -57,16 +57,17 @@ Robocze notatki do gry.
 - Na początku gry losuje się placówki do odwiedzenia (6 × liczba graczy) i oznacza je pionkami na planszy. Po obsłużeniu placówki losuje się kolejną, tak żeby liczba placówek była stała przez całą grę.
 - Każda placówka ma stawkę, wypłacaną graczowi, który ją odwiedzi.
 - Gra nie śledzi, kiedy statek wróci z placówki na Ziemię – przy ograniczonym paliwie wiadomo, że prędzej czy później to nastąpi.
+- Założenie: awaryjne tankowanie i krążenie po bliskim obszarze pasa mają być mało opłacalne. Taka eksploatacja szybko wyczerpie wysokie stawki, a te rosną wszędzie poza nim. Placówek jest dużo, ale niewiele z nich to „rodzynki” z wysoką stawką.
 
 ### Stawki
 
 - Stawki idą według [HSN](https://github.com/bsulkowski/human-scale-numbers), od 10 w górę (12,5 zaokrąglone do 13).
 - Placówki z początku gry: po 1/3 ze stawkami 10, 13 i 16.
 - Placówki losowane w trakcie gry dostają najniższą stawkę, 10.
-- Wzrost stawek:
-  - co rundę – placówki w 2 sektorach najbliższych Ziemi o 1 poziom HSN,
+- Wzrost stawek: co rundę placówki w 2 sektorach najbliższych Ziemi dostają 1 poziom HSN (Ziemia na godzinie 1 → sektory 1 i 2).
+- W dłuższym czasie daje to:
   - co 6 rund – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
-  - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek wszystkich placówek.
+  - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Stawki oznacza się kolorami pionków:
 
 | Oznaczenie | Stawka |
