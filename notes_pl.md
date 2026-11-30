@@ -55,7 +55,7 @@ Robocze notatki do gry.
 
 ### Kolejność tur
 
-- Gracz z żetonem **Mistrza Sfer** (Mistrza Orbit?) wykonuje turę neutralną, po czym przekazuje żeton graczowi po lewej. Ten wykonuje swoją turę, a po nim kolejni gracze.
+- Gracz z żetonem **Mistrza Sfer** wykonuje turę neutralną, po czym przekazuje żeton graczowi po lewej. Ten wykonuje swoją turę, a po nim kolejni gracze.
 - W każdej rundzie rola Mistrza Sfer przechodzi więc na kolejnego gracza, a Mistrz jest zarazem ostatnim graczem wykonującym turę w rundzie.
 - Cele przechodniej roli Mistrza Sfer:
   - rozłożenie administracyjnej obsługi przekładania pionków między graczy,
