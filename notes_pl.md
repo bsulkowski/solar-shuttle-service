@@ -116,6 +116,27 @@ Robocze notatki do gry.
 - Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10.
 - Częstotliwość: 1/16 na obsłużoną placówkę to w całej grze najwyżej kilka zdarzeń – może za rzadko.
 
+#### Kolejni kandydaci (do wyboru)
+
+Lekkie zaburzenia na dźwigniach, które już są w grze, w parach, z wyjaśnieniem w ludzkiej naturze, bez ruszania fizyki:
+
+- **Kredyty**
+  - *kontrola przepisów* – kara 10; inspektor S³ znalazł brak pieczątki w dzienniku pokładowym,
+  - *premia za terminowość* – +10; dział KPI uznał kurs za wzorcowy, bo raport wygenerował się automatycznie.
+- **Liczba placówek**
+  - *upadłość* – znika placówka z najniższą stawką (łagodna wersja nieopłaconego abonamentu),
+  - *nowa koncesja* – pojawia się dodatkowa placówka ze stawką 10 i znika po obsłużeniu; ktoś przepchnął wniosek po znajomości.
+- **Położenie placówki** – faworyt
+  - *błąd w katalogu* – placówka przesuwa się o 1 pole, kierunek wybiera gracz; urzędnik pomylił numer planetoidy i placówka od zawsze była gdzie indziej. Jedno pole to ok. 75 mln km, więc placówka fizycznie się nie przeprowadza – myliła się tylko korporacyjna baza danych.
+- **Paliwo**
+  - *strajk na stacji ziemskiej* – przy następnym pobycie tankowanie tylko do 15,
+  - *nadwyżka wody w placówce* – tura dokowania daje +3 zamiast +2 (wartość z modelu planszy).
+- **Dokowanie**
+  - *kolejka do śluzy* – obsługa placówki wymaga pełnej tury postoju, bez postoju w przelocie; placówka ma jednego operatora śluzy, który akurat ma przerwę,
+  - *szybki przeładunek* – awaryjne tankowanie możliwe w postoju w przelocie; załoga przeładowała po swojemu, z pominięciem procedur.
+- Wspólny wzór: biurokracja, znajomości, omijanie procedur – spójne z monopolem. Każde zdarzenie może mieć swój fikcyjny dokument (mandat, okólnik, list pochwalny).
+- Uwaga: strajk i kolejka do śluzy działają przy następnej okazji, a nie od razu – wymagają znacznika, kogo dotyczą.
+
 #### Pierwsze pomysły
 
 Pierwotna lista, przed złagodzeniem: bunt na pokładzie / w placówce; mechanik nie dokręcił zaworu – wyciek paliwa; kapitan zabalował i został na planetoidzie w czasie odlotu – statek musi po niego wrócić; nawigator nadużywający środków odurzających – błędny kurs; kosmiczni piraci; zderzenie z nielegalną górą kosmicznych śmieci; nielegalni migranci / przemytnicy na statku; brak opłaconego abonamentu – placówka zostaje porzucona.
