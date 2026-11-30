@@ -5,6 +5,10 @@ Robocze notatki do gry.
 ## Klimat
 
 - Styl pulpowy, ale z mechaniką twardej science fiction.
+- Fizyka i opis świata poza ludźmi pozostają realistyczne: bez wydumanej flory i fauny pozaziemskiej, bez niewyjaśnionych zjawisk.
+- To, co pulpowe, wpisuje się w ludzką kondycję i z niej wynika: specyficznie skonstruowana ekonomia podróży kosmicznych, sposoby utrzymywania monopolu przez S³, losowe wydarzenia.
+- Napięcie bierze się ze zderzenia czasem absurdalnej, ułomnej natury ludzkiej z zimną, twardą, przewidywalną naturą świata – w szczególności z fizyką podróży kosmicznych.
+- W instrukcję gry wplecione są wstawki z korpo-propagandy, z fikcyjnych dokumentów: ulotki dla pasażerów-pionierów, podręcznik kapitana statku itd.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
@@ -87,3 +91,34 @@ Robocze notatki do gry.
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
+
+### Zdarzenia losowe
+
+- Nadają grze koloru, ale nie zaburzają bardzo ekonomii optymalizacji – wpływ na rozgrywkę ma być łagodny.
+- Zdarzenia idą w pary: każde negatywne ma pozytywne lustro tej samej wagi, więc losowość średnio nie zmienia wyniku.
+- Negatywne:
+  - **nawalił nawigator** – w tej turze zmiana prędkości tylko o 1 pole i tylko w drugiej połowie tury (po ruchu),
+  - **wyciek paliwa** – −1 jednostka; nie schodzi poniżej minimum z przepisów lotów („mechanik w porę zauważył”),
+  - **zgubiony kapitan** – zabalował i został na planetoidzie w czasie odlotu; tylko 1 tura opóźnienia (załoga połapała się po kilku dniach – najpierw myśleli, że śpi, i nie chcieli przeszkadzać); dotyczy tylko zadokowanego statku,
+  - **bunt na placówce** – stawka placówki −1 poziom.
+- Pozytywne, z brawurowego zachowania ludzi:
+  - **brawurowy pilot** – w jednej połowie tury zmiana prędkości o 2 pola (paliwo płatne normalnie, limit prędkości bez zmian); lustro nawigatora,
+  - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku,
+  - **pasażer spoza kolejki** – zapłacił „pod stołem” najniższą stawkę, 10,
+  - **siostrzeniec dyrektora korpo w placówce** – stawka placówki +1 poziom; lustro buntu.
+- Wyzwalacz (propozycja): nadmiarowe 6/96 z losowania pól – wynik 4 na k8 w sektorze nieparzystym, który i tak wymaga powtórnego rzutu. Zdarzenie dotyczy gracza, który właśnie obsłużył placówkę i losuje nową. Rzuty przy przygotowaniu gry się pomija.
+- Wybór zdarzenia: k8 z powtórnego rzutu (który i tak trzeba wykonać) według tabeli zdarzeń.
+
+#### Do ustalenia
+
+- Lustro zgubionego kapitana.
+- Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+2)?
+- Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10.
+- Częstotliwość: 1/16 na obsłużoną placówkę to w całej grze najwyżej kilka zdarzeń – może za rzadko.
+
+#### Pierwsze pomysły
+
+Pierwotna lista, przed złagodzeniem: bunt na pokładzie / w placówce; mechanik nie dokręcił zaworu – wyciek paliwa; kapitan zabalował i został na planetoidzie w czasie odlotu – statek musi po niego wrócić; nawigator nadużywający środków odurzających – błędny kurs; kosmiczni piraci; zderzenie z nielegalną górą kosmicznych śmieci; nielegalni migranci / przemytnicy na statku; brak opłaconego abonamentu – placówka zostaje porzucona.
+
+- Piraci w przestrzeni kłócą się z realizmem (przechwycenie przy ~10 km/s i ciągu w milli-g jest prawie niewykonalne) – wiarygodniejsi są piraci na pokładzie albo w placówce.
+- Góra śmieci jest wiarygodna tylko przy placówce (nielegalne wysypisko), nie w pustym pasie.
