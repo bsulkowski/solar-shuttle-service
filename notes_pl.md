@@ -19,6 +19,9 @@ Robocze notatki do gry.
   - specjalista albo zespół, który zgłosi się do programu lotów na pas planetoid, zostaje zaokrętowany na najbliższy prom i dostarczony na pierwszą (według kolejki) pasującą planetoidę; taka podróż może zająć do kilku lat,
   - podobnie przy powrotach na Ziemię – czas oczekiwania i podróży nie jest z góry określony.
 - Korporacja nie narzuca sztywnego grafiku lotów. Zamiast tego stosuje system zachęt dla promów, który gwarantuje, że każdego pasażera i każdą placówkę w pasie planetoid w końcu opłaca się obsłużyć.
+- Zamówienie na kurs do placówki w pasie planetoid może oznaczać bardzo różne potrzeby: wymianę personelu w jedną albo drugą stronę, wysłanie policji korporacyjnej w celu zaprowadzenia porządku, dostarczenie cennych materiałów, wydobycie odkrytego złoża rzadkich surowców, pobranie próbek do badań.
+- Zasoby potrzebne do tych zadań są cały czas przewożone na statku, z nadwyżką – na wszelki wypadek.
+- Arbitralny limit liczby placówek oczekujących na obsługę wynika po prostu z korporacyjnych zarządzeń.
 
 ## Nazwa
 
