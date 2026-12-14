@@ -115,6 +115,8 @@ Robocze notatki do gry.
   - **wizyta w placówce**,
   - **manewry z napędem** – zmiana kursu statku to znaczący moment, więc rzut kością w tej chwili będzie zrozumiały,
   - **globalne**.
+- Przy manewrach rzut tylko przy starcie i hamowaniu. Przykładowe trasy planszy: tania trasa ma 2 manewry (start i hamowanie) niezależnie od długości, szybsza albo kombinowana – 3; ok. 60% tur w locie to tury z manewrem.
+- Start i hamowanie zwykle wypadają przy placówce, więc grupy manewrów i wizyty w placówce można złączyć w jedną.
 - Rzut: obie kości z gry naraz, k8 i k12, do tego tabelka z opisem zdarzeń:
   - k12 = 12 – zdarzenie pozytywne,
   - k12 = 1 – zdarzenie negatywne,
