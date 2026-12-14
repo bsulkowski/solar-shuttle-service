@@ -111,8 +111,11 @@ Robocze notatki do gry.
   - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku,
   - **migranci spoza kolejki** – duża grupa zapłaciła „pod stołem” najniższą stawkę, 10 (pojedynczej osoby nie stać na solarne kredyty; na statku jest sporo miejsca),
   - **siostrzeniec dyrektora korpo w placówce** – stawka placówki +1 poziom; lustro buntu.
-- Wyzwalacz (propozycja): nadmiarowe 6/96 z losowania pól – wynik 4 na k8 w sektorze nieparzystym, który i tak wymaga powtórnego rzutu. Zdarzenie dotyczy gracza, który właśnie obsłużył placówkę i losuje nową. Rzuty przy przygotowaniu gry się pomija.
-- Wybór zdarzenia: k8 z powtórnego rzutu (który i tak trzeba wykonać) według tabeli zdarzeń.
+- Zdarzenia tworzą grupy tematyczne, wyzwalane losowo zależnie od kontekstu – wtedy, gdy dzieje się coś istotnego:
+  - **wizyta w placówce**,
+  - **manewry z napędem** – zmiana kursu statku to znaczący moment, więc rzut kością w tej chwili będzie zrozumiały,
+  - **globalne**.
+- Wcześniejsza propozycja wyzwalacza, pasująca do wizyty w placówce: nadmiarowe 6/96 z losowania pól – wynik 4 na k8 w sektorze nieparzystym, który i tak wymaga powtórnego rzutu. Zdarzenie dotyczy gracza, który właśnie obsłużył placówkę i losuje nową. Rzuty przy przygotowaniu gry się pomija. Wybór zdarzenia: k8 z powtórnego rzutu według tabeli zdarzeń.
 
 #### Do ustalenia
 
