@@ -115,9 +115,11 @@ Robocze notatki do gry.
   - **wizyta w placówce**,
   - **manewry z napędem** – zmiana kursu statku to znaczący moment, więc rzut kością w tej chwili będzie zrozumiały,
   - **globalne**.
-- Rzut: obie kości z gry naraz, k8 i k12 – jedna mówi, czy coś się dzieje, druga – co. Do tego tabelka z opisem zdarzeń.
+- Rzut: obie kości z gry naraz, k8 i k12, do tego tabelka z opisem zdarzeń:
+  - k12 = 12 – zdarzenie pozytywne,
+  - k12 = 1 – zdarzenie negatywne,
+  - k8 – rodzaj zdarzenia; daje to naturalne pary (pozytywne i negatywne w tym samym wierszu); nie wszystkie wartości muszą być aktywne.
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
-- Wcześniejsza propozycja wyzwalacza, pasująca do wizyty w placówce: nadmiarowe 6/96 z losowania pól – wynik 4 na k8 w sektorze nieparzystym, który i tak wymaga powtórnego rzutu. Zdarzenie dotyczy gracza, który właśnie obsłużył placówkę i losuje nową. Rzuty przy przygotowaniu gry się pomija. Wybór zdarzenia: k8 z powtórnego rzutu według tabeli zdarzeń.
 
 #### Do ustalenia
 
