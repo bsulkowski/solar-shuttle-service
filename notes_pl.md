@@ -101,6 +101,7 @@ Robocze notatki do gry.
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
+- Pomysł na paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty. Do ustalenia: 3 × 6 = 18, a zbiornik ma 20 jednostek.
 - Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Planowane nominały: 1, 5, 20, 100.
 
 ### Zdarzenia losowe
