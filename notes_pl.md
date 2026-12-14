@@ -96,6 +96,7 @@ Robocze notatki do gry.
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
+- Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Planowane nominały: 1, 5, 20, 100.
 
 ### Zdarzenia losowe
 
