@@ -48,9 +48,9 @@ Robocze notatki do gry.
 
 ### Paliwo
 
-- Zbiornik: 20 jednostek (jednostka to 5% pełnego zbiornika).
+- Zbiornik: 18 jednostek – 3 zbiorniki po 6.
 - Tankowanie przy Ziemi: do pełna, za darmo.
-- Awaryjne tankowanie w pasie planetoid: 2 jednostki za pełną turę dokowania.
+- Awaryjne tankowanie w pasie planetoid: 1 jednostka za pełną turę dokowania. Przy zbiorniku 18 i tankowaniu po 1 wypad na Ziemię wyraźnie opłaca się bardziej niż awaryjne tankowanie (przy tankowaniu po 2 wychodziło mniej więcej na zero).
 - Lore awaryjnego tankowania: nawet jeśli technicznie w świecie gry dałoby się stworzyć lepszy sprzęt do awaryjnego tankowania, nie jest to w interesie korporacji S³, która chce, żeby statki były zależne od Ziemi i miały powody do niej wracać.
 - Z fizycznego punktu widzenia jeden wskaźnik paliwa to tylko uproszczenie. Na statku są przeróżne zasoby (zaawansowana elektronika, przeglądy i naprawy kadłuba i silników, wykwalifikowany personel itd.), które zużywają się z czasem, a ich uzupełnienie nie jest wykonalne poza Ziemią (jej stacją kosmiczną). Gra śledzi tylko materiał pędny – resztą nie trzeba się przejmować, bo w praktyce ograniczenia paliwa wymuszają regularne powroty na Ziemię.
 - Dodatkowe przepisy lotów:
@@ -103,7 +103,7 @@ Robocze notatki do gry.
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
-- Pomysł na paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty. Do ustalenia: 3 × 6 = 18, a zbiornik ma 20 jednostek.
+- Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty.
 - Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Planowane nominały: 1, 5, 20, 100.
 
 ### Zdarzenia losowe
@@ -138,7 +138,7 @@ Robocze notatki do gry.
 #### Do ustalenia
 
 - Lustro zgubionego kapitana.
-- Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+2)?
+- Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+1)?
 - Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10. Przy rzucie w czasie dokowania mogą dotyczyć obsługiwanej placówki, przed wypłatą.
 
 #### Kolejni kandydaci (do wyboru)
@@ -155,7 +155,7 @@ Lekkie zaburzenia na dźwigniach, które już są w grze, w parach, z wyjaśnien
   - *błąd w katalogu* – placówka przesuwa się o 1 pole, kierunek wybiera gracz; urzędnik pomylił numer planetoidy i placówka od zawsze była gdzie indziej. Jedno pole to ok. 75 mln km, więc placówka fizycznie się nie przeprowadza – myliła się tylko korporacyjna baza danych. Dla nowo losowanej placówki trochę bez sensu.
 - **Paliwo**
   - *strajk na stacji ziemskiej* – przy następnym pobycie tankowanie tylko do 15,
-  - *nadwyżka wody w placówce* – tura dokowania daje +3 zamiast +2 (wartość z modelu planszy).
+  - *nadwyżka wody w placówce* – tura dokowania daje +2 zamiast +1.
 - **Dokowanie**
   - *kolejka do śluzy* – obsługa placówki wymaga pełnej tury postoju, bez postoju w przelocie; placówka ma jednego operatora śluzy, który akurat ma przerwę,
   - *szybki przeładunek* – awaryjne tankowanie możliwe w postoju w przelocie; załoga przeładowała po swojemu, z pominięciem procedur.
