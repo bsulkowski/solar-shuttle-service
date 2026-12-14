@@ -122,6 +122,11 @@ Robocze notatki do gry.
   - k12 = 1 – zdarzenie negatywne,
   - k8 – rodzaj zdarzenia; daje to naturalne pary (pozytywne i negatywne w tym samym wierszu); nie wszystkie wartości muszą być aktywne.
 - Efekt fabularny gratis: k12 inne niż 1 i 12 też coś znaczy. Jeśli np. k8 = 4 to aktualizacja oprogramowania, to k12 bez wyzwalacza oznacza, że aktualizacja nie miała istotnego wpływu na manewr.
+- Opisy dla wszystkich wyników, także neutralnych – dla każdej kombinacji inny. Dzięki temu raczej się nie powtarzają, więc nie jest nudno, a dodają klimatu:
+  - dla danej wartości k8 teksty trzymają się wokół jednego tematu – migrantów, kapitana, paliwa itp.,
+  - k12 = 2 lub 11 – historia o włos od katastrofy albo od super wyniku, który wpłynąłby na grę,
+  - pośrednie wartości k12 – lore gry podawany w kawałkach: korpo-propagandowe dokumenty, historie o szkoleniach compliance, wykonywanych audytach, ciekawe historie z życia placówek.
+- Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
 #### Do ustalenia
