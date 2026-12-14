@@ -112,12 +112,8 @@ Robocze notatki do gry.
   - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku,
   - **migranci spoza kolejki** – duża grupa zapłaciła „pod stołem” najniższą stawkę, 10 (pojedynczej osoby nie stać na solarne kredyty; na statku jest sporo miejsca),
   - **siostrzeniec dyrektora korpo w placówce** – stawka placówki +1 poziom; lustro buntu.
-- Zdarzenia tworzą grupy tematyczne, wyzwalane losowo zależnie od kontekstu – wtedy, gdy dzieje się coś istotnego:
-  - **wizyta w placówce**,
-  - **manewry z napędem** – zmiana kursu statku to znaczący moment, więc rzut kością w tej chwili będzie zrozumiały,
-  - **globalne**.
-- Przy manewrach rzut tylko przy starcie i hamowaniu. Przykładowe trasy planszy: tania trasa ma 2 manewry (start i hamowanie) niezależnie od długości, szybsza albo kombinowana – 3; ok. 60% tur w locie to tury z manewrem.
-- Start i hamowanie zwykle wypadają przy placówce, więc grupy manewrów i wizyty w placówce można złączyć w jedną.
+- Jeden system zdarzeń losowych, tylko przy dokowaniu do placówki.
+- Rozważane i odłożone: osobne grupy zdarzeń dla manewrów z napędem i zdarzenia globalne (w turze neutralnej nie byłoby jak wybrać, której placówki dotyczą).
 - Rzut: obie kości z gry naraz, k8 i k12, do tego tabelka z opisem zdarzeń:
   - k12 = 12 – zdarzenie pozytywne,
   - k12 = 1 – zdarzenie negatywne,
@@ -135,7 +131,7 @@ Robocze notatki do gry.
 
 - Lustro zgubionego kapitana.
 - Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+2)?
-- Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10.
+- Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10. Przy rzucie w czasie dokowania mogą dotyczyć obsługiwanej placówki, przed wypłatą.
 
 #### Kolejni kandydaci (do wyboru)
 
@@ -148,7 +144,7 @@ Lekkie zaburzenia na dźwigniach, które już są w grze, w parach, z wyjaśnien
   - *upadłość* – znika placówka z najniższą stawką (łagodna wersja nieopłaconego abonamentu),
   - *nowa koncesja* – pojawia się dodatkowa placówka ze stawką 10 i znika po obsłużeniu; ktoś przepchnął wniosek po znajomości.
 - **Położenie placówki** – faworyt
-  - *błąd w katalogu* – placówka przesuwa się o 1 pole, kierunek wybiera gracz; urzędnik pomylił numer planetoidy i placówka od zawsze była gdzie indziej. Jedno pole to ok. 75 mln km, więc placówka fizycznie się nie przeprowadza – myliła się tylko korporacyjna baza danych.
+  - *błąd w katalogu* – placówka przesuwa się o 1 pole, kierunek wybiera gracz; urzędnik pomylił numer planetoidy i placówka od zawsze była gdzie indziej. Jedno pole to ok. 75 mln km, więc placówka fizycznie się nie przeprowadza – myliła się tylko korporacyjna baza danych. Dla nowo losowanej placówki trochę bez sensu.
 - **Paliwo**
   - *strajk na stacji ziemskiej* – przy następnym pobycie tankowanie tylko do 15,
   - *nadwyżka wody w placówce* – tura dokowania daje +3 zamiast +2 (wartość z modelu planszy).
