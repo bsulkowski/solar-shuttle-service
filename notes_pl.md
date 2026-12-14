@@ -51,6 +51,8 @@ Robocze notatki do gry.
 - Zbiornik: 20 jednostek (jednostka to 5% pełnego zbiornika).
 - Tankowanie przy Ziemi: do pełna, za darmo.
 - Awaryjne tankowanie w pasie planetoid: 2 jednostki za pełną turę dokowania.
+- Lore awaryjnego tankowania: nawet jeśli technicznie w świecie gry dałoby się stworzyć lepszy sprzęt do awaryjnego tankowania, nie jest to w interesie korporacji S³, która chce, żeby statki były zależne od Ziemi i miały powody do niej wracać.
+- Z fizycznego punktu widzenia jeden wskaźnik paliwa to tylko uproszczenie. Na statku są przeróżne zasoby (zaawansowana elektronika, przeglądy i naprawy kadłuba i silników, wykwalifikowany personel itd.), które zużywają się z czasem, a ich uzupełnienie nie jest wykonalne poza Ziemią (jej stacją kosmiczną).
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
   - bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach (chyba że przy stacji kosmicznej).
