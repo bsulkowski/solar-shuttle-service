@@ -119,6 +119,7 @@ Robocze notatki do gry.
   - k12 = 12 – zdarzenie pozytywne,
   - k12 = 1 – zdarzenie negatywne,
   - k8 – rodzaj zdarzenia; daje to naturalne pary (pozytywne i negatywne w tym samym wierszu); nie wszystkie wartości muszą być aktywne.
+- Efekt fabularny gratis: k12 inne niż 1 i 12 też coś znaczy. Jeśli np. k8 = 4 to aktualizacja oprogramowania, to k12 bez wyzwalacza oznacza, że aktualizacja nie miała istotnego wpływu na manewr.
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
 #### Do ustalenia
