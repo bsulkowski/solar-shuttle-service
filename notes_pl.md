@@ -82,6 +82,11 @@ Robocze notatki do gry.
   - co 6 rund – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
+- Lore podbijania stawek:
+  - globalnie i długofalowo bardzo jasny efekt ekonomiczny – stopniowo zwiększana presja na odwiedzenie placówek, które są mniej po drodze,
+  - pulpowy klimat korporacyjny – zupełnie ignoruje kwestię, jaki jest indywidualny wpływ i czy ma to sens w danym momencie dla pojedynczej placówki,
+  - kryterium wyboru na podstawie pozycji względem Ziemi jest jednoznaczne do rozstrzygnięcia – nie zostawia miejsca na dyskusję i podważanie, daje poczucie stabilności,
+  - moment podbicia stawki jest skorelowany z pozycją Ziemi – symbolicznie ustawia Ziemię i jej ruch jako centrum, które nadaje rytm całej reszcie ludzkości.
 - Stawki oznacza się kolorami pionków:
 
 | Oznaczenie | Stawka |
