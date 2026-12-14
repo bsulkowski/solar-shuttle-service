@@ -126,6 +126,7 @@ Robocze notatki do gry.
   - dla danej wartości k8 teksty trzymają się wokół jednego tematu – migrantów, kapitana, paliwa itp.,
   - k12 = 2 lub 11 – historia o włos od katastrofy albo od super wyniku, który wpłynąłby na grę,
   - pośrednie wartości k12 – lore gry podawany w kawałkach: korpo-propagandowe dokumenty, historie o szkoleniach compliance, wykonywanych audytach, ciekawe historie z życia placówek.
+- Prawie nieznaczące zdarzenia mogą mieć efekt w postaci dodania albo odjęcia paru kredytów (np. kara za jakieś absurdalne nieprawidłowości znalezione przy audycie). Przy stawkach za odwiedzanie placówek nie ma to praktycznie znaczenia, a jednak jest delikatnym sygnałem.
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
