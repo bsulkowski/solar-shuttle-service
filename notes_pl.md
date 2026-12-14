@@ -124,7 +124,6 @@ Robocze notatki do gry.
 - Lustro zgubionego kapitana.
 - Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+2)?
 - Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10.
-- Częstotliwość: 1/16 na obsłużoną placówkę to w całej grze najwyżej kilka zdarzeń – może za rzadko.
 
 #### Kolejni kandydaci (do wyboru)
 
