@@ -10,6 +10,13 @@ Robocze notatki do gry.
 - Napięcie bierze się ze zderzenia czasem absurdalnej, ułomnej natury ludzkiej z zimną, twardą, przewidywalną naturą świata – w szczególności z fizyką podróży kosmicznych.
 - W instrukcję gry wplecione są wstawki z korpo-propagandy, z fikcyjnych dokumentów: ulotki dla pasażerów-pionierów, podręcznik kapitana statku itd.
 - Inspiracje: narracja Super Ziemi w Helldivers 2 i „Żołnierze kosmosu” – dla sposobu prowadzenia narracji. Sama treść zdarzeń będzie głównie inspirowana doświadczeniami z życia.
+- Tematyka zdarzeń:
+  - wymuszone bezsensowne ubezpieczenia,
+  - spełnianie standardów wynikających nie z potrzeby czy ekonomii, tylko z mody politycznej,
+  - KPI i degeneracja procesów, do której prowadzą,
+  - audyty, non-compliance, mitygacje ryzyka, terminy wyssane z palca,
+  - wykluczające się wzajemnie wymagania.
+- Uwaga: przekaz nie może być taki, że myślenie o bezpieczeństwie i zabezpieczanie się przed rzadkimi ryzykami jest ogólnie pozbawione sensu. Chodzi o punktowanie bezmyślnego stosowania narzędzi oderwanych od rzeczywistości.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
