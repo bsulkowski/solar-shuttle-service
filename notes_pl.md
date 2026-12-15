@@ -9,6 +9,7 @@ Robocze notatki do gry.
 - To, co pulpowe, wpisuje się w ludzką kondycję i z niej wynika: specyficznie skonstruowana ekonomia podróży kosmicznych, sposoby utrzymywania monopolu przez S³, losowe wydarzenia.
 - Napięcie bierze się ze zderzenia czasem absurdalnej, ułomnej natury ludzkiej z zimną, twardą, przewidywalną naturą świata – w szczególności z fizyką podróży kosmicznych.
 - W instrukcję gry wplecione są wstawki z korpo-propagandy, z fikcyjnych dokumentów: ulotki dla pasażerów-pionierów, podręcznik kapitana statku itd.
+- W głównej części instrukcji teksty o wspaniałej korporacji S³, dzielnym kapitanie i załodze statków oraz odważnych pionierach pracujących w pasie planetoid – wszystko wyidealizowane, natchnione dążeniem do rozwoju cywilizacji. Dopiero w opisach zdarzeń gracz odkrywa, jak te ideały wychodzą w konfrontacji z ludzką naturą.
 - Inspiracje: narracja Super Ziemi w Helldivers 2 i „Żołnierze kosmosu” – dla sposobu prowadzenia narracji. Sama treść zdarzeń będzie głównie inspirowana doświadczeniami z życia.
 - Tematyka zdarzeń:
   - wymuszone bezsensowne ubezpieczenia,
