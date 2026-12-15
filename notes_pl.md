@@ -133,8 +133,8 @@ Robocze notatki do gry.
   - pośrednie wartości k12 – lore gry podawany w kawałkach: korpo-propagandowe dokumenty, historie o szkoleniach compliance, wykonywanych audytach, ciekawe historie z życia placówek.
 - Prawie nieznaczące zdarzenia mogą mieć efekt w postaci dodania albo odjęcia paru kredytów (np. kara za jakieś absurdalne nieprawidłowości znalezione przy audycie). Przy stawkach za odwiedzanie placówek nie ma to praktycznie znaczenia, a jednak jest delikatnym sygnałem.
 - Na razie zbieramy ciekawy materiał bez przypisywania do konkretnych wartości rzutów – ułoży się go później. Istotny podział: ciężki efekt, lekki efekt albo brak efektu; do tego efekty pozytywne i negatywne.
-- Język opisów: najpierw urzędowy nagłówek (jedno zdanie), potem swobodniejsze wyjaśnienie.
-- Przykładowy tekst zdarzenia (oprogramowanie; lekki negatywny efekt – parę kredytów w plecy): „Oprogramowanie antywirusowe namierzyło i usunęło nieautoryzowany kod. Był to workaround głównego inżyniera statku dla wadliwego sterownika silników. Teraz musisz kupić licencję dla oficjalnej wersji sterownika, w której usterkę poprawiono. I wprowadzono kilka nowych.”
+- Język opisów: najpierw urzędowy nagłówek (jedno zdanie), potem swobodniejsze wyjaśnienie. Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
+- Przykładowy tekst zdarzenia (oprogramowanie; lekki negatywny efekt – parę kredytów w plecy): „Moduł ochrony antywirusowej wykrył i usunął nieautoryzowany kod. Był to workaround głównego inżyniera statku dla wadliwego sterownika silników. Teraz musisz kupić licencję dla oficjalnej wersji sterownika, w której usterkę poprawiono. I wprowadzono kilka nowych.”
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
