@@ -9,6 +9,7 @@ Robocze notatki do gry.
 - To, co pulpowe, wpisuje się w ludzką kondycję i z niej wynika: specyficznie skonstruowana ekonomia podróży kosmicznych, sposoby utrzymywania monopolu przez S³, losowe wydarzenia.
 - Napięcie bierze się ze zderzenia czasem absurdalnej, ułomnej natury ludzkiej z zimną, twardą, przewidywalną naturą świata – w szczególności z fizyką podróży kosmicznych.
 - W instrukcję gry wplecione są wstawki z korpo-propagandy, z fikcyjnych dokumentów: ulotki dla pasażerów-pionierów, podręcznik kapitana statku itd.
+- Inspiracja: narracja Super Ziemi w Helldivers 2.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
@@ -135,7 +136,7 @@ Robocze notatki do gry.
 - Na razie zbieramy ciekawy materiał bez przypisywania do konkretnych wartości rzutów – ułoży się go później. Istotny podział: ciężki efekt, lekki efekt albo brak efektu; do tego efekty pozytywne i negatywne.
 - Opis zdarzenia ma 3 stałe części:
   - oficjalny nagłówek (jedno zdanie) – punkt widzenia korporacji,
-  - swobodne wyjaśnienie – z punktu widzenia gracza,
+  - swobodne wyjaśnienie – z punktu widzenia zwykłego człowieka (ma to znaczenie zwłaszcza przy zdarzeniach neutralnych, np. opis, jak wspaniale siły policyjne korporacji spacyfikowały bunt na placówce),
   - krótka techniczna informacja o efekcie – w języku reguł gry.
 - Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
 - Przykładowy tekst zdarzenia (oprogramowanie; lekki negatywny efekt – parę kredytów w plecy): „Moduł ochrony antywirusowej wykrył i usunął nieautoryzowany kod. Był to workaround głównego inżyniera statku dla wadliwego sterownika silników. Teraz musisz kupić licencję dla oficjalnej wersji sterownika, w której usterkę poprawiono. I wprowadzono kilka nowych.”
