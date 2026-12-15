@@ -20,6 +20,7 @@ Robocze notatki do gry.
 - Satyra celuje w podejście skupione na wydumanych normach, nie w konkretne bieżące sprawy polityki – fikcyjne normy, nazwy i certyfikaty S³.
 - Przeciwwaga: zdarzenia, w których procedura bezpieczeństwa ratuje sytuację (dobre na pozytywne lustra i historie „o włos od katastrofy”).
 - Sytuacje mniej czarno-białe: nie jest oczywiste, czy procedury bardziej ratują przed ludzkimi małostkami, czy komplikują to, co naturalnie działa.
+- To nie jest prosta opozycja zła korporacja – dobrzy ludzie. Korporacja ma swój interes i swoje absurdy, a ludzie też kierują się swoim interesem i robią różne rzeczy na skróty (jak w zdarzeniu z kradzieżą paliwa).
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
