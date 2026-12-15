@@ -136,7 +136,8 @@ Robocze notatki do gry.
 - Opis zdarzenia ma 3 stałe części:
   - oficjalny nagłówek (jedno zdanie) – punkt widzenia korporacji,
   - swobodne wyjaśnienie – z punktu widzenia gracza,
-  - krótka techniczna informacja o efekcie – w języku reguł gry. Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
+  - krótka techniczna informacja o efekcie – w języku reguł gry.
+- Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
 - Przykładowy tekst zdarzenia (oprogramowanie; lekki negatywny efekt – parę kredytów w plecy): „Moduł ochrony antywirusowej wykrył i usunął nieautoryzowany kod. Był to workaround głównego inżyniera statku dla wadliwego sterownika silników. Teraz musisz kupić licencję dla oficjalnej wersji sterownika, w której usterkę poprawiono. I wprowadzono kilka nowych.”
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
