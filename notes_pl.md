@@ -9,7 +9,7 @@ Robocze notatki do gry.
 - To, co pulpowe, wpisuje się w ludzką kondycję i z niej wynika: specyficznie skonstruowana ekonomia podróży kosmicznych, sposoby utrzymywania monopolu przez S³, losowe wydarzenia.
 - Napięcie bierze się ze zderzenia czasem absurdalnej, ułomnej natury ludzkiej z zimną, twardą, przewidywalną naturą świata – w szczególności z fizyką podróży kosmicznych.
 - W instrukcję gry wplecione są wstawki z korpo-propagandy, z fikcyjnych dokumentów: ulotki dla pasażerów-pionierów, podręcznik kapitana statku itd.
-- Inspiracja: narracja Super Ziemi w Helldivers 2.
+- Inspiracje: narracja Super Ziemi w Helldivers 2 i „Żołnierze kosmosu” – dla sposobu prowadzenia narracji. Sama treść zdarzeń będzie głównie inspirowana doświadczeniami z życia.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
