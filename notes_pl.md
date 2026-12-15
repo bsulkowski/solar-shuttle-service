@@ -17,6 +17,9 @@ Robocze notatki do gry.
   - audyty, non-compliance, mitygacje ryzyka, terminy wyssane z palca,
   - wykluczające się wzajemnie wymagania.
 - Uwaga: przekaz nie może być taki, że myślenie o bezpieczeństwie i zabezpieczanie się przed rzadkimi ryzykami jest ogólnie pozbawione sensu. Chodzi o punktowanie bezmyślnego stosowania narzędzi oderwanych od rzeczywistości.
+- Satyra celuje w podejście skupione na wydumanych normach, nie w konkretne bieżące sprawy polityki – fikcyjne normy, nazwy i certyfikaty S³.
+- Przeciwwaga: zdarzenia, w których procedura bezpieczeństwa ratuje sytuację (dobre na pozytywne lustra i historie „o włos od katastrofy”).
+- Sytuacje mniej czarno-białe: nie jest oczywiste, czy procedury bardziej ratują przed ludzkimi małostkami, czy komplikują to, co naturalnie działa.
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 
 ## Świat gry
