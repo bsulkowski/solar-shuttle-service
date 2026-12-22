@@ -37,6 +37,8 @@ Robocze notatki do gry.
 - Arbitralny limit liczby placówek oczekujących na obsługę wynika po prostu z korporacyjnych zarządzeń.
 - Solarne kredyty to waluta poza zasięgiem zwykłych śmiertelników.
 - Na statku jest sporo miejsca.
+- Kapitanowie mają tylko listę placówek i stawki – nic innego ich nie interesuje. Dopiero po dotarciu czasem okazuje się (losowanie zdarzenia), na czym polegała misja.
+- Kapitanowie jako wyjątek stoją na styku świata indywidualnych ludzi oraz interesów na kosmiczną skalę, gdzie jednostki się nie liczą.
 
 ## Nazwa
 
