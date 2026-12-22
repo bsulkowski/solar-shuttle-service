@@ -52,6 +52,7 @@ Robocze notatki do gry.
 
 - **Prom kosmiczny klasy Ceres** (*Ceres-class shuttle*) – główny statek, lata z Ziemi do pasa planetoid. „Klasa Ceres” ma sugerować, że chodzi o coś większego. Pionek: [statek transportowy](https://github.com/bsulkowski/hayabusa/tree/main/models) z repo planszy.
 - Pojazdy schodzące na powierzchnię to **lądowniki** (*landers*) – tak jak w opisie planszy.
+- Pionki: dedykowane (modele 3D do druku) albo uniwersalne – z osobnego projektu Universal Board Game Pieces.
 
 ## Mechanika
 
