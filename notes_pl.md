@@ -137,7 +137,7 @@ Robocze notatki do gry.
   - **bunt na placówce** – stawka placówki −1 poziom.
 - Pozytywne, z brawurowego zachowania ludzi:
   - **brawurowy pilot** – w jednej połowie tury zmiana prędkości o 2 pola (paliwo płatne normalnie, limit prędkości bez zmian); lustro nawigatora,
-  - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku,
+  - **„pożyczone” paliwo** – załoga podkradła paliwo z placówki, +1 jednostka; lustro wycieku. Załoga ma szczere intencje oddać przy następnej okazji, jak będą w tej placówce – to, że raczej nie nastąpi to za ich życia, nikomu nie zaprząta głowy,
   - **migranci spoza kolejki** – duża grupa zapłaciła „pod stołem” najniższą stawkę, 10 (pojedynczej osoby nie stać na solarne kredyty; na statku jest sporo miejsca),
   - **siostrzeniec dyrektora korpo w placówce** – stawka placówki +1 poziom; lustro buntu.
 - Jeden system zdarzeń losowych, tylko przy dokowaniu do placówki.
