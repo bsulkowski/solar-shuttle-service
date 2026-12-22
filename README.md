@@ -8,4 +8,4 @@ Work in progress – see the [design notes](notes_pl.md) (in Polish).
 
 ## Licence
 
-[CC BY 4.0](LICENSE) – Bartosz Sułkowski
+[CC BY 4.0](LICENSE) – © 2026 Bartosz Sułkowski
