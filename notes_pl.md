@@ -40,6 +40,13 @@ Robocze notatki do gry.
 - Kapitanowie mają tylko listę placówek i stawki – nic innego ich nie interesuje. Dopiero po dotarciu czasem okazuje się (losowanie zdarzenia), na czym polegała misja.
 - Kapitanowie jako wyjątek stoją na styku świata indywidualnych ludzi oraz interesów na kosmiczną skalę, gdzie jednostki się nie liczą.
 
+### Życie na statku
+
+- Między kolejnymi odwiedzinami Ziemi statek kursuje przez czas rzędu kilku lat.
+- Nie jest to typowy statek wielopokoleniowy.
+- Ludzie na statku nie są poddawani hibernacji.
+- Na statku w czasie lotów toczy się w miarę możliwości normalne życie: ludzie pracują, bawią się, mają zapewniony kontakt ze światem (Ziemią).
+
 ## Nazwa
 
 - **S³: Solar Shuttle Service.**
