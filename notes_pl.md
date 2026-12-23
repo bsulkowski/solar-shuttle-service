@@ -169,7 +169,7 @@ Robocze notatki do gry.
 - Przykładowy tekst zdarzenia (oprogramowanie; lekki negatywny efekt – parę kredytów w plecy): „Moduł ochrony antywirusowej wykrył i usunął nieautoryzowany kod. Był to workaround głównego inżyniera statku dla wadliwego sterownika silników. Teraz musisz kupić licencję dla oficjalnej wersji sterownika, w której usterkę poprawiono. I wprowadzono kilka nowych.”
 - Pomysł na opis zdarzenia: korporacyjne generyczne życzenia świąteczne.
 - Rozwinięcie zdarzenia „technik nie dokręcił zaworu – wyciek paliwa”: technik w pośpiechu nie dokręcił zaworu w czasie rutynowej kontroli zbiorników, bo chciał zdążyć na obowiązkowe cykliczne spotkanie na temat wartości korporacji. Inna sprawa, że spokojnie by się wyrobił, ale zasłuchał się wcześniej w wiadomość od bliskich, którą właśnie otrzymał z okazji swoich urodzin.
-- Zdarzenie „Fire drill”: standardowe ćwiczenia z ewakuacji na statku. Personel medyczny udzielający właśnie pomocy nie zastosował się do procedur i pozostał na stanowisku. Pacjent otrzymał odpowiednią pomoc. Medycy otrzymali przykładną reprymendę. Do ustalenia, jak konkretnie (pierwsza pomoc, złamana ręka, przyjmowanie porodu) – byle nie wyszło za ciężko.
+- Zdarzenie „Fire drill”: standardowe ćwiczenia z ewakuacji na statku. Personel medyczny udzielający właśnie pomocy nie zastosował się do procedur i pozostał na stanowisku. Pacjent otrzymał odpowiednią pomoc. Medycy otrzymali przykładną reprymendę. Wersja z przyjmowaniem porodu – byle nie wyszło za ciężko.
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
