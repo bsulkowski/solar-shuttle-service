@@ -56,6 +56,7 @@
 - Ludzie na statku nie są poddawani hibernacji.
 - Na statku w czasie lotów toczy się w miarę możliwości normalne życie: ludzie pracują, bawią się, mają zapewniony kontakt ze światem (Ziemią).
 - Na statku jest sporo miejsca.
+- Na statku mieszają się bardzo różnorodne grupy ludzi – to nie jest jednolita, zdyscyplinowana społeczność.
 
 ## Nazwa
 
