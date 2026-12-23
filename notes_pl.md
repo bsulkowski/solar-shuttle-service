@@ -68,6 +68,7 @@ Mechanika gry. Świat gry i klimat są w [world_pl.md](world_pl.md), opisy zdarz
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
+- Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Rozważana planszetka gracza: standardowa karta do gry (63 × 88 mm) z miejscem na trzy k6 paliwa i znacznikiem prędkości (0–2) – przepis „paliwo ≥ prędkość” sprawdza się wtedy jednym spojrzeniem.
 - Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty.
 - Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Planowane nominały: 1, 5, 20, 100.
 
@@ -96,3 +97,9 @@ Mechanika gry. Świat gry i klimat są w [world_pl.md](world_pl.md), opisy zdarz
 - Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
+
+## Do ustalenia
+
+- Warunek końca gry i warunek zwycięstwa (przy rosnących stawkach od długości gry zależy, ile znaczą zarobki z wczesnej fazy).
+- Co, gdy losowanie nowej placówki trafi w pole już zajęte przez placówkę.
+- Mars: na razie nie gra żadnej roli – tylko jedna z wewnętrznych orbit z zakazem postoju bez paliwa.

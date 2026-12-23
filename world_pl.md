@@ -17,6 +17,18 @@
 - W głównej części instrukcji teksty o wspaniałej korporacji S³, dzielnym kapitanie i załodze statków oraz odważnych pionierach pracujących w pasie planetoid – wszystko wyidealizowane, natchnione dążeniem do rozwoju cywilizacji. Dopiero w opisach zdarzeń gracz odkrywa, jak te ideały wychodzą w konfrontacji z ludzką naturą.
 - Inspiracje: narracja Super Ziemi w Helldivers 2 i „Żołnierze kosmosu” – dla sposobu prowadzenia narracji. Sama treść zdarzeń będzie głównie inspirowana doświadczeniami z życia.
 
+### Co tu znaczy „pulpa”
+
+Wnioski z dyskusji (analiza, nie ostateczna decyzja co do nazwy):
+
+- Klasyczna pulpa (Buck Rogers, Flash Gordon) bierze bohaterów na serio: dzielny kapitan, spektakularny świat, wyraźne dobro i zło, napięcie z przygody i poczucia cudowności.
+- S³ działa odwrotnie: świat jest zimny i przewidywalny, a koloryt pochodzi z ludzkich ułomności – to bliższe satyrze albo grotesce niż pulpie.
+- Pulpa w ścisłym sensie występuje w jednej roli: jako głos korporacji i wyidealizowanej instrukcji – patos, pionierzy, rozwój cywilizacji. Opisy zdarzeń tę pulpę rozbierają, zderzając ją z rzeczywistością.
+- Przy tym podziale „pulpa” jest właściwą nazwą dla oprawy (instrukcja, propaganda), ale nie dla całości. Samo „klimat pulpowy” może mylić czytelników, którzy spodziewają się przygodowej space opery.
+- Do ustalenia: jak krótko nazwać całość, np. w README i na stronie.
+- Skojarzenia z dyskusji: „Paranoia” (gra fabularna) i ulotki z „Fallouta” – pulpowa retoryka jako przedmiot ironii; „Dark Star” i załoga Nostromo z „Obcego” – czarna komedia o kosmicznych robotnikach; po polsku – „Pirx w świecie Barei” (realistyczny kosmos i zawodny człowiek, monopolista z kolejką i propagandą).
+- Różnica wobec Helldivers 2: tam propaganda służy wojnie z obcymi, tu nie ma ani obcych, ani wojny – propaganda jest bardziej biurokratyczna (procedury, compliance, KPI) niż militarna.
+
 ### Tematyka i satyra
 
 - Tematyka zdarzeń:
@@ -30,10 +42,12 @@
 - Przeciwwaga: zdarzenia, w których procedura bezpieczeństwa ratuje sytuację (dobre na pozytywne lustra i historie „o włos od katastrofy”).
 - Sytuacje mniej czarno-białe: nie jest oczywiste, czy procedury bardziej ratują przed ludzkimi małostkami, czy komplikują to, co naturalnie działa.
 - To nie jest prosta opozycja zła korporacja – dobrzy ludzie. Korporacja ma swój interes i swoje absurdy, a ludzie też kierują się swoim interesem i robią różne rzeczy na skróty (jak w zdarzeniu z kradzieżą paliwa).
+- Treść zdarzeń pochodzi z życia, więc w publicznym repo żaden tekst nie powinien dać się odnieść do konkretnej firmy czy osób – pomagają w tym fikcyjne nazwy S³.
 
 ## Korporacja S³ i ekonomia lotów
 
 - „S³: Solar Shuttle Service” to nazwa gry, ale zarazem nazwa mega-korporacji (exo-korporacji?), która ma monopol na transport do pasa planetoid i z powrotem.
+  - Do ustalenia: „exo-korporacja” jest niejasna (po polsku przedrostek „egzo-”; kojarzy się z egzoplanetami albo z pozaziemskim pochodzeniem, co kłóci się z realizmem). Propozycje z dyskusji: „megakorporacja” (utrwalony termin) albo „korporacja eksterytorialna” (działa poza prawem państw).
 - Koszty i zależności czasowe takich lotów są dosłownie astronomiczne, więc potrzeby jednostek są podporządkowane ekonomii lotów:
   - nie ma lotów indywidualnych, a nawet celów podróży,
   - specjalista albo zespół, który zgłosi się do programu lotów na pas planetoid, zostaje zaokrętowany na najbliższy prom i dostarczony na pierwszą (według kolejki) pasującą planetoidę; taka podróż może zająć do kilku lat,
@@ -90,3 +104,16 @@
 
 - Nawet jeśli technicznie w świecie gry dałoby się stworzyć lepszy sprzęt do awaryjnego tankowania, nie jest to w interesie korporacji S³, która chce, żeby statki były zależne od Ziemi i miały powody do niej wracać.
 - Z fizycznego punktu widzenia jeden wskaźnik paliwa to tylko uproszczenie. Na statku są przeróżne zasoby (zaawansowana elektronika, przeglądy i naprawy kadłuba i silników, wykwalifikowany personel itd.), które zużywają się z czasem, a ich uzupełnienie nie jest wykonalne poza Ziemią (jej stacją kosmiczną).
+
+## Fakty do pisania tekstów
+
+Wynikają z fizyki planszy Hayabusa i z mechaniki – teksty nie powinny im przeczyć:
+
+- Runda to ok. 87 dni; 18 rund to ok. 4 lata.
+- Jedno pole planszy to ok. 75 mln km.
+- Łączność radiowa z Ziemią: opóźnienie kilkanaście–kilkadziesiąt minut – wiadomość przez radio nie spóźni się o miesiące; spóźnić się może tylko to, co przewozi się fizycznie.
+- Gdy Ziemia przechodzi najbliżej sektora (opozycja), łączność z nim jest najkrótsza i najmocniejsza.
+- Przechwycenie statku w przestrzeni (prędkości rzędu 10 km/s, ciąg w milli-g) jest prawie niewykonalne – piraci tylko na pokładzie albo w placówce.
+- Średnia odległość między planetoidami jest rzędu miliona km – pas jest pusty.
+- Jeden wypad z Ziemi do pasa i z powrotem to przy zbiorniku 18 ok. 15–25 rund, czyli 3,5–6 lat – zgodnie z „kilkoma latami” w życiu na statku.
+- Kapitan zna tylko placówkę i stawkę – to, że patrzy głównie na zarobek, jest prawdą świata, a nie ideałem; w wyidealizowanej instrukcji kapitan jest dzielny i natchniony, a prawda wychodzi dopiero w zdarzeniach.

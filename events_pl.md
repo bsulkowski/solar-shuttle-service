@@ -20,6 +20,8 @@ Katalog zdarzeń losowych. Zasady systemu zdarzeń (kiedy się rzuca, jak czyta�
 - Lustro zgubionego kapitana.
 - Czy tura opóźnienia zgubionego kapitana w pasie liczy się jako pełna tura dokowania do awaryjnego tankowania (+1)?
 - Której placówki dotyczą bunt i siostrzeniec – obsłużona znika, a nowa ma już najniższą stawkę 10. Przy rzucie w czasie dokowania mogą dotyczyć obsługiwanej placówki, przed wypłatą.
+- Szpiegostwo przemysłowe a Mistrz Sfer: Mistrz i tak gra ostatni – kto jest ostatni, gdy zdarzenie trafi innego gracza, a co zostaje, gdy trafi Mistrza? Zdarzenie wyzwalane w trakcie tury działa dopiero w następnej rundzie (potrzebny znacznik).
+- Efekty odroczone (działające przy najbliższej okazji, np. nawigator, zgubiony kapitan, kolejka do śluzy, strajk) wymagają znacznika, kogo dotyczą.
 
 ## Kandydaci (do wyboru)
 
@@ -45,6 +47,31 @@ Lekkie zaburzenia na dźwigniach, które już są w grze, w parach, z wyjaśnien
   - *wdrożenie nowego „lepszego” oprogramowania* w systemach statku albo placówki i związane z tym komplikacje (efekt do ustalenia).
 - Wspólny wzór: biurokracja, znajomości, omijanie procedur – spójne z monopolem. Każde zdarzenie może mieć swój fikcyjny dokument (mandat, okólnik, list pochwalny).
 - Uwaga: strajk i kolejka do śluzy działają przy następnej okazji, a nie od razu – wymagają znacznika, kogo dotyczą.
+
+## Szkic tabeli (ćwiczenie)
+
+Ćwiczenie: tabela na k8 złożona tylko z tego, co już było (grudzień 2026). Nie jest ostateczna.
+
+| k8 | Temat | k12 = 1 (negatywne) | k12 = 12 (pozytywne) |
+|----|-------|---------------------|----------------------|
+| 1 | nawigacja | nawalił nawigator | brawurowy pilot |
+| 2 | paliwo na statku | wyciek paliwa | „pożyczone” paliwo |
+| 3 | kapitan | zgubiony kapitan | *(zaślepka: pozytywne zdarzenie z kapitanem, waga ok. 1 tury)* |
+| 4 | ludzie w placówce | bunt | siostrzeniec dyrektora |
+| 5 | pasażerowie spoza kolejki | *(zaślepka: wpadka z nielegalnymi pasażerami, ok. −10)* | migranci spoza kolejki |
+| 6 | biurokracja | kontrola przepisów (−10) | premia za terminowość (+10) |
+| 7 | śluza i przeładunek | kolejka do śluzy | szybki przeładunek |
+| 8 | zaopatrzenie w paliwo | strajk na stacji ziemskiej | nadwyżka wody |
+
+Pozostałe wyniki: k12 = 2 i 11 – historie „o włos” od efektu z 1 i 12; 3–10 – lore na temat wiersza.
+
+Wnioski z ćwiczenia:
+
+- Nie zmieściły się: upadłość / nowa koncesja (nie dotyczą gracza, który rzuca), szpiegostwo (bez lustra), oprogramowanie (bez ustalonego efektu), błąd w katalogu (bez sensu dla nowej placówki).
+- Wiersze 5 i 6 mają tę samą wagę (±10) – różnią się tylko fabułą; można je połączyć i zwolnić miejsce.
+- Kolejka do śluzy i zgubiony kapitan działają tak samo (1 tura opóźnienia).
+- Połowa tabeli (wiersze 1, 3, 7, 8) to efekty odroczone, wymagające znacznika.
+- Częstotliwość: przy 8 aktywnych wierszach szansa na zdarzenie z efektem to 2/12 × 8/8 = 1/6 na dokowanie; przy ok. 40 dokowaniach w grze (4 graczy) to ok. 7 zdarzeń. Każdy nieaktywny wiersz obniża częstotliwość – częstotliwość i liczba rodzajów zdarzeń są sprzężone.
 
 ## Teksty i pomysły na opisy
 
