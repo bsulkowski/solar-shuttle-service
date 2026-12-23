@@ -4,7 +4,7 @@ A board game about the early days of space travel in the inner Solar System – 
 
 *Gra planszowa o początkach lotów w wewnętrznym Układzie Słonecznym – pulpowa w klimacie, twarda science fiction w mechanice. Na planszy [Hayabusa](https://github.com/bsulkowski/hayabusa).*
 
-Work in progress – see the [design notes](notes_pl.md) (in Polish).
+Work in progress – see the [design notes](notes_pl.md) and the [random events](events_pl.md) (in Polish).
 
 ## Licence
 
