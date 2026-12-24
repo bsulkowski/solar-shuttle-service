@@ -79,6 +79,10 @@ Wnioski z ćwiczenia:
 - Pomysł na opis zdarzenia: korporacyjne generyczne życzenia świąteczne.
 - Rozwinięcie zdarzenia „technik nie dokręcił zaworu – wyciek paliwa”: technik w pośpiechu nie dokręcił zaworu w czasie rutynowej kontroli zbiorników, bo chciał zdążyć na obowiązkowe cykliczne spotkanie na temat wartości korporacji. Inna sprawa, że spokojnie by się wyrobił, ale zasłuchał się wcześniej w wiadomość od bliskich, którą właśnie otrzymał z okazji swoich urodzin.
 - Zdarzenie „Fire drill”: standardowe ćwiczenia z ewakuacji na statku. Personel medyczny udzielający właśnie pomocy nie zastosował się do procedur i pozostał na stanowisku. Pacjent otrzymał odpowiednią pomoc. Medycy otrzymali przykładną reprymendę. Wersja z przyjmowaniem porodu – byle nie wyszło za ciężko. Zgodnie z tradycją rodzice poprosili kapitana o nadanie imienia dziecku. Notatka projektowa (gracz jej nie czyta): jeśli gracz zorientuje się, że chodzi o niego, może wybrać imię.
+- Ceremonia powitania kapitana i załogi po przybyciu na planetoidę: dyrektor placówki i kapitan salutują w stronę Ziemi, wygłaszają oficjalne powitanie itd.
+- Po dostarczeniu ładunku na planetoidę, na której jest ekspedycja z Polski, w lokalnym sklepiku ustawia się długa kolejka po kiszone ogórki i inne specjały (jakaś tradycyjna kiełbasa?).
+- Gra w piłkarzyki 3D – inspiracja klasyczną piłką nożną w warunkach szczątkowej grawitacji, razem z jej miniaturowym odpowiednikiem; arena to przejrzysta kopuła w kształcie, a jakże, ośmiościanu ściętego (motyw z modeli pionków).
+- Dotarcie na miejsce spoczynku jednej z pierwszych sond, które dotarły do pasa planetoid.
 
 ## Pierwsze pomysły
 
