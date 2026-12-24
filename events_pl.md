@@ -84,6 +84,7 @@ Wnioski z ćwiczenia:
 - Gra w piłkarzyki 3D – inspiracja klasyczną piłką nożną w warunkach szczątkowej grawitacji, razem z jej miniaturowym odpowiednikiem; arena to przejrzysta kopuła w kształcie, a jakże, ośmiościanu ściętego (motyw z modeli pionków).
 - Dotarcie na miejsce spoczynku anonimowej sondy, wysłanej przez inną korporację, która próbuje przełamać monopol S³. Oficjalnie to misja badawcza – pobranie próbek; sprzątnięcie sondy jest załatwione przy okazji, a kapitan i załoga oficjalnie dementują wszelkie pogłoski o znalezisku. Przykład na to, jak korporacja dba o swój monopol. (Nie Dawn na orbicie Ceres – Ceres jest zbyt rozpoznawalna; w wyobrażalnej przyszłości działoby się tam coś więcej niż szczątki sondy.)
 
+- „Jako kolor roku został właśnie oficjalnie wybrany …” (pytanie do gracza). Dyrektor placówki odmówił przyjęcia całej partii ubrań w niemodnej już kolorystyce Deep Space Purple.
 ## Pierwsze pomysły
 
 Pierwotna lista, przed złagodzeniem: bunt na pokładzie / w placówce; mechanik nie dokręcił zaworu – wyciek paliwa; kapitan zabalował i został na planetoidzie w czasie odlotu – statek musi po niego wrócić; nawigator nadużywający środków odurzających – błędny kurs; kosmiczni piraci; zderzenie z nielegalną górą kosmicznych śmieci; nielegalni migranci / przemytnicy na statku; brak opłaconego abonamentu – placówka zostaje porzucona.
