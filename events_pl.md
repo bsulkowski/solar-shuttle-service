@@ -82,7 +82,7 @@ Wnioski z ćwiczenia:
 - Ceremonia powitania kapitana i załogi po przybyciu na planetoidę: dyrektor placówki i kapitan salutują w stronę Ziemi, wygłaszają oficjalne powitanie itd.
 - Po dostarczeniu ładunku na planetoidę, na której jest ekspedycja z Polski, w lokalnym sklepiku ustawia się długa kolejka po kiszone ogórki, kabanosy i inne specjały (kiszonki i kabanosy dobrze znoszą lata transportu).
 - Gra w piłkarzyki 3D – inspiracja klasyczną piłką nożną w warunkach szczątkowej grawitacji, razem z jej miniaturowym odpowiednikiem; arena to przejrzysta kopuła w kształcie, a jakże, ośmiościanu ściętego (motyw z modeli pionków).
-- Dotarcie na miejsce spoczynku jednej z pierwszych sond, które dotarły do pasa planetoid – sondy Dawn, która po zakończeniu misji (2018) została na orbicie Ceres; „miejsce spoczynku” to orbita, nie powierzchnia.
+- Dotarcie na miejsce spoczynku anonimowej sondy, wysłanej przez inną korporację, która próbuje przełamać monopol S³. Sonda zostaje przechwycona, a kapitan i załoga oficjalnie dementują wszelkie pogłoski o znalezisku. (Nie Dawn na orbicie Ceres – Ceres jest zbyt rozpoznawalna; w wyobrażalnej przyszłości działoby się tam coś więcej niż szczątki sondy.)
 
 ## Pierwsze pomysły
 
