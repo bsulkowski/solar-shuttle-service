@@ -56,6 +56,7 @@ Wnioski z dyskusji (analiza, nie ostateczna decyzja co do nazwy):
 - Zamówienie na kurs do placówki w pasie planetoid może oznaczać bardzo różne potrzeby: wymianę personelu w jedną albo drugą stronę, wysłanie policji korporacyjnej w celu zaprowadzenia porządku, dostarczenie cennych materiałów, wydobycie odkrytego złoża rzadkich surowców, pobranie próbek do badań.
 - Zasoby potrzebne do tych zadań są cały czas przewożone na statku, z nadwyżką – na wszelki wypadek. To tłumaczy też pulpowy klimat działania korporacji: statek latami wozi jakichś ludzi lub materiały, o których nie wiadomo, czy i gdzie w ogóle będą potrzebne.
 - Arbitralny limit liczby placówek oczekujących na obsługę wynika po prostu z korporacyjnych zarządzeń.
+- Monopol bywa podważany: inne korporacje próbują go przełamać, np. wysyłając własne sondy. S³ dba o monopol dyskretnie – przykład w zdarzeniu z anonimową sondą ([events_pl.md](events_pl.md)).
 - Solarne kredyty to waluta poza zasięgiem zwykłych śmiertelników.
 
 ## Kapitanowie
