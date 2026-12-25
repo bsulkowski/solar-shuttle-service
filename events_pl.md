@@ -83,7 +83,7 @@ Wnioski z ćwiczenia:
 - Po dostarczeniu ładunku na planetoidę, na której jest ekspedycja z Polski, w lokalnym sklepiku ustawia się długa kolejka po kiszone ogórki, kabanosy i inne specjały (kiszonki i kabanosy dobrze znoszą lata transportu).
 - Gra w piłkarzyki 3D – inspiracja klasyczną piłką nożną w warunkach szczątkowej grawitacji, razem z jej miniaturowym odpowiednikiem; arena to przejrzysta kopuła w kształcie, a jakże, ośmiościanu ściętego (motyw z modeli pionków).
 - Dotarcie na miejsce spoczynku anonimowej sondy, wysłanej przez inną korporację, która próbuje przełamać monopol S³. Oficjalnie to misja badawcza – pobranie próbek; sprzątnięcie sondy jest załatwione przy okazji, a kapitan i załoga oficjalnie dementują wszelkie pogłoski o znalezisku. Przykład na to, jak korporacja dba o swój monopol. (Nie Dawn na orbicie Ceres – Ceres jest zbyt rozpoznawalna; w wyobrażalnej przyszłości działoby się tam coś więcej niż szczątki sondy.)
-- „Jako kolor roku został właśnie oficjalnie wybrany …” (pytanie do gracza). Dyrektor placówki odmówił przyjęcia całej partii ubrań w niemodnej już kolorystyce Deep Space Purple. (Gra słów: Deep Space i Deep Purple; nawiązanie do kosmicznych nazw kolorów Pantone.)
+- Właśnie oficjalnie wybrano nowy kolor roku – opis go nie nazywa, gracze mogą sami puścić wodze wyobraźni. Dyrektor placówki odmówił przyjęcia całej partii ubrań w niemodnej już kolorystyce Deep Space Purple. (Gra słów: Deep Space i Deep Purple; nawiązanie do kosmicznych nazw kolorów Pantone.)
 
 ## Pierwsze pomysły
 

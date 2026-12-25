@@ -95,6 +95,7 @@ Mechanika gry. Świat gry i klimat są w [world_pl.md](world_pl.md), opisy zdarz
   - swobodne wyjaśnienie – z punktu widzenia zwykłego człowieka (ma to znaczenie zwłaszcza przy zdarzeniach neutralnych, np. opis, jak wspaniale siły policyjne korporacji spacyfikowały bunt na placówce),
   - krótka techniczna informacja o efekcie – w języku reguł gry.
 - Ton może być celowo przekorny – np. nagłówek sugeruje sukces, a jest to efekt negatywny.
+- Miejsce na odgrywanie roli: opisy nie zwracają się wprost do gracza i nie zaznaczają, że może coś dopowiedzieć – subtelnie zostawiają miejsce na kreatywność graczy. Bez łamania czwartej ściany: np. przy kolorze roku kapitan nie ma nic do jego wyboru, więc opis mówi o nowym kolorze, nie nazywając go; przy porodzie rodzice proszą kapitana o imię, a opis imienia nie podaje.
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
 
