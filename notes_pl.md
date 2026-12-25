@@ -75,14 +75,15 @@ Mechanika gry. Świat gry i klimat są w [world_pl.md](world_pl.md), opisy zdarz
 ### Zdarzenia losowe
 
 - Nadają grze koloru, ale nie zaburzają bardzo ekonomii optymalizacji – wpływ na rozgrywkę ma być łagodny.
-- Zdarzenia idą w pary: każde negatywne ma pozytywne lustro tej samej wagi, więc losowość średnio nie zmienia wyniku.
-- Opisy zdarzeń – ustalone, kandydaci, teksty i pierwsze pomysły – są w osobnym pliku: [events_pl.md](events_pl.md).
+- Bez wymogu „lustra” (pozytywnego odpowiednika tej samej wagi) dla każdego zdarzenia z efektem.
+- Wszystkie pomysły na zdarzenia – w jednej tabeli: [events_pl.md](events_pl.md). Na tym etapie bez przypisywania do wyników rzutu i bez wyraźnego podziału na zdarzenia pozytywne, negatywne i historie „o włos”.
+- Efekty odroczone (działające przy najbliższej okazji) wymagają znacznika, kogo dotyczą.
 - Jeden system zdarzeń losowych, tylko przy dokowaniu do placówki.
 - Rozważane i odłożone: osobne grupy zdarzeń dla manewrów z napędem i zdarzenia globalne (w turze neutralnej nie byłoby jak wybrać, której placówki dotyczą).
 - Rzut: obie kości z gry naraz, k8 i k12, do tego tabelka z opisem zdarzeń:
   - k12 = 12 – zdarzenie pozytywne,
   - k12 = 1 – zdarzenie negatywne,
-  - k8 – rodzaj zdarzenia; daje to naturalne pary (pozytywne i negatywne w tym samym wierszu); nie wszystkie wartości muszą być aktywne.
+  - k8 – rodzaj zdarzenia; nie wszystkie wartości muszą być aktywne.
 - Efekt fabularny gratis: k12 inne niż 1 i 12 też coś znaczy. Jeśli np. k8 = 4 to aktualizacja oprogramowania, to k12 bez wyzwalacza oznacza, że aktualizacja nie miała istotnego wpływu na manewr.
 - Opisy dla wszystkich wyników, także neutralnych – dla każdej kombinacji inny. Dzięki temu raczej się nie powtarzają, więc nie jest nudno, a dodają klimatu:
   - dla danej wartości k8 teksty trzymają się wokół jednego tematu – migrantów, kapitana, paliwa itp.,
