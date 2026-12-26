@@ -59,6 +59,7 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
 - W pasie planetoid: awaryjne tankowanie, 1 jednostka za pełną turę postoju.
 - Na wewnętrznych pierścieniach: prom, który zatrzyma się bez paliwa, dostaje od razu awaryjną dostawę paliwa z Ziemi – tyle, żeby dolecieć do stacji Ziemi. **[do ustalenia]** Ilość paliwa (wyliczenie: 4 jednostki wystarczają z każdego miejsca) i czy jest opłata.
+- Prom po awaryjnej dostawie z Ziemi, dopóki nie zadokuje na stacji Ziemi, dostaje obniżone wynagrodzenie z placówek. **[do ustalenia]** O połowę czy całkowicie; czy dostawa przysługuje już przy mniej niż 4 jednostkach paliwa (nie tylko przy 0).
 
 ## Placówki i wypłaty
 
