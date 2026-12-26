@@ -27,9 +27,14 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Bez zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach (zdjęty: mógł zostawić prom, który doleciał za blisko Słońca, bez żadnego dozwolonego ruchu).
 - Awaryjne tankowanie z Ziemi: prom, który zatrzyma się bez paliwa na wewnętrznym pierścieniu, dostaje paliwo przysłane z Ziemi (nie z wydobycia wody z planetoidy):
   - pomoc może nadejść od razu – zwykle już parę tur wcześniej wiadomo, że statek utknie, więc ekspedycję z paliwem planuje się z wyprzedzeniem,
-  - przylatuje mniejszy statek, latający tylko po wewnętrznych pierścieniach, z małą ilością paliwa – takie „koło dojazdowe”,
-  - kosztuje dodatkową opłatę w solarnych kredytach (rozważane było też dłuższe czekanie).
-- Do ustalenia: wysokość opłaty i ilość paliwa (tak, żeby celowe wyczerpanie paliwa nie było tańsze niż zwykły powrót na Ziemię); orbita Marsa – wyższy koszt pomocy albo zakaz. Uwaga: lot z prędkością 1 w kierunku przeciwnym do ruchu orbity Marsa oznacza faktyczne stanie w jednym miejscu planszy.
+  - przylatuje mniejszy statek, latający tylko po wewnętrznych pierścieniach, z małą ilością paliwa – takie „koło dojazdowe”, tylko tyle, żeby dolecieć do Ziemi,
+  - nie wchodzi w grę porządne tankowanie poza Ziemią na życzenie, nawet za dodatkową opłatą – cel jest taki, żeby zmusić statek do dotarcia na Ziemię i mu to umożliwić (według świata gry z innych powodów niż tylko paliwo),
+  - może nawet bez dodatkowej opłaty – stracony czas na manewry i tak będzie odczuwalny.
+- Ile paliwa trzeba, żeby z dowolnego miejsca na wewnętrznych pierścieniach dotrzeć do stacji Ziemi (wyliczenie w modelu referencyjnym, prom stoi z prędkością 0, każde położenie Ziemi):
+  - pierścień Ziemi (2): od 2 do 4 jednostek; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
+  - pierścień Marsa (3): zawsze wystarczą 2 jednostki, ale czekanie na Ziemię może trwać do 8 rund; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
+  - 4 jednostki wystarczają więc zawsze, z obu pierścieni – jedna reguła dla obu, bez osobnego traktowania orbity Marsa.
+- Do ustalenia: ilość paliwa w „kole dojazdowym” (wyliczenie wskazuje 4) i czy jest opłata. Uwaga: lot z prędkością 1 w kierunku przeciwnym do ruchu orbity Marsa oznacza faktyczne stanie w jednym miejscu planszy – po zatrzymaniu pomoc z Ziemi to rozwiązuje.
 
 ### Kolejność tur
 
