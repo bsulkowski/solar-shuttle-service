@@ -16,9 +16,9 @@ Kolumny „Nagłówek”, „Opis” i „Efekt” zawierają to, co przeczyta g
 | Kolejka do śluzy | Placówka ma jednego operatora śluzy, który akurat ma przerwę. | Obsługa placówki wymaga pełnej tury postoju, bez postoju w przelocie. | Działa tak samo jak zgubiony kapitan (1 tura opóźnienia). Efekt odroczony – wymaga znacznika. |
 | Szybki przeładunek | Załoga przeładowała po swojemu, z pominięciem procedur. | Awaryjne tankowanie możliwe w postoju w przelocie. | |
 | Błąd w katalogu | Urzędnik pomylił numer planetoidy i placówka od zawsze była gdzie indziej. | Placówka jest w rzeczywistości na sąsiednim polu – przesuń jej pionek. Wypłata dopiero po dotarciu do niej. | Dotyczy dolecenia do placówki. Jedno pole to ok. 75 mln km, więc placówka fizycznie się nie przeprowadza – myliła się tylko korporacyjna baza danych. Do ustalenia, kto wybiera sąsiednie pole (we wcześniejszej wersji – gracz). Koszt w praktyce: przeskok, czyli ok. 1 runda i 2 paliwa. |
-| Bunt na placówce | | Stawka placówki −1 poziom. | Do ustalenia, której placówki dotyczy: przy rzucie w czasie dokowania – obsługiwanej, przed wypłatą (nowa ma już najniższą stawkę 10). |
+| Bunt na placówce | | Stawka placówki −1 poziom. | Dotyczy obsługiwanej placówki – zdarzenie rozstrzyga się przed wypłatą. |
 | Pacyfikacja buntu | Siły policyjne korporacji wspaniale spacyfikowały bunt na placówce. | | Przykład zdarzenia bez efektu, w którym liczy się punkt widzenia zwykłego człowieka. |
-| Siostrzeniec dyrektora korpo w placówce | | Stawka placówki +1 poziom. | Jak przy buncie: obsługiwana placówka, przed wypłatą. |
+| Siostrzeniec dyrektora korpo w placówce | | Stawka placówki +1 poziom. | Dotyczy obsługiwanej placówki – zdarzenie rozstrzyga się przed wypłatą. |
 | Bunt na pokładzie | | | Z pierwszej listy pomysłów. |
 | Migranci spoza kolejki | Duża grupa zapłaciła „pod stołem”. | +10 kredytów. | Pojedynczej osoby nie stać na solarne kredyty; na statku jest sporo miejsca. |
 | Przemytnicy na statku | | | Z pierwszej listy pomysłów (razem z nielegalnymi migrantami). |

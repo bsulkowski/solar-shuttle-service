@@ -19,7 +19,7 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 1. Ziemię i Marsa stawia się na godzinie 1.
 2. Każdy gracz stawia swój prom na polu stacji Ziemi i ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa.
 3. Żeton Mistrza Sfer dostaje gracz, który ostatnio zrobił coś związanego z kosmosem, na przykład patrzył na gwiazdy.
-4. Gracze po kolei losują placówki w pasie planetoid – każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi.
+4. Gracze po kolei losują placówki w pasie planetoid – każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
 5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków.
 
 ## Przebieg rundy
@@ -65,9 +65,9 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 ## Placówki i wypłaty
 
-1. Prom, który zadokuje na polu placówki, obsługuje ją: gracz dostaje stawkę placówki w solarnych kredytach.
-2. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). **[do ustalenia]** Co, gdy losowanie trafi w pole z placówką.
-3. Przy dokowaniu do placówki rzuca się na zdarzenie losowe (niżej). **[do ustalenia]** Kolejność rzutu i wypłaty.
+1. Prom, który zadokuje na polu placówki, najpierw rzuca na zdarzenie losowe (niżej). Zdarzenie może zmienić wysokość wypłaty, a w skrajnym wypadku do obsługi nie dojdzie (np. placówka okaże się gdzie indziej albo trzeba czekać w kolejce do śluzy).
+2. Potem prom obsługuje placówkę: gracz dostaje stawkę placówki w solarnych kredytach.
+3. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). Jeśli losowanie trafi w pole, na którym już jest placówka, rzuca się jeszcze raz.
 
 ## Stawki
 

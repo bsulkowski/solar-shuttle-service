@@ -54,6 +54,8 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Gracze zarabiają solarne kredyty za obsługę placówek w pasie planetoid. Ładunek statku nie jest śledzony.
 - Na początku gry losuje się placówki do odwiedzenia (6 × liczba graczy) i oznacza je pionkami na planszy. Po obsłużeniu placówki losuje się kolejną, tak żeby liczba placówek była stała przez całą grę.
 - Każda placówka ma stawkę, wypłacaną graczowi, który ją odwiedzi.
+- Przy dokowaniu do placówki najpierw zdarzenie losowe, dopiero potem obsługa placówki: zdarzenie może wpłynąć na wysokość wypłaty, a w skrajnym wypadku do obsługi nie dojdzie (zmiana lokalizacji, kolejka do śluzy itd.).
+- Losowanie nowej placówki na pole z już istniejącą placówką: rzut się powtarza.
 - Gra nie śledzi, kiedy statek wróci z placówki na Ziemię – przy ograniczonym paliwie wiadomo, że prędzej czy później to nastąpi.
 - Założenie: awaryjne tankowanie i krążenie po bliskim obszarze pasa mają być mało opłacalne. Taka eksploatacja szybko wyczerpie wysokie stawki, a te rosną wszędzie poza nim. Placówek jest dużo, ale niewiele z nich to „rodzynki” z wysoką stawką.
 
@@ -117,4 +119,3 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 ## Do ustalenia
 
 - Warunek końca gry i warunek zwycięstwa (przy rosnących stawkach od długości gry zależy, ile znaczą zarobki z wczesnej fazy).
-- Co, gdy losowanie nowej placówki trafi w pole już zajęte przez placówkę.
