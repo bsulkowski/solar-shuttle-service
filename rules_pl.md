@@ -6,6 +6,8 @@ Szkic zasad dla graczy, po kolei – wersja do pierwszych testów, bez zdarzeń 
 
 Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pasem planetoid. Celem gry jest zarobienie jak największej liczby solarnych kredytów za obsługę placówek w pasie.
 
+Gra jest dla 2–5 graczy.
+
 ## Elementy
 
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
