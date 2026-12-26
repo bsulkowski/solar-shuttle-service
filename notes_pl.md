@@ -24,8 +24,12 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Gra śledzi tylko materiał pędny – resztą nie trzeba się przejmować, bo w praktyce ograniczenia paliwa wymuszają regularne powroty na Ziemię.
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
-  - bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach (chyba że przy stacji kosmicznej).
-- Rozważana alternatywa dla zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach: zakaz może być problematyczny, jeśli prom doleci za blisko Słońca. Zamiast niego prom, który zatrzyma się bez paliwa na wewnętrznym pierścieniu, może liczyć na awaryjne tankowanie – nie z wydobycia wody z planetoidy, tylko przez przysłanie paliwa z Ziemi. Może to oznaczać dłuższe czekanie albo dodatkową opłatę w solarnych kredytach.
+- Bez zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach (zdjęty: mógł zostawić prom, który doleciał za blisko Słońca, bez żadnego dozwolonego ruchu).
+- Awaryjne tankowanie z Ziemi: prom, który zatrzyma się bez paliwa na wewnętrznym pierścieniu, dostaje paliwo przysłane z Ziemi (nie z wydobycia wody z planetoidy):
+  - pomoc może nadejść od razu – zwykle już parę tur wcześniej wiadomo, że statek utknie, więc ekspedycję z paliwem planuje się z wyprzedzeniem,
+  - przylatuje mniejszy statek, latający tylko po wewnętrznych pierścieniach, z małą ilością paliwa – takie „koło dojazdowe”,
+  - kosztuje dodatkową opłatę w solarnych kredytach (rozważane było też dłuższe czekanie).
+- Do ustalenia: wysokość opłaty i ilość paliwa (tak, żeby celowe wyczerpanie paliwa nie było tańsze niż zwykły powrót na Ziemię); orbita Marsa – wyższy koszt pomocy albo zakaz. Uwaga: lot z prędkością 1 w kierunku przeciwnym do ruchu orbity Marsa oznacza faktyczne stanie w jednym miejscu planszy.
 
 ### Kolejność tur
 

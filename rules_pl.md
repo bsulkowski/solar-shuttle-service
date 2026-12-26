@@ -45,7 +45,6 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 ### Przepisy lotów
 
 - Paliwa musi być zawsze co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać.
-- Bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach, chyba że przy stacji kosmicznej.
 
 ### Dokowanie
 
@@ -59,6 +58,7 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 - Zapas paliwa to suma trzech k6 – trzech zbiorników. Pusty zbiornik: kość się zdejmuje.
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
 - W pasie planetoid: awaryjne tankowanie, 1 jednostka za pełną turę postoju.
+- Na wewnętrznych pierścieniach: prom, który zatrzyma się bez paliwa, dostaje od razu awaryjną dostawę paliwa z Ziemi za opłatą w solarnych kredytach. **[do ustalenia]** Wysokość opłaty, ilość paliwa, pierścień Marsa.
 
 ## Placówki i wypłaty
 
