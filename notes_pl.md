@@ -36,6 +36,7 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
   - pierścień Ziemi (2): od 2 do 4 jednostek; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
   - pierścień Marsa (3): zawsze wystarczą 2 jednostki, ale czekanie na Ziemię może trwać do 8 rund; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
   - 4 jednostki wystarczają więc zawsze, z obu pierścieni – jedna reguła dla obu, bez osobnego traktowania orbity Marsa.
+- Lot z prędkością 1 w kierunku przeciwnym do ruchu orbity Marsa oznacza faktyczne stanie w jednym miejscu planszy – po zatrzymaniu rozwiązuje to awaryjna dostawa z Ziemi.
 - Do ustalenia: czy obowiązkowe szkolenie na Ziemi kosztuje coś w grze (np. dodatkową turę postoju), czy wystarczy samo zadokowanie.
 
 ### Kolejność tur
