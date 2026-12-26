@@ -2,6 +2,8 @@
 
 Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w [rules_pl.md](rules_pl.md), świat gry i klimat w [world_pl.md](world_pl.md), zdarzenia losowe w [events_pl.md](events_pl.md).
 
+Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i bez wstawek fabularnych.
+
 ## Plansza i pionki
 
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).

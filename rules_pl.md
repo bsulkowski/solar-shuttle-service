@@ -1,7 +1,5 @@
 # S³: Solar Shuttle Service – instrukcja
 
-Szkic zasad dla graczy, po kolei – wersja do pierwszych testów, bez zdarzeń losowych. Na razie same reguły, bez wstawek fabularnych. Miejsca jeszcze nieustalone są oznaczone **[do ustalenia]**.
-
 ## Cel gry
 
 Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pasem planetoid. Celem gry jest zarobienie jak największej liczby solarnych kredytów za obsługę placówek w pasie.
