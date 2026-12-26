@@ -25,7 +25,7 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 Runda odpowiada ok. 87 dniom.
 
 1. **Tura neutralna.** Gracz z żetonem Mistrza Sfer:
-   - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole),
+   - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole) – Mars nie pełni w grze żadnej funkcji, pokazuje tylko, jak porusza się jego pierścień,
    - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
    - przekazuje żeton graczowi po lewej.
 2. **Tury graczy.** Zaczyna gracz, który właśnie dostał żeton, potem kolejni gracze w lewo. Mistrz Sfer, który wykonał turę neutralną, gra ostatni. W następnej rundzie turę neutralną wykonuje nowy posiadacz żetonu.

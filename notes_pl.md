@@ -6,6 +6,7 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 - Pionki: dedykowane (modele 3D do druku) albo uniwersalne – z osobnego projektu Universal Board Game Pieces.
+- Mars nie wpływa na przebieg gry, ale jego położenie się śledzi: przypomina i uwidacznia, jak ruch na orbicie Marsa (1 pole na rundę) różni się od orbity Ziemi (2 pola).
 
 ## Mechanika
 
@@ -117,4 +118,3 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 
 - Warunek końca gry i warunek zwycięstwa (przy rosnących stawkach od długości gry zależy, ile znaczą zarobki z wczesnej fazy).
 - Co, gdy losowanie nowej placówki trafi w pole już zajęte przez placówkę.
-- Mars: na razie nie gra żadnej roli – tylko jedna z wewnętrznych orbit z zakazem postoju bez paliwa.
