@@ -72,11 +72,19 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
 - Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
 
-| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | czarny pierścień |
-|--------|-----------------|--------------------|---------------------|------------------|
-| biały | 10 | 20 | 40 | 80 |
-| żółty | 13 | 25 | 50 | 100 |
-| pomarańczowy | 16 | 32 | 64 | 125 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień |
+|--------|-----------------|--------------------|---------------------|
+| biały | 10 | 20 | 40 |
+| żółty | 13 | 25 | 50 |
+| pomarańczowy | 16 | 32 | 64 |
+
+- W 30 rundach każda placówka podbija się najwyżej 5 razy, więc najwyższa możliwa stawka to 50 (żółty z fioletowym pierścieniem); czarny pierścień (80, 100, 125) nie jest potrzebny. Pionki wystarczyłyby na 54 rundy.
+
+### Długość gry
+
+- 30 rund – 5 okrążeń Ziemi. Ewentualne poprawki do balansu po testowych rozgrywkach.
+- Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 30 rundach każdy gracz wraca na Ziemię raz–dwa razy. Przy 4 graczach i ok. 45 s na turę runda trwa ok. 3–4 min, gra ok. 1,5–2 h (do sprawdzenia na testach).
+- Licznik okrążeń: kość k6 stawiana na obrazku Ziemi; przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
 
 ### Śledzenie
 
@@ -115,4 +123,4 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 
 ## Do ustalenia
 
-- Warunek końca gry i warunek zwycięstwa (przy rosnących stawkach od długości gry zależy, ile znaczą zarobki z wczesnej fazy).
+- Warunek zwycięstwa (najwięcej kredytów?) i remis.

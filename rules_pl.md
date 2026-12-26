@@ -7,17 +7,18 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
 - pionki planet: Ziemi i Marsa,
 - pionek promu dla każdego gracza i znacznik prędkości,
-- pionki placówek w trzech kolorach – białe, żółte, pomarańczowe – oraz pierścienie: czerwone, fioletowe, czarne,
+- pionki placówek w trzech kolorach – białe, żółte, pomarańczowe – oraz pierścienie: czerwone i fioletowe,
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
 - kości k12 i k8 – do losowania placówek i zdarzeń,
 - żeton Mistrza Sfer,
+- kość k6 – licznik okrążeń Ziemi,
 - karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
 - żetony solarnych kredytów o nominałach 1, 5, 20 i 100,
 - tabela zdarzeń losowych.
 
 ## Przygotowanie
 
-1. Ziemię i Marsa stawia się na godzinie 1.
+1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k6 – stawia się na 1 na obrazku Ziemi przy polu stacji.
 2. Każdy gracz stawia swój prom na polu stacji Ziemi, ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa – i bierze kartę licencji.
 3. Żeton Mistrza Sfer dostaje gracz, który ostatnio zrobił coś związanego z kosmosem, na przykład patrzył na gwiazdy.
 4. Gracze po kolei losują placówki w pasie planetoid – każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
@@ -29,6 +30,7 @@ Runda odpowiada ok. 87 dniom.
 
 1. **Tura neutralna.** Gracz z żetonem Mistrza Sfer:
    - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole) – Mars nie pełni w grze żadnej funkcji, pokazuje tylko, jak porusza się jego pierścień,
+   - gdy Ziemia wróci na godzinę 1, przekręca licznik okrążeń o 1,
    - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
    - przekazuje żeton graczowi po lewej.
 2. **Tury graczy.** Zaczyna gracz, który właśnie dostał żeton, potem kolejni gracze w lewo. Mistrz Sfer, który wykonał turę neutralną, gra ostatni. W następnej rundzie turę neutralną wykonuje nowy posiadacz żetonu.
@@ -74,15 +76,13 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Ta sama tabela jest na karcie licencji.
 
-| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | czarny pierścień |
-|--------|-----------------|--------------------|---------------------|------------------|
-| biały | 10 | 20 | 40 | 80 |
-| żółty | 13 | 25 | 50 | 100 |
-| pomarańczowy | 16 | 32 | 64 | 125 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień |
+|--------|-----------------|--------------------|---------------------|
+| biały | 10 | 20 | 40 |
+| żółty | 13 | 25 | 50 |
+| pomarańczowy | 16 | 32 | 64 |
 
-Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → czarny).
-
-**[do ustalenia]** Co po najwyższym poziomie (pomarańczowy z czarnym pierścieniem).
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy).
 
 ## Zdarzenia losowe
 
@@ -94,4 +94,6 @@ Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały
 
 ## Koniec gry
 
-**[do ustalenia]** Kiedy gra się kończy i kto wygrywa.
+Gra trwa 30 rund – 5 okrążeń Ziemi. Gdy licznik okrążeń pokaże 6, ta runda jest ostatnia.
+
+**[do ustalenia]** Kto wygrywa (najwięcej kredytów?) i co przy remisie.
