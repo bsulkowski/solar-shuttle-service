@@ -25,6 +25,7 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
   - bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach (chyba że przy stacji kosmicznej).
+- Rozważana alternatywa dla zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach: zakaz może być problematyczny, jeśli prom doleci za blisko Słońca. Zamiast niego prom, który zatrzyma się bez paliwa na wewnętrznym pierścieniu, może liczyć na awaryjne tankowanie – nie z wydobycia wody z planetoidy, tylko przez przysłanie paliwa z Ziemi. Może to oznaczać dłuższe czekanie albo dodatkową opłatę w solarnych kredytach.
 
 ### Kolejność tur
 
