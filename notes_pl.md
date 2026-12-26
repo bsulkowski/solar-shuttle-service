@@ -1,6 +1,6 @@
 # S³: Solar Shuttle Service – notatki
 
-Mechanika gry. Świat gry i klimat są w [world_pl.md](world_pl.md), opisy zdarzeń losowych w [events_pl.md](events_pl.md).
+Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w [rules_pl.md](rules_pl.md), świat gry i klimat w [world_pl.md](world_pl.md), zdarzenia losowe w [events_pl.md](events_pl.md).
 
 ## Plansza i pionki
 

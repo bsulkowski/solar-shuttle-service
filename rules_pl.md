@@ -1,0 +1,100 @@
+# S³: Solar Shuttle Service – instrukcja
+
+Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych. Miejsca jeszcze nieustalone są oznaczone **[do ustalenia]**.
+
+## Elementy
+
+- plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
+- pionek promu dla każdego gracza i znacznik prędkości,
+- pionki placówek w trzech kolorach – białe, żółte, pomarańczowe – oraz pierścienie: czerwone, fioletowe, czarne,
+- trzy kości k6 dla każdego gracza – zbiorniki paliwa,
+- kości k12 i k8 – do losowania placówek i zdarzeń,
+- żeton Mistrza Sfer,
+- żetony solarnych kredytów o nominałach 1, 5, 20 i 100,
+- tabela zdarzeń losowych.
+
+## Przygotowanie
+
+1. Każdy gracz stawia swój prom na polu stacji Ziemi i ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa.
+2. Losuje się placówki w pasie planetoid: 6 × liczba graczy. Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi.
+3. Jedna trzecia placówek dostaje stawkę 10 (biały pionek), jedna trzecia 13 (żółty), jedna trzecia 16 (pomarańczowy).
+4. **[do ustalenia]** Położenie Ziemi i Marsa na początku gry, kto dostaje żeton Mistrza Sfer, początkowe kredyty.
+
+## Przebieg rundy
+
+Runda odpowiada ok. 87 dniom.
+
+1. **Tura neutralna.** Gracz z żetonem Mistrza Sfer:
+   - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole),
+   - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
+   - przekazuje żeton graczowi po lewej.
+2. **Tury graczy.** Zaczyna gracz, który właśnie dostał żeton, potem kolejni gracze w lewo. Mistrz Sfer, który wykonał turę neutralną, gra ostatni. W następnej rundzie turę neutralną wykonuje nowy posiadacz żetonu.
+
+## Tura gracza
+
+1. **Ruch po orbicie.** Prom przesuwa się razem z pierścieniem, na którym stoi; znacznik prędkości przesuwa się razem z nim. W pasie planetoid (pierścienie 4–6) nic się nie przesuwa. Prom na polu stacji Ziemi porusza się razem z Ziemią; odlatując, na początku tury wraca na pole Ziemi zamiast ruchu po orbicie.
+2. **Ruch własny** według modelu referencyjnego planszy:
+   - prom ma prędkość własną 0–2 pola na rundę w dowolnym kierunku,
+   - w turze prędkość można zmienić dwa razy, za każdym razem najwyżej o 1 pole w dowolnym kierunku: raz przed ruchem i raz po ruchu,
+   - każde pole zmiany prędkości kosztuje 1 jednostkę paliwa; lot ze stałą prędkością nic nie kosztuje,
+   - między zmianami prom przesuwa się o swoją prędkość,
+   - prędkość ponad 2 jest zakazana, a pierścień 1 jest zamknięty.
+
+Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoju do prędkości 2 kosztuje 2; hamowanie z prędkości 2 do postoju po jednym polu kosztuje 2. Więcej przykładów: [przykładowe trasy](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes_pl.md).
+
+### Przepisy lotów
+
+- Paliwa musi być zawsze co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać.
+- Bez paliwa nie wolno się zatrzymywać na wewnętrznych orbitach, chyba że przy stacji kosmicznej.
+
+### Dokowanie
+
+- Prom jest zadokowany, gdy ma prędkość 0 na polu celu – na początku tury, na końcu albo pomiędzy (postój w przelocie: −1 przed ruchem, dokowanie, +1 po ruchu).
+- Przy Ziemi zadokowany prom stawia się na polu stacji.
+- Obsługa placówki to krótkie działanie: wystarczy postój w przelocie.
+- Awaryjne tankowanie to długie działanie: wymaga pełnej tury postoju – prom ma prędkość 0 i w ogóle jej nie zmienia.
+
+## Paliwo
+
+- Zapas paliwa to suma trzech k6 – trzech zbiorników. Pusty zbiornik: kość się zdejmuje.
+- Na stacji Ziemi tankuje się do pełna (18), za darmo.
+- W pasie planetoid: awaryjne tankowanie, 1 jednostka za pełną turę postoju.
+
+## Placówki i wypłaty
+
+1. Prom, który zadokuje na polu placówki, obsługuje ją: gracz dostaje stawkę placówki w solarnych kredytach.
+2. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). **[do ustalenia]** Co, gdy losowanie trafi w pole z placówką.
+3. Przy dokowaniu do placówki rzuca się na zdarzenie losowe (niżej). **[do ustalenia]** Kolejność rzutu i wypłaty.
+
+## Stawki
+
+Stawka placówki to wartość koloru pionka pomnożona przez mnożnik pierścienia:
+
+| Pionek | Wartość |
+|--------|---------|
+| biały | 10 |
+| żółty | 13 |
+| pomarańczowy | 16 |
+
+| Pierścień | Mnożnik |
+|-----------|---------|
+| bez pierścienia | ×1 |
+| czerwony | ×2 |
+| fioletowy | ×4 |
+| czarny | ×8 |
+
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → czarny).
+
+**[do ustalenia]** Czy stawki z pierścieniami liczy się dokładnie według HSN (25, 50, 100, 125), czy z mnożenia (26, 52, 104, 128). Co po najwyższym poziomie (pomarańczowy z czarnym pierścieniem).
+
+## Zdarzenia losowe
+
+- Przy dokowaniu do placówki gracz rzuca k8 i k12.
+- k12 = 12 – zdarzenie pozytywne, k12 = 1 – zdarzenie negatywne; pozostałe wyniki – sam opis zdarzenia, zwykle bez wpływu na grę.
+- k8 wskazuje rodzaj zdarzenia w tabeli zdarzeń. **[do ustalenia]** Tabela – pomysły na zdarzenia są w [events_pl.md](events_pl.md).
+- Opis zdarzenia: oficjalny nagłówek, wyjaśnienie, a jeśli zdarzenie zmienia coś w grze – efekt.
+- Zdarzenie, które działa przy najbliższej okazji, oznacza się znacznikiem przy promie gracza.
+
+## Koniec gry
+
+**[do ustalenia]** Kiedy gra się kończy i kto wygrywa.
