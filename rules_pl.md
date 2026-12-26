@@ -17,7 +17,7 @@ Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pas
 - żeton Mistrza Sfer,
 - kość k6 – licznik okrążeń Ziemi,
 - karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
-- żetony solarnych kredytów o nominałach 1, 5, 20 i 100,
+- żetony solarnych kredytów o nominałach 1, 5, 20 i 100.
 
 ## Przygotowanie
 
