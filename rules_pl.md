@@ -1,6 +1,6 @@
 # S³: Solar Shuttle Service – instrukcja
 
-Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych. Miejsca jeszcze nieustalone są oznaczone **[do ustalenia]**.
+Szkic zasad dla graczy, po kolei – wersja do pierwszych testów, bez zdarzeń losowych. Na razie same reguły, bez wstawek fabularnych. Miejsca jeszcze nieustalone są oznaczone **[do ustalenia]**.
 
 ## Cel gry
 
@@ -13,12 +13,11 @@ Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pas
 - pionek promu dla każdego gracza i znacznik prędkości,
 - pionki placówek w trzech kolorach – białe, żółte, pomarańczowe – oraz pierścienie: czerwone i fioletowe,
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
-- kości k12 i k8 – do losowania placówek i zdarzeń,
+- kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,
 - kość k6 – licznik okrążeń Ziemi,
 - karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
 - żetony solarnych kredytów o nominałach 1, 5, 20 i 100,
-- tabela zdarzeń losowych.
 
 ## Przygotowanie
 
@@ -72,9 +71,8 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 ## Placówki i wypłaty
 
-1. Prom, który zadokuje na polu placówki, najpierw rzuca na zdarzenie losowe (niżej). Zdarzenie może zmienić wysokość wypłaty, a w skrajnym wypadku do obsługi nie dojdzie (np. placówka okaże się gdzie indziej albo trzeba czekać w kolejce do śluzy).
-2. Potem prom obsługuje placówkę: gracz dostaje stawkę placówki w solarnych kredytach.
-3. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). Jeśli losowanie trafi w pole, na którym już jest placówka, rzuca się jeszcze raz.
+1. Prom, który zadokuje na polu placówki, obsługuje ją: gracz dostaje stawkę placówki w solarnych kredytach.
+2. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). Jeśli losowanie trafi w pole, na którym już jest placówka, rzuca się jeszcze raz.
 
 ## Stawki
 
@@ -87,14 +85,6 @@ Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](h
 | pomarańczowy | 16 | 32 | 64 |
 
 Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy).
-
-## Zdarzenia losowe
-
-- Przy dokowaniu do placówki gracz rzuca k8 i k12.
-- k12 = 12 – zdarzenie pozytywne, k12 = 1 – zdarzenie negatywne; pozostałe wyniki – sam opis zdarzenia, zwykle bez wpływu na grę.
-- k8 wskazuje rodzaj zdarzenia w tabeli zdarzeń. **[do ustalenia]** Tabela – pomysły na zdarzenia są w [events_pl.md](events_pl.md).
-- Opis zdarzenia: oficjalny nagłówek, wyjaśnienie, a jeśli zdarzenie zmienia coś w grze – efekt.
-- Zdarzenie, które działa przy najbliższej okazji, oznacza się znacznikiem przy promie gracza.
 
 ## Koniec gry
 
