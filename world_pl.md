@@ -103,6 +103,8 @@ Wnioski z dyskusji (analiza, nie ostateczna decyzja co do nazwy):
 
 ### Awaryjne tankowanie i zasoby statku
 
+- Awaryjna dostawa paliwa z Ziemi na wewnętrzne pierścienie jest bezpłatna – PR-owo przedstawiana jako hojność i troska Ziemi.
+- Utknięcie na wewnętrznych pierścieniach to błąd w sztuce: kapitan traci licencję na obsługę placówek do czasu wizyty na Ziemi i odbycia obowiązkowego szkolenia z nawigacji – coś jak ponowny egzamin na prawo jazdy po przekroczeniu limitu punktów karnych.
 - Nawet jeśli technicznie w świecie gry dałoby się stworzyć lepszy sprzęt do awaryjnego tankowania, nie jest to w interesie korporacji S³, która chce, żeby statki były zależne od Ziemi i miały powody do niej wracać.
 - Z fizycznego punktu widzenia jeden wskaźnik paliwa to tylko uproszczenie. Na statku są przeróżne zasoby (zaawansowana elektronika, przeglądy i naprawy kadłuba i silników, wykwalifikowany personel itd.), które zużywają się z czasem, a ich uzupełnienie nie jest wykonalne poza Ziemią (jej stacją kosmiczną).
 

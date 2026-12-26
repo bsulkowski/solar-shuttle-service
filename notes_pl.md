@@ -25,18 +25,18 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
 - Bez zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach (zdjęty: mógł zostawić prom, który doleciał za blisko Słońca, bez żadnego dozwolonego ruchu).
-- Awaryjne tankowanie z Ziemi: prom, który zatrzyma się bez paliwa na wewnętrznym pierścieniu, dostaje paliwo przysłane z Ziemi (nie z wydobycia wody z planetoidy):
-  - pomoc może nadejść od razu – zwykle już parę tur wcześniej wiadomo, że statek utknie, więc ekspedycję z paliwem planuje się z wyprzedzeniem,
+- Awaryjne tankowanie z Ziemi: prom, który zatrzyma się na wewnętrznym pierścieniu, mając mniej niż 4 jednostki paliwa, dostaje paliwo przysłane z Ziemi (nie z wydobycia wody z planetoidy) – uzupełnienie do 4:
+  - pomoc nadchodzi od razu – zwykle już parę tur wcześniej wiadomo, że statek utknie, więc ekspedycję z paliwem planuje się z wyprzedzeniem,
   - przylatuje mniejszy statek, latający tylko po wewnętrznych pierścieniach, z małą ilością paliwa – takie „koło dojazdowe”, tylko tyle, żeby dolecieć do Ziemi,
   - nie wchodzi w grę porządne tankowanie poza Ziemią na życzenie, nawet za dodatkową opłatą – cel jest taki, żeby zmusić statek do dotarcia na Ziemię i mu to umożliwić (według świata gry z innych powodów niż tylko paliwo),
-  - może nawet bez dodatkowej opłaty – stracony czas na manewry i tak będzie odczuwalny.
+  - bez opłaty – stracony czas na manewry i tak jest odczuwalny,
+  - próg 4 zamiast 0: prom z resztką paliwa, która nie wystarcza na powrót, nie musi jej najpierw celowo spalać.
+- Po awaryjnej dostawie z Ziemi statek traci licencję na obsługę placówek do czasu wizyty na Ziemi i odbycia obowiązkowego szkolenia z nawigacji – do tego czasu nie dostaje wynagrodzenia z placówek. Zniechęca to sprytnych kapitanów, którzy chcieliby kursować tylko między pierścieniem Marsa a planetoidami. Wymaga znacznika przy promie.
 - Ile paliwa trzeba, żeby z dowolnego miejsca na wewnętrznych pierścieniach dotrzeć do stacji Ziemi (wyliczenie w modelu referencyjnym, prom stoi z prędkością 0, każde położenie Ziemi):
   - pierścień Ziemi (2): od 2 do 4 jednostek; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
   - pierścień Marsa (3): zawsze wystarczą 2 jednostki, ale czekanie na Ziemię może trwać do 8 rund; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
   - 4 jednostki wystarczają więc zawsze, z obu pierścieni – jedna reguła dla obu, bez osobnego traktowania orbity Marsa.
-- Zniechęcenie sprytnych kapitanów, którzy chcieliby kursować tylko między pierścieniem Marsa a planetoidami: po awaryjnym tankowaniu z Ziemi, dopóki statek nie doleci na Ziemię, wynagrodzenie z placówek jest obniżone – o połowę, a może całkowicie (do ustalenia).
-- Rozważane: awaryjne tankowanie z Ziemi przysługuje, gdy statek przy zatrzymaniu ma mniej niż 4 jednostki paliwa, nie tylko 0.
-- Do ustalenia: ilość paliwa w „kole dojazdowym” (wyliczenie wskazuje 4) i czy jest opłata. Uwaga: lot z prędkością 1 w kierunku przeciwnym do ruchu orbity Marsa oznacza faktyczne stanie w jednym miejscu planszy – po zatrzymaniu pomoc z Ziemi to rozwiązuje.
+- Do ustalenia: czy obowiązkowe szkolenie na Ziemi kosztuje coś w grze (np. dodatkową turę postoju), czy wystarczy samo zadokowanie.
 
 ### Kolejność tur
 
