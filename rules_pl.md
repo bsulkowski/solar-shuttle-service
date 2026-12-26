@@ -11,13 +11,14 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
 - kości k12 i k8 – do losowania placówek i zdarzeń,
 - żeton Mistrza Sfer,
+- karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
 - żetony solarnych kredytów o nominałach 1, 5, 20 i 100,
 - tabela zdarzeń losowych.
 
 ## Przygotowanie
 
 1. Ziemię i Marsa stawia się na godzinie 1.
-2. Każdy gracz stawia swój prom na polu stacji Ziemi i ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa.
+2. Każdy gracz stawia swój prom na polu stacji Ziemi, ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa – i bierze kartę licencji.
 3. Żeton Mistrza Sfer dostaje gracz, który ostatnio zrobił coś związanego z kosmosem, na przykład patrzył na gwiazdy.
 4. Gracze po kolei losują placówki w pasie planetoid – każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
 5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków.
@@ -61,7 +62,7 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
 - W pasie planetoid: awaryjne tankowanie, 1 jednostka za pełną turę postoju.
 - Na wewnętrznych pierścieniach: prom, który zatrzyma się, mając mniej niż 4 jednostki paliwa, dostaje od razu bezpłatną awaryjną dostawę paliwa z Ziemi – uzupełnienie do 4.
-- Po awaryjnej dostawie prom traci licencję na obsługę placówek: dopóki nie zadokuje na stacji Ziemi, nie dostaje wynagrodzenia z placówek. Oznacza się to znacznikiem przy promie.
+- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek: dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie dostaje wynagrodzenia z placówek.
 
 ## Placówki i wypłaty
 
@@ -71,24 +72,17 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 ## Stawki
 
-Stawka placówki to wartość koloru pionka pomnożona przez mnożnik pierścienia:
+Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Ta sama tabela jest na karcie licencji.
 
-| Pionek | Wartość |
-|--------|---------|
-| biały | 10 |
-| żółty | 13 |
-| pomarańczowy | 16 |
-
-| Pierścień | Mnożnik |
-|-----------|---------|
-| bez pierścienia | ×1 |
-| czerwony | ×2 |
-| fioletowy | ×4 |
-| czarny | ×8 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | czarny pierścień |
+|--------|-----------------|--------------------|---------------------|------------------|
+| biały | 10 | 20 | 40 | 80 |
+| żółty | 13 | 25 | 50 | 100 |
+| pomarańczowy | 16 | 32 | 64 | 125 |
 
 Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → czarny).
 
-**[do ustalenia]** Czy stawki z pierścieniami liczy się dokładnie według HSN (25, 50, 100, 125), czy z mnożenia (26, 52, 104, 128). Co po najwyższym poziomie (pomarańczowy z czarnym pierścieniem).
+**[do ustalenia]** Co po najwyższym poziomie (pomarańczowy z czarnym pierścieniem).
 
 ## Zdarzenia losowe
 

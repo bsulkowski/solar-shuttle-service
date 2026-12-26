@@ -32,7 +32,7 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
   - nie wchodzi w grę porządne tankowanie poza Ziemią na życzenie, nawet za dodatkową opłatą – cel jest taki, żeby zmusić statek do dotarcia na Ziemię i mu to umożliwić (według świata gry z innych powodów niż tylko paliwo),
   - bez opłaty – stracony czas na manewry i tak jest odczuwalny,
   - próg 4 zamiast 0: prom z resztką paliwa, która nie wystarcza na powrót, nie musi jej najpierw celowo spalać.
-- Po awaryjnej dostawie z Ziemi statek traci licencję na obsługę placówek do czasu wizyty na Ziemi i odbycia obowiązkowego szkolenia z nawigacji – do tego czasu nie dostaje wynagrodzenia z placówek. Zniechęca to sprytnych kapitanów, którzy chcieliby kursować tylko między pierścieniem Marsa a planetoidami. Wymaga znacznika przy promie.
+- Po awaryjnej dostawie z Ziemi statek traci licencję na obsługę placówek do czasu wizyty na Ziemi i odbycia obowiązkowego szkolenia z nawigacji – do tego czasu nie dostaje wynagrodzenia z placówek. Zniechęca to sprytnych kapitanów, którzy chcieliby kursować tylko między pierścieniem Marsa a planetoidami. Zamiast znacznika – karta licencji na obsługę placówek (z tabelą stawek jako ściągawką): po awaryjnym tankowaniu gracz ją traci do wizyty na Ziemi.
 - Ile paliwa trzeba, żeby z dowolnego miejsca na wewnętrznych pierścieniach dotrzeć do stacji Ziemi (wyliczenie w modelu referencyjnym, prom stoi z prędkością 0, każde położenie Ziemi):
   - pierścień Ziemi (2): od 2 do 4 jednostek; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
   - pierścień Marsa (3): zawsze wystarczą 2 jednostki, ale czekanie na Ziemię może trwać do 8 rund; z 4 jednostkami najwyżej 5 rund (średnio ok. 3),
@@ -70,16 +70,13 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki oznacza się kolorami pionków:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
 
-| Oznaczenie | Stawka |
-|------------|--------|
-| biały pionek | 10 |
-| żółty pionek | 13 |
-| pomarańczowy pionek | 16 |
-| pionek + czerwony pierścień | ×2 |
-| pionek + fioletowy pierścień | ×4 |
-| pionek + czarny pierścień | ×8 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | czarny pierścień |
+|--------|-----------------|--------------------|---------------------|------------------|
+| biały | 10 | 20 | 40 | 80 |
+| żółty | 13 | 25 | 50 | 100 |
+| pomarańczowy | 16 | 32 | 64 | 125 |
 
 ### Śledzenie
 
