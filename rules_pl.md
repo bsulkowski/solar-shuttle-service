@@ -5,6 +5,7 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 ## Elementy
 
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
+- pionki planet: Ziemi i Marsa,
 - pionek promu dla każdego gracza i znacznik prędkości,
 - pionki placówek w trzech kolorach – białe, żółte, pomarańczowe – oraz pierścienie: czerwone, fioletowe, czarne,
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
@@ -15,10 +16,11 @@ Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych
 
 ## Przygotowanie
 
-1. Każdy gracz stawia swój prom na polu stacji Ziemi i ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa.
-2. Losuje się placówki w pasie planetoid: 6 × liczba graczy. Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi.
-3. Jedna trzecia placówek dostaje stawkę 10 (biały pionek), jedna trzecia 13 (żółty), jedna trzecia 16 (pomarańczowy).
-4. **[do ustalenia]** Położenie Ziemi i Marsa na początku gry, kto dostaje żeton Mistrza Sfer, początkowe kredyty.
+1. Ziemię i Marsa stawia się na godzinie 1.
+2. Każdy gracz stawia swój prom na polu stacji Ziemi i ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa.
+3. Żeton Mistrza Sfer dostaje gracz, który ostatnio zrobił coś związanego z kosmosem, na przykład patrzył na gwiazdy.
+4. Gracze po kolei losują placówki w pasie planetoid – każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi.
+5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków.
 
 ## Przebieg rundy
 
