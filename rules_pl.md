@@ -2,6 +2,10 @@
 
 Szkic zasad dla graczy, po kolei. Na razie same reguły, bez wstawek fabularnych. Miejsca jeszcze nieustalone są oznaczone **[do ustalenia]**.
 
+## Cel gry
+
+Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pasem planetoid. Celem gry jest zarobienie jak największej liczby solarnych kredytów za obsługę placówek w pasie.
+
 ## Elementy
 
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
@@ -96,4 +100,4 @@ Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały
 
 Gra trwa 30 rund – 5 okrążeń Ziemi. Gdy licznik okrążeń pokaże 6, ta runda jest ostatnia.
 
-**[do ustalenia]** Kto wygrywa (najwięcej kredytów?) i co przy remisie.
+Celem gry jest zarobienie jak największej liczby kredytów. Na koniec każdy gracz porównuje swój wynik z innymi – gra nie wyłania jednego zwycięzcy.

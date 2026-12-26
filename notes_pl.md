@@ -12,6 +12,7 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 
 ### Gracze i promy
 
+- Celem gry jest zarobienie jak największej liczby kredytów. Rozstrzyganie jedynego zwycięzcy nie jest do niczego potrzebne: konkurencja jest po to, żeby była presja i punkt odniesienia do optymalizacji wyniku, a nie żeby dzielić na zwycięzców i przegranych.
 - 2–5 graczy.
 - Każdy gracz jest kapitanem jednego promu, który zaczyna przy ziemskiej stacji kosmicznej.
 - Promy latają według [modelu referencyjnego](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#model-referencyjny) planszy Hayabusa.
@@ -120,7 +121,3 @@ Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w
 - Miejsce na odgrywanie roli: opisy nie zwracają się wprost do gracza i nie zaznaczają, że może coś dopowiedzieć – subtelnie zostawiają miejsce na kreatywność graczy. Bez łamania czwartej ściany: np. przy kolorze roku kapitan nie ma nic do jego wyboru, więc opis mówi o nowym kolorze, nie nazywając go; przy porodzie rodzice proszą kapitana o imię, a opis imienia nie podaje.
 - Wersja lite: rzut kośćmi i odczytanie wyniku z książeczki. Wersja pudełkowa: dedykowane karty (96 kart da się jeszcze sensownie potasować).
 - Rozważana i odłożona alternatywa: ciągnięcie karty ze stosu zdarzeń losowych.
-
-## Do ustalenia
-
-- Warunek zwycięstwa (najwięcej kredytów?) i remis.
