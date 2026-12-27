@@ -8,6 +8,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 
 - Plansza: [Hayabusa](https://github.com/bsulkowski/hayabusa) – gra korzysta z jej fizyki, modelu lotów i pionków 3D. Ogólne pomysły na motywy i elementy gier są w [repo planszy](https://github.com/bsulkowski/hayabusa/blob/main/docs/ideas_pl.md).
 - Pionki: dedykowane (modele 3D do druku) albo uniwersalne – z osobnego projektu Universal Board Game Pieces.
+- Żetony solarnych kredytów: własny model do druku 3D (fasetowany dwunastokąt z sześciokątem i nominałem pośrodku).
 - Mars nie wpływa na przebieg gry, ale jego położenie się śledzi: przypomina i uwidacznia, jak ruch na orbicie Marsa (1 pole na rundę) różni się od orbity Ziemi (2 pola).
 
 ## Mechanika
