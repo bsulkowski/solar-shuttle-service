@@ -1,5 +1,7 @@
 # S³ – świat gry
 
+*[English version](world.md)*
+
 Świat gry, klimat i sposób prowadzenia narracji. Mechanika jest w [notatkach projektowych](notes_pl.md), opisy zdarzeń losowych w [events_pl.md](events_pl.md).
 
 ## Klimat

@@ -1,15 +1,16 @@
 # S³: Solar Shuttle Service
 
+*[Wersja polska](README_pl.md)*
+
 A board game about the early days of space travel in the inner Solar System – pulp in style, hard science fiction in its mechanics. Played on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board.
 
-*Gra planszowa o początkach lotów w wewnętrznym Układzie Słonecznym – pulpowa w klimacie, twarda science fiction w mechanice. Na planszy [Hayabusa](https://github.com/bsulkowski/hayabusa).*
-
-Work in progress – see the [rules draft](rules_pl.md), the [design notes](notes_pl.md), the [game world](world_pl.md) and the [random events](events_pl.md) (in Polish).
+Work in progress – see the [rules draft](rules.md), the [design notes](notes.md), the [game world](world.md) and the [random events](events.md).
 
 ## Revision History
 
 | Version | Date | Changes |
 |---|---|---|
+| 0.11 | 2026-12-27 | All documents in English and Polish |
 | 0.10 | 2026-12-27 | Rules draft for the first playtests (without random events)<br>30-round game measured in Earth orbits<br>Emergency fuel delivery from Earth<br>Licence cards |
 | 0.9 | 2026-12-23 | Repository opened to the public<br>Design notes split into mechanics, game world and random events<br>Life on board the shuttle |
 | 0.8 | 2026-12-15 | Fuel tracked on three d6 (18-unit tank), slower emergency refuelling<br>Narrative style: idealised rulebook, the truth revealed in events |

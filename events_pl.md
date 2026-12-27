@@ -1,5 +1,7 @@
 # S³ – zdarzenia losowe
 
+*[English version](events.md)*
+
 Wszystkie dotychczasowe pomysły na zdarzenia, w różnym stadium. Zasady systemu zdarzeń są w [notatkach projektowych](notes_pl.md#zdarzenia-losowe).
 
 Kolumny „Nagłówek”, „Opis” i „Efekt” zawierają to, co przeczyta gracz (albo szkic tego); komentarze są tylko w „Uwagach projektowych”. Puste pole znaczy, że tej części jeszcze nie ma.

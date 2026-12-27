@@ -1,5 +1,7 @@
 # S³: Solar Shuttle Service – notatki
 
+*[English version](notes.md)*
+
 Mechanika gry – ustalenia i ich uzasadnienia. Zasady dla graczy po kolei są w [rules_pl.md](rules_pl.md), świat gry i klimat w [world_pl.md](world_pl.md), zdarzenia losowe w [events_pl.md](events_pl.md).
 
 Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i bez wstawek fabularnych.
@@ -74,7 +76,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 3:
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień |
 |--------|-----------------|--------------------|---------------------|
