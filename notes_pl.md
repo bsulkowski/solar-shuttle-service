@@ -84,7 +84,8 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 | żółty | 13 | 25 | 50 | 100 |
 | pomarańczowy | 16 | 32 | 64 | 125 |
 
-- W 36 rundach każda placówka podbija się najwyżej 6 razy, więc najwyższa możliwa stawka to 64 (pomarańczowy z fioletowym pierścieniem) – dokładnie tyle, ile mieści się na jednym pierścieniu. Dłuższe gry teoretycznie sięgają wyżej (100 w 48 rundach, 160 w 60), ale placówki czekające tak długo prawie się nie zdarzają; na wszelki wypadek oznacza się je oboma pierścieniami naraz, bez nowych elementów. Liczba elementów: po 30 pionków każdego koloru i po 30 pierścieni każdego koloru – tyle, ile placówek przy 5 graczach, więc wystarczy przy każdym rozkładzie stawek.
+- W 36 rundach każda placówka podbija się najwyżej 6 razy, więc najwyższa możliwa stawka to 64 (pomarańczowy z fioletowym pierścieniem) – dokładnie tyle, ile mieści się na jednym pierścieniu. Dłuższe gry teoretycznie sięgają wyżej (100 w 48 rundach, 160 w 60), ale placówki czekające tak długo prawie się nie zdarzają; na wszelki wypadek oznacza się je oboma pierścieniami naraz, bez nowych elementów.
+- Liczba elementów: po 24 pionki każdego koloru, 20 czerwonych i 10 fioletowych pierścieni. W symulacjach silnika przy 5 graczach (30 placówek, 36 i 60 rund) gracze planujący trasy mieli naraz na planszy najwyżej 23 pionki jednego koloru, 18 czerwonych i 4 fioletowe pierścienie; reszta to zapas dla początkujących. Po 30 pierścieni każdego koloru potrzebowałaby dopiero gra losowa, w której prawie nikt nie obsługuje placówek; na taki wypadek wystarczy zastępczy znacznik.
 - Tempo podbić zostaje: 2 sektory na rundę pod Ziemią. Szybsze podbicia mało zmieniają w tym, jak długo czekają placówki ([silnik](engine/bench/README_pl.md#czekanie-w-dłuższych-partiach)), a zasada z Ziemią jest czytelna dla graczy.
 
 ### Długość gry

@@ -13,7 +13,7 @@ Gra jest dla 2–5 graczy.
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
 - pionki planet: Ziemi i Marsa,
 - pionek promu dla każdego gracza i znacznik prędkości,
-- pionki placówek: po 30 białych, żółtych i pomarańczowych, oraz pierścienie: po 30 czerwonych i fioletowych,
+- pionki placówek: po 24 białe, żółte i pomarańczowe, oraz pierścienie: 20 czerwonych i 10 fioletowych,
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
 - kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,
@@ -90,6 +90,8 @@ Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](h
 | pomarańczowy | 16 | 32 | 64 | 125 |
 
 Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → oba naraz). W grze na 36 rund stawka nie przekracza 64; ostatnia kolumna jest na wszelki wypadek, na dłuższe gry. Ponad 125 stawki rosną dalej według HSN (160, 200…), ale może się to zdarzyć tylko w grze na 60 rund i w praktyce się nie zdarza.
+
+Jeśli zabraknie pierścieni albo pionków jakiegoś koloru, brakujący zastępuje się dowolnym znacznikiem, np. żetonem kredytów.
 
 ## Koniec gry
 

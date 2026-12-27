@@ -13,7 +13,7 @@ The game is for 2–5 players.
 - the [Hayabusa](https://github.com/bsulkowski/hayabusa) board (the inner Solar System),
 - planet pieces: the Earth and Mars,
 - a shuttle piece for each player and a speed marker,
-- outpost pieces: 30 each of white, yellow and orange, and rings: 30 each of red and purple,
+- outpost pieces: 24 each of white, yellow and orange, and rings: 20 red and 10 purple,
 - three d6 for each player – the fuel tanks,
 - a d12 and a d8 – for drawing outposts,
 - the Master of the Spheres token,
@@ -90,6 +90,8 @@ An outpost's fare depends on the colour of its piece and its ring (fares accordi
 | orange | 16 | 32 | 64 | 125 |
 
 Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple → both at once). In a game of 36 rounds no fare goes above 64; the last column is there just in case, for the longer games. Above 125 the fares go on rising by HSN (160, 200…), but this is possible only in a game of 60 rounds and does not happen in practice.
+
+If the rings or the pieces of some colour run out, use any other marker in place of the missing one, e.g. a credit token.
 
 ## End of the game
 

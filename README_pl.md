@@ -10,7 +10,7 @@ Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](
 
 | Wersja | Data | Zmiany |
 |---|---|---|
-| 0.7 | 2026-12-27 | Gra na 36 rund przy każdej liczbie graczy, do wyboru dłuższa: 48 albo 60<br>Stawki 80–125 oznaczane oboma pierścieniami<br>Silnik: czujny Nawigator, badanie czasu czekania placówek |
+| 0.7 | 2026-12-27 | Gra na 36 rund przy każdej liczbie graczy, do wyboru dłuższa: 48 albo 60<br>Stawki 80–125 oznaczane oboma pierścieniami<br>Mniej elementów: po 24 pionki, 20 czerwonych i 10 fioletowych pierścieni<br>Silnik: czujny Nawigator, badanie czasu czekania placówek |
 | 0.6 | 2026-12-27 | Eksperyment: długość gry odwrotnie proporcjonalna do liczby graczy (10, 7, 5, 4 okrążenia Ziemi)<br>Stawki ponad 64 według HSN |
 | 0.5 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji<br>Wszystkie dokumenty po angielsku i po polsku<br>Silnik zasad; zasady doprecyzowane z jego pomocą |
 | 0.4.1 | 2026-12-23 | Repozytorium otwarte publicznie<br>Notatki podzielone na mechanikę, świat gry i zdarzenia losowe<br>Życie na pokładzie promu |

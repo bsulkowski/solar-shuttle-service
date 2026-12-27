@@ -84,7 +84,8 @@ The current version of the rules is a draft for the first playtests: without ran
 | yellow | 13 | 25 | 50 | 100 |
 | orange | 16 | 32 | 64 | 125 |
 
-- In 36 rounds each outpost goes up at most 6 times, so the highest possible fare is 64 (orange with a purple ring) – exactly as much as one ring can show. The longer games reach higher in theory (100 in 48 rounds, 160 in 60), but outposts waiting that long hardly ever happen; just in case, they are marked with both rings at once, without new components. Number of components: 30 pieces of each colour and 30 rings of each colour – as many as there are outposts with 5 players, so enough for any distribution of fares.
+- In 36 rounds each outpost goes up at most 6 times, so the highest possible fare is 64 (orange with a purple ring) – exactly as much as one ring can show. The longer games reach higher in theory (100 in 48 rounds, 160 in 60), but outposts waiting that long hardly ever happen; just in case, they are marked with both rings at once, without new components.
+- Number of components: 24 pieces of each colour, 20 red and 10 purple rings. In the engine's simulations with 5 players (30 outposts, 36 and 60 rounds), players who plan their routes had at most 23 pieces of one colour, 18 red and 4 purple rings on the board at once; the rest is a reserve for beginners. Only random play, where hardly anyone services outposts, would need 30 rings of each colour; for such a case a substitute marker is enough.
 - The pace of the raises stays: 2 sectors per round under the Earth. Faster raises change little in how long the outposts wait ([engine](engine/bench/README.md#waiting-in-longer-games)), and the rule with the Earth is clear to the players.
 
 ### Game length
