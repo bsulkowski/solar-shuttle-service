@@ -99,7 +99,7 @@ Requires Node.js 22.12 or newer.
 npm test
 npm run baselines
 npm run outposts
-npm run waiting                 # also: -- 40 --agents
+npm run waiting                 # also: -- 40 --agents, -- 40 --lengths
 npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 

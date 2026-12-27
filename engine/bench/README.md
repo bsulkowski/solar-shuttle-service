@@ -115,7 +115,29 @@ After 36 / 48 / 60 rounds (no outpost can be older than the game):
 1. **Looking at the others shortens the tail.** With aware captains a third to a half fewer outposts wait 24 rounds or more, and the oldest outpost in a game has waited 24–27 rounds on average instead of 26–30. Single outposts wait longer: at most 45 rounds with 2 players and 36–39 with 3–5. Probably because the captains spread over the belt instead of flying in vain to the same place.
 2. **Planning trips and anticipating raises does not.** The smart Navigator leaves about the same tail as the plain one, with 5 players a slightly longer one.
 3. **Both at once** shorten the tail with 3–5 players, but no more than looking at the others alone; with 2 players hardly at all.
-4. **The tail stays stable** from 36 to 60 rounds with every Navigator, so the conclusion about the raises does not depend on the strategy.
+4. **The tail stays stable** from 36 to 60 rounds with every Navigator.
+
+### Games of different lengths
+
+The sections above look at moments of a longer game. Here the games really end after 36, 48 or 60 rounds, the last rounds included, and the model player is the smart and aware Navigator. `npm run waiting -- 40 --lengths`, 40 games per setting; results in `results/waiting-lengths.md`.
+
+![Histograms of the rounds waited at the end of games of 36, 48 and 60 rounds, for 2–5 players](results/waiting-lengths.svg)
+
+At the end of a game of 36 / 48 / 60 rounds:
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Outposts waiting 24+ rounds, per game, rules | 1.4 / 1.2 / 1.2 | 1.4 / 1.3 / 0.8 | 1.5 / 1.3 / 1.0 | 1.3 / 1.1 / 1.0 |
+| Outposts waiting 24+ rounds, per game, no raises | 2.6 / 2.6 / 1.7 | 3.0 / 3.2 / 2.6 | 3.2 / 3.4 / 3.4 | 3.6 / 4.4 / 4.3 |
+| Outposts waiting 30+ rounds, per game, rules | 0.4 / 0.1 / 0.3 | 0.3 / 0.1 / 0.2 | 0.4 / 0.1 / 0.0 | 0.2 / 0.0 / 0.1 |
+| Outposts waiting 30+ rounds, per game, no raises | 1.4 / 1.5 / 1.1 | 1.6 / 1.7 / 1.4 | 1.4 / 1.7 / 1.8 | 1.7 / 2.1 / 2.5 |
+| Oldest outpost in a game, mean of 40 games, rules, rounds | 27 / 26 / 27 | 27 / 26 / 25 | 27 / 25 / 24 | 26 / 24 / 24 |
+| Oldest outpost in a game, mean of 40 games, no raises, rounds | 33 / 40 / 38 | 33 / 40 / 43 | 32 / 38 / 41 | 33 / 39 / 42 |
+| Oldest outpost in all 40 games, rules, rounds | 36 / 33 / 40 | 36 / 42 / 39 | 36 / 35 / 29 | 36 / 30 / 31 |
+
+1. **A game of 36 rounds already shows the settled tail.** With the raises 1.3–1.5 outposts per game have waited 24 rounds or more at the end, whatever the number of players; in 60 rounds 0.8–1.2.
+2. **Longer games do not lengthen the tail, they shorten it a little.** The oldest outpost in a game has waited 26–27 rounds on average after 36 rounds and 24–27 after 60. Part of the tail in the short game are outposts from the setup, drawn all at once.
+3. **The raises matter with this Navigator too.** Without them 1.7–4.4 outposts per game wait 24 rounds or more, and the oldest one has waited 32–33 rounds on average after 36 rounds and 38–43 after 60. So the raises keep the oldest outpost 5–7 rounds younger in a game of 36 rounds, and 11–18 in one of 60.
 
 ## The economics tweak (branch `economics-tweak`)
 

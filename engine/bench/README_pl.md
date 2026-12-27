@@ -115,7 +115,29 @@ Po 36 / 48 / 60 rundach (żadna placówka nie może być starsza niż gra):
 1. **Patrzenie na innych skraca ogon.** Przy czujnych kapitanach o jedną trzecią do połowy mniej placówek czeka 24 rundy lub dłużej, a najstarsza placówka w partii czeka średnio 24–27 rund zamiast 26–30. Pojedyncze placówki czekają dłużej: najwyżej 45 rund przy 2 graczach i 36–39 przy 3–5. Pewnie dlatego, że kapitanowie rozlatują się po pasie, zamiast na próżno lecieć w to samo miejsce.
 2. **Planowanie tras i przewidywanie podbić – nie.** Sprytny Nawigator zostawia mniej więcej taki sam ogon jak zwykły, a przy 5 graczach trochę dłuższy.
 3. **Jedno i drugie naraz** skraca ogon przy 3–5 graczach, ale nie bardziej niż samo patrzenie na innych; przy 2 graczach prawie wcale.
-4. **Ogon jest stabilny** od 36 do 60 rund przy każdym Nawigatorze, więc wniosek o podbiciach nie zależy od strategii.
+4. **Ogon jest stabilny** od 36 do 60 rund przy każdym Nawigatorze.
+
+### Partie różnej długości
+
+Sekcje wyżej pokazują chwile z dłuższej gry. Tutaj partie naprawdę kończą się po 36, 48 albo 60 rundach, razem z końcówką, a wzorcowym graczem jest Nawigator sprytny i czujny. `npm run waiting -- 40 --lengths`, 40 partii na ustawienie; wyniki w `results/waiting-lengths.md`.
+
+![Histogramy czasu czekania na koniec partii na 36, 48 i 60 rund dla 2–5 graczy](results/waiting-lengths.svg)
+
+Na koniec partii na 36 / 48 / 60 rund:
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Placówki czekające 24+ rund, na partię, zasady | 1,4 / 1,2 / 1,2 | 1,4 / 1,3 / 0,8 | 1,5 / 1,3 / 1,0 | 1,3 / 1,1 / 1,0 |
+| Placówki czekające 24+ rund, na partię, bez podbić | 2,6 / 2,6 / 1,7 | 3,0 / 3,2 / 2,6 | 3,2 / 3,4 / 3,4 | 3,6 / 4,4 / 4,3 |
+| Placówki czekające 30+ rund, na partię, zasady | 0,4 / 0,1 / 0,3 | 0,3 / 0,1 / 0,2 | 0,4 / 0,1 / 0,0 | 0,2 / 0,0 / 0,1 |
+| Placówki czekające 30+ rund, na partię, bez podbić | 1,4 / 1,5 / 1,1 | 1,6 / 1,7 / 1,4 | 1,4 / 1,7 / 1,8 | 1,7 / 2,1 / 2,5 |
+| Najstarsza placówka w partii, średnia z 40 partii, zasady, rundy | 27 / 26 / 27 | 27 / 26 / 25 | 27 / 25 / 24 | 26 / 24 / 24 |
+| Najstarsza placówka w partii, średnia z 40 partii, bez podbić, rundy | 33 / 40 / 38 | 33 / 40 / 43 | 32 / 38 / 41 | 33 / 39 / 42 |
+| Najstarsza placówka we wszystkich 40 partiach, zasady, rundy | 36 / 33 / 40 | 36 / 42 / 39 | 36 / 35 / 29 | 36 / 30 / 31 |
+
+1. **Partia na 36 rund pokazuje już ustalony ogon.** Z podbiciami na koniec 24 rundy lub dłużej czeka 1,3–1,5 placówki na partię, niezależnie od liczby graczy; w partii na 60 rund 0,8–1,2.
+2. **Dłuższe partie nie wydłużają ogona, tylko trochę go skracają.** Najstarsza placówka w partii czeka średnio 26–27 rund po 36 rundach i 24–27 po 60. Część ogona w krótkiej partii to placówki z przygotowania, wylosowane wszystkie naraz.
+3. **Podbicia mają znaczenie także przy tym Nawigatorze.** Bez nich 24 rundy lub dłużej czeka 1,7–4,4 placówki na partię, a najstarsza czeka średnio 32–33 rundy po 36 rundach i 38–43 po 60. Dzięki podbiciom najstarsza placówka jest więc młodsza o 5–7 rund w partii na 36 rund i o 11–18 w partii na 60.
 
 ## Poprawka ekonomii (gałąź `economics-tweak`)
 
