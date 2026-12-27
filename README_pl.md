@@ -10,16 +10,16 @@ Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](
 
 | Wersja | Data | Zmiany |
 |---|---|---|
-| 0.11 | 2026-12-27 | Wszystkie dokumenty po angielsku i po polsku |
-| 0.10 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji |
-| 0.9 | 2026-12-23 | Repozytorium otwarte publicznie<br>Notatki podzielone na mechanikę, świat gry i zdarzenia losowe<br>Życie na pokładzie promu |
-| 0.8 | 2026-12-15 | Paliwo śledzone na trzech k6 (zbiornik 18 jednostek), wolniejsze awaryjne tankowanie<br>Styl narracji: wyidealizowana instrukcja, prawda w zdarzeniach |
-| 0.7 | 2026-12-14 | System zdarzeń losowych: rzut k8 i k12 przy dokowaniu do placówki |
-| 0.6 | 2026-11-30 | Świat gry: megakorporacja S³ i ekonomia lotów<br>Mechanika przebudowana i dopracowana: promy, paliwo, Mistrz Sfer, placówki, stawki rosnące według HSN |
-| 0.5 | 2026-11-22 | Mechanika twardej science fiction na planszy Hayabusa<br>Repozytorium z notatkami projektowymi |
-| 0.4 | 2026-01-18 | Model żetonów kredytów |
-| 0.3 | 2025-11-02 | Nazwa waluty: solarne kredyty, symbol S₡ |
-| 0.2 | 2025-10-28 | Nazwa: S³: Solar Shuttle Service<br>Pulpowy styl dla estetyki gry |
+| 0.6.1 | 2026-12-27 | Wszystkie dokumenty po angielsku i po polsku |
+| 0.6 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji |
+| 0.5.1 | 2026-12-23 | Repozytorium otwarte publicznie<br>Notatki podzielone na mechanikę, świat gry i zdarzenia losowe<br>Życie na pokładzie promu |
+| 0.5 | 2026-12-15 | Paliwo śledzone na trzech k6 (zbiornik 18 jednostek), wolniejsze awaryjne tankowanie<br>Styl narracji: wyidealizowana instrukcja, prawda w zdarzeniach |
+| 0.4 | 2026-12-14 | System zdarzeń losowych: rzut k8 i k12 przy dokowaniu do placówki |
+| 0.3 | 2026-11-30 | Świat gry: megakorporacja S³ i ekonomia lotów<br>Mechanika przebudowana i dopracowana: promy, paliwo, Mistrz Sfer, placówki, stawki rosnące według HSN |
+| 0.2 | 2026-11-22 | Mechanika twardej science fiction na planszy Hayabusa<br>Repozytorium z notatkami projektowymi |
+| 0.1.3 | 2026-01-18 | Model żetonów kredytów |
+| 0.1.2 | 2025-11-02 | Nazwa waluty: solarne kredyty, symbol S₡ |
+| 0.1.1 | 2025-10-28 | Nazwa: S³: Solar Shuttle Service<br>Pulpowy styl dla estetyki gry |
 | 0.1 | 2025-10-18 | Pierwsza koncepcja gry o przewozie w kosmosie<br>Pierwszy szkic mechaniki i ekonomii lotów<br>Idea podbijania stawek |
 
 ## Licencja
