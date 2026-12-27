@@ -6,7 +6,6 @@
 import { dock, type Emit } from './core.ts';
 import type { Agent, AfterOption, BeforeOption, Decision } from './decisions.ts';
 import type { GameEvent } from './events.ts';
-import { raise } from './fares.ts';
 import { changeCost, changeVector, orbit, secondChanges, turns } from './flight.ts';
 import { ZERO, add, alongRing, beltField, equals, hourOf, length, ring } from './hex.ts';
 import { EMERGENCY_REFUEL, FULL_TANK, LAST_ORBIT, type GameState, type PlayerStats } from './state.ts';
@@ -31,9 +30,9 @@ export function neutralTurn(state: GameState, emit: Emit): void {
   if (h === 1) state.counter++;
   // Sectors h and h+1, with the Earth's hour after its move (#P2).
   const sectors = [h, (h % 12) + 1];
-  for (const o of state.outposts) {
+  for (const o of state.variant.raises ? state.outposts : []) {
     if (sectors.includes(beltField(o.hex)!.sector)) {
-      o.level = raise(o.level);
+      o.level = Math.min(o.level + 1, state.variant.fares.length - 1); // the last level stays (#P9)
       emit({ type: 'raise', hex: o.hex, level: o.level });
     }
   }

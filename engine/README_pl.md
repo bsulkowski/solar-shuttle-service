@@ -20,7 +20,7 @@ Tam, gdzie zasady da się odczytać na więcej niż jeden sposób, interpretacja
 | `src/flight.ts` | Model lotu: ruch po orbicie, zmiany prędkości, zamknięty pierścień 1, zasada paliwa; wszystkie dozwolone tury z danej pozycji |
 | `src/fares.ts` | Poziomy stawek: kolor pionka × pierścień, stawki z HSN, podbicia |
 | `src/random.ts` | Liczby losowe z ziarnem; to samo ziarno daje zawsze tę samą partię |
-| `src/state.ts` | Stan gry jako zwykłe dane; nowa gra przygotowana według zasad; wymuszanie wyników kości (do testów) |
+| `src/state.ts` | Stan gry jako zwykłe dane; nowa gra przygotowana według zasad; warianty do porównań (tabela stawek, stawki startowe, bez podbić); wymuszanie wyników kości (do testów) |
 | `src/core.ts` | Kości, losowanie placówek, dokowanie (stacja Ziemi, awaryjna dostawa, obsługa placówki) |
 | `src/decisions.ts` | Interfejs decyzji między silnikiem a agentami |
 | `src/events.ts` | Zdarzenia zgłaszane w trakcie partii |
@@ -66,6 +66,14 @@ let step = game.next();
 while (!step.done) step = game.next(0); // step.value to decyzja; odpowiedzią jest numer opcji
 ```
 
+Warianty poza zasadami, do porównań – tu podbicia o 1 kredyt, ze stawkami startowymi 10, 13, 16:
+
+```ts
+const fares = Array.from({ length: 55 }, (_, i) => 10 + i); // 10, 11, 12, …
+createGame({ players: 4, variant: { fares, setupLevels: [0, 0, 3, 3, 6, 6] } });
+createGame({ players: 4, variant: { raises: false } });
+```
+
 Klocków można używać osobno:
 
 ```ts
@@ -84,6 +92,7 @@ Wymaga Node.js 22.12 lub nowszego.
 ```sh
 npm test
 npm run baselines
+npm run outposts
 ```
 
 Node zdejmuje typy, nie sprawdzając ich. Do sprawdzenia źródeł służy jednorazowy kompilator TypeScript (nie jest zależnością):

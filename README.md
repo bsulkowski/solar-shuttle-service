@@ -10,7 +10,7 @@ Work in progress – see the [rules draft](rules.md), the [design notes](notes.m
 
 | Version | Date | Changes |
 |---|---|---|
-| 0.5 | 2026-12-27 | Rules draft for the first playtests (without random events)<br>30-round game measured in Earth orbits<br>Emergency fuel delivery from Earth<br>Licence cards<br>All documents in English and Polish |
+| 0.5 | 2026-12-27 | Rules draft for the first playtests (without random events)<br>30-round game measured in Earth orbits<br>Emergency fuel delivery from Earth<br>Licence cards<br>All documents in English and Polish<br>Rules engine; rules clarified with it |
 | 0.4.1 | 2026-12-23 | Repository opened to the public<br>Design notes split into mechanics, game world and random events<br>Life on board the shuttle |
 | 0.4 | 2026-12-15 | Random event system: d8 and d12 roll when docking at an outpost<br>Fuel tracked on three d6 (18-unit tank), slower emergency refuelling<br>Narrative style: idealised rulebook, the truth revealed in events |
 | 0.3 | 2026-11-30 | Game world: S³ megacorporation and the economics of flights<br>Mechanics rebuilt and refined: shuttles, fuel, Master of the Spheres, outposts, fares rising by HSN |

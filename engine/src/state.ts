@@ -5,6 +5,7 @@
 import { drawOutpost } from './core.ts';
 import type { GameEvent } from './events.ts';
 import { ZERO, earthHex, hexAtHour, type Hex } from './hex.ts';
+import { FARES } from './fares.ts';
 import { createRng, type Rng } from './random.ts';
 
 /** Full tanks: three d6 showing 6. */
@@ -21,6 +22,21 @@ export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 5;
 /** Outposts each player draws at setup, by fare level: two white, two yellow, two orange. */
 export const SETUP_LEVELS: readonly number[] = [0, 0, 1, 1, 2, 2];
+
+/**
+ * Variants for comparisons outside the rules. The rules: the HSN fare table,
+ * setup levels 0, 0, 1, 1, 2, 2 (fares 10, 13, 16), raises on.
+ */
+export interface Variant {
+  /** Fare by level; a raise moves one level up, and the last level stays. */
+  fares: number[];
+  /** Fare levels of the six outposts each player draws at setup. */
+  setupLevels: number[];
+  /** Whether the neutral turn raises fares. */
+  raises: boolean;
+}
+
+export const RULES_VARIANT: Readonly<Variant> = { fares: [...FARES], setupLevels: [...SETUP_LEVELS], raises: true };
 
 export interface Outpost {
   hex: Hex;
@@ -69,6 +85,7 @@ export interface GameState {
   /** Die results to use before the generator's, for tests: see force(). */
   forced: number[];
   over: boolean;
+  variant: Variant;
 }
 
 export interface GameOptions {
@@ -77,6 +94,8 @@ export interface GameOptions {
   seed?: number;
   /** Seat of the first Master of the Spheres (the first to point to north), default 0 (#P14). */
   firstMaster?: number;
+  /** A variant outside the rules, for comparisons; the rules by default. */
+  variant?: Partial<Variant>;
   onEvent?: (event: GameEvent) => void;
 }
 
@@ -112,11 +131,12 @@ export function createGame(options: GameOptions = {}): GameState {
     rng: createRng(options.seed ?? 0),
     forced: [],
     over: false,
+    variant: { ...structuredClone(RULES_VARIANT), ...structuredClone(options.variant ?? {}) },
   };
   // The Master starts, then the others to the left; each draws all six in turn (#P1).
   for (let i = 0; i < players; i++) {
     const seat = (master + i) % players;
-    for (const level of SETUP_LEVELS) {
+    for (const level of state.variant.setupLevels) {
       const o = drawOutpost(state, level);
       options.onEvent?.({ type: 'setup-outpost', player: seat, hex: o.hex, level });
     }

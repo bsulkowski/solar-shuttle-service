@@ -1,7 +1,6 @@
 // Building blocks of the turn loop: dice, drawing outposts, docking.
 
 import type { GameEvent } from './events.ts';
-import { fare } from './fares.ts';
 import { beltHex, equals, ring, type Hex } from './hex.ts';
 import { rollDie } from './random.ts';
 import { DELIVERY, FULL_TANK, type GameState, type Outpost } from './state.ts';
@@ -75,7 +74,7 @@ export function dock(state: GameState, player: number, at: Hex, emit: Emit): voi
     emit({ type: 'unlicensed', player, hex: at });
     return;
   }
-  const paid = fare(o.level);
+  const paid = state.variant.fares[o.level];
   s.credits += paid;
   s.stats.services++;
   s.stats.earned += paid;

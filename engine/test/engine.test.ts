@@ -188,6 +188,26 @@ describe('fuel', () => {
   });
 });
 
+describe('variants outside the rules', () => {
+  it('raise by 1 credit with a table 10, 11, 12…, keeping the setup fares 10, 13, 16', () => {
+    const fares = Array.from({ length: 55 }, (_, i) => 10 + i);
+    const s = createGame({ players: 2, seed: 7, variant: { fares, setupLevels: [0, 0, 3, 3, 6, 6] } });
+    assert.deepEqual([...new Set(s.outposts.map((o) => s.variant.fares[o.level]))].sort(), [10, 13, 16]);
+    const at = beltHex(11, 2)!;
+    s.outposts = [{ hex: at, level: 3 }];
+    rounds(s, stayer, 1); // the Earth at 11 o'clock: sector 11 raised
+    assert.equal(s.variant.fares[s.outposts[0].level], 14);
+  });
+
+  it('can switch the raises off, and leave the rules untouched by default', () => {
+    const s = createGame({ players: 2, seed: 7, variant: { raises: false } });
+    const before = s.outposts.map((o) => o.level);
+    rounds(s, stayer, 6);
+    assert.deepEqual(s.outposts.map((o) => o.level), before);
+    assert.deepEqual(createGame().variant, { fares: [10, 13, 16, 20, 25, 32, 40, 50, 64], setupLevels: [0, 0, 1, 1, 2, 2], raises: true });
+  });
+});
+
 describe('whole games', () => {
   it('random play keeps every rule invariant and is reproducible', () => {
     for (let players = 2; players <= 5; players++) {

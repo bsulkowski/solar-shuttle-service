@@ -6,11 +6,9 @@ Miejsca, w których [zasady](../rules_pl.md) (v0.5) dało się odczytać na wię
 
 Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, przyjmuje interpretację i zapisuje ją tutaj. Gdy autor rozstrzygnie, wyjaśnienia trafiają do zasad i od tej chwili silnik idzie za tekstem zasad.
 
-Statusy:
+**Przeniesione do zasad w v0.5** (2026-12-27): każdą interpretację poniżej autor zatwierdził w obecnym brzmieniu i jest już w tekście zasad; P14 dotyczy tylko silnika. Od tej chwili odniesieniem jest tekst zasad; nowe niejednoznaczności dopisuje się tutaj i przenosi tak samo.
 
-- **Otwarte**: do rozstrzygnięcia przez autora; silnik tymczasem przyjął interpretację. *Wynik* oznacza interpretacje, które mogą zmienić rezultat gry.
-
-Wszystkie pozycje są otwarte.
+*Wynik* oznacza interpretacje, które mogą zmienić rezultat gry.
 
 ## Przygotowanie i rundy
 

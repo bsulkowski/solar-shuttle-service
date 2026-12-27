@@ -20,7 +20,7 @@ Where the rules can be read more than one way, the engine's reading is recorded 
 | `src/flight.ts` | The flight model: orbital movement, speed changes, the closed ring 1, the fuel rule; all legal turns from a position |
 | `src/fares.ts` | Fare levels: piece colour × ring, fares from HSN, raises |
 | `src/random.ts` | Seeded random numbers; the same seed always gives the same game |
-| `src/state.ts` | The game state as plain data; a new game set up by the rules; forcing die results (for tests) |
+| `src/state.ts` | The game state as plain data; a new game set up by the rules; variants for comparisons (fare table, setup fares, raises off); forcing die results (for tests) |
 | `src/core.ts` | Dice, drawing outposts, docking (the Earth's station, the emergency delivery, servicing) |
 | `src/decisions.ts` | The decision interface between the engine and the agents |
 | `src/events.ts` | Events reported while a game runs |
@@ -66,6 +66,14 @@ let step = game.next();
 while (!step.done) step = game.next(0); // step.value is the decision; answer with an option index
 ```
 
+Variants outside the rules, for comparisons – here raises of 1 credit, with the setup fares 10, 13, 16 kept:
+
+```ts
+const fares = Array.from({ length: 55 }, (_, i) => 10 + i); // 10, 11, 12, …
+createGame({ players: 4, variant: { fares, setupLevels: [0, 0, 3, 3, 6, 6] } });
+createGame({ players: 4, variant: { raises: false } });
+```
+
 The building blocks can be used on their own:
 
 ```ts
@@ -84,6 +92,7 @@ Requires Node.js 22.12 or newer.
 ```sh
 npm test
 npm run baselines
+npm run outposts
 ```
 
 Node strips the types without checking them. To check the sources, use a one-off TypeScript compiler (it is not a dependency):

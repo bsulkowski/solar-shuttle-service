@@ -10,7 +10,7 @@ Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](
 
 | Wersja | Data | Zmiany |
 |---|---|---|
-| 0.5 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji<br>Wszystkie dokumenty po angielsku i po polsku |
+| 0.5 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji<br>Wszystkie dokumenty po angielsku i po polsku<br>Silnik zasad; zasady doprecyzowane z jego pomocą |
 | 0.4.1 | 2026-12-23 | Repozytorium otwarte publicznie<br>Notatki podzielone na mechanikę, świat gry i zdarzenia losowe<br>Życie na pokładzie promu |
 | 0.4 | 2026-12-15 | System zdarzeń losowych: rzut k8 i k12 przy dokowaniu do placówki<br>Paliwo śledzone na trzech k6 (zbiornik 18 jednostek), wolniejsze awaryjne tankowanie<br>Styl narracji: wyidealizowana instrukcja, prawda w zdarzeniach |
 | 0.3 | 2026-11-30 | Świat gry: megakorporacja S³ i ekonomia lotów<br>Mechanika przebudowana i dopracowana: promy, paliwo, Mistrz Sfer, placówki, stawki rosnące według HSN |

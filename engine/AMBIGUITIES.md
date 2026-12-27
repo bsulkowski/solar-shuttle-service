@@ -6,11 +6,9 @@ Places where the [rules](../rules.md) (v0.5) could be read more than one way, or
 
 The engine implements the rules as they stand. Where they are ambiguous, it adopts a reading and records it here. Once the author decides, the clarifications go into the rules, and from then on the engine follows the rules text.
 
-Statuses:
+**Synced into the rules in v0.5** (2026-12-27): every reading below was approved by the author as it stands and is now in the rules text; P14 concerns the engine only. Since then the rules text is the reference; new ambiguities are added here and synced the same way.
 
-- **Open**: still to be decided by the author; the engine has adopted a reading meanwhile. *Outcome* marks readings that can change the result of a game.
-
-All entries are open.
+*Outcome* marks readings that can change the result of a game.
 
 ## Setup and rounds
 

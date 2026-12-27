@@ -26,17 +26,17 @@ Gra jest dla 2–5 graczy.
 1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k6 – stawia się na 1 na obrazku Ziemi przy polu stacji.
 2. Każdy gracz stawia swój prom na polu stacji Ziemi, ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa – i bierze kartę licencji.
 3. Żeton Mistrza Sfer dostaje gracz, który jako pierwszy prawidłowo wskaże, w którym kierunku jest północ. Rozstrzyga kompas; jeśli nikt nie wskaże dokładnie, wygrywa ten, kto był najbliżej.
-4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy po 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
+4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy losuje od razu wszystkie swoje 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
 5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków. Żetony można w każdej chwili wymieniać w banku na inne nominały o tej samej sumie.
 
 ## Przebieg rundy
 
-Runda odpowiada ok. 87 dniom.
+Runda odpowiada ok. 87 dniom. Każda runda, także pierwsza, zaczyna się od tury neutralnej – w pierwszych turach graczy Ziemia stoi już na godzinie 11.
 
 1. **Tura neutralna.** Gracz z żetonem Mistrza Sfer:
    - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole) – Mars nie pełni w grze żadnej funkcji, pokazuje tylko, jak porusza się jego pierścień,
    - gdy Ziemia wróci na godzinę 1, przekręca licznik okrążeń o 1,
-   - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
+   - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi (już po przesunięciu) na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
    - przekazuje żeton graczowi po lewej.
 2. **Tury graczy.** Zaczyna gracz, który właśnie dostał żeton, potem kolejni gracze w lewo. Mistrz Sfer, który wykonał turę neutralną, gra ostatni. W następnej rundzie turę neutralną wykonuje nowy posiadacz żetonu.
 
@@ -48,32 +48,35 @@ Runda odpowiada ok. 87 dniom.
    - w turze prędkość można zmienić dwa razy, za każdym razem najwyżej o 1 pole w dowolnym kierunku: raz przed ruchem i raz po ruchu,
    - każde pole zmiany prędkości kosztuje 1 jednostkę paliwa; lot ze stałą prędkością nic nie kosztuje,
    - między zmianami prom przesuwa się o swoją prędkość,
-   - prędkość ponad 2 jest zakazana, a pierścień 1 jest zamknięty.
+   - drugą zmianę wybiera się już po skutkach ruchu i dokowania, np. widząc nowo wylosowaną placówkę,
+   - prędkość ponad 2 jest zakazana, pierścień 1 jest zamknięty, a ruch nie może wyjść poza pierścień 6 – krawędź planszy,
+   - na jednym polu może stać kilka promów; promy się nie blokują.
 
 Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoju do prędkości 2 kosztuje 2; hamowanie z prędkości 2 do postoju po jednym polu kosztuje 2. Więcej przykładów: [przykładowe trasy](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes_pl.md).
 
 ### Przepisy lotów
 
-- Paliwa musi być zawsze co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać.
+- Po każdej zmianie prędkości, także w środku tury, paliwa musi być co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać.
+- Nie wolno wlecieć w ślepy zaułek: drugą zmianę prędkości można wybrać tylko taką, żeby prom mógł się jeszcze zatrzymać w następnej turze. Samo paliwo tego nie gwarantuje – prom z prędkością 2 lecący na pierścień 1 albo na krawędź planszy może nie zdążyć wyhamować, bo między dwiema zmianami musi się przesunąć.
 
 ### Dokowanie
 
-- Prom jest zadokowany, gdy ma prędkość 0 na polu celu – na początku tury, na końcu albo pomiędzy (postój w przelocie: −1 przed ruchem, dokowanie, +1 po ruchu).
+- Prom jest zadokowany, gdy ma prędkość 0 na polu celu – na początku tury, na końcu albo pomiędzy (postój w przelocie: −1 przed ruchem, dokowanie, +1 po ruchu). Prom stojący już na początku tury też dokuje – obsługuje np. placówkę wylosowaną na jego polu od jego poprzedniej tury. Dokowanie trwające całą turę liczy się raz.
 - Przy Ziemi zadokowany prom stawia się na polu stacji.
-- Obsługa placówki to krótkie działanie: wystarczy postój w przelocie.
-- Awaryjne tankowanie to długie działanie: wymaga pełnej tury postoju – prom ma prędkość 0 i w ogóle jej nie zmienia.
+- Obsługa placówki i tankowanie na Ziemi to krótkie działania: wystarczy postój w przelocie. Przy postoju w przelocie na Ziemi prom tankuje przed drugą zmianą prędkości.
+- Awaryjne tankowanie to długie działanie: wymaga pełnej tury postoju – prom ma prędkość 0 już na początku tury i w ogóle jej nie zmienia. Obsługa placówki na początku tury nie przerywa postoju.
 
 ## Paliwo
 
 - Zapas paliwa to suma trzech k6 – trzech zbiorników. Pusty zbiornik: kość się zdejmuje.
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
-- W pasie planetoid: awaryjne tankowanie, 1 jednostka za pełną turę postoju.
-- Na wewnętrznych pierścieniach: prom, który zatrzyma się, mając mniej niż 4 jednostki paliwa, dostaje od razu bezpłatną awaryjną dostawę paliwa z Ziemi – uzupełnienie do 4.
-- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek: dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie dostaje wynagrodzenia z placówek.
+- W pasie planetoid (pierścienie 4–6): awaryjne tankowanie, 1 jednostka za pełną turę postoju, najwyżej do 18.
+- Na wewnętrznych pierścieniach (2 i 3, poza polem Ziemi): prom, który zatrzyma się – w dowolnej chwili tury, także w przelocie albo stojąc już na jej początku – mając mniej niż 4 jednostki paliwa, dostaje od razu bezpłatną awaryjną dostawę paliwa z Ziemi – uzupełnienie do 4.
+- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek: dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie może obsługiwać placówek – dokowanie przy placówce nic mu nie daje, a placówka zostaje na planszy.
 
 ## Placówki i wypłaty
 
-1. Prom, który zadokuje na polu placówki, obsługuje ją: gracz dostaje stawkę placówki w solarnych kredytach.
+1. Prom, który zadokuje na polu placówki, obsługuje ją: gracz dostaje stawkę placówki w solarnych kredytach. Jeśli do jednej placówki leci kilka promów, obsługuje ją ten, który zadokuje pierwszy.
 2. Pionek obsłużonej placówki zdejmuje się z planszy i od razu losuje się nową placówkę, tak samo jak w przygotowaniu. Nowa placówka dostaje stawkę 10 (biały pionek). Jeśli losowanie trafi w pole, na którym już jest placówka, rzuca się jeszcze raz.
 
 ## Stawki
@@ -86,7 +89,7 @@ Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](h
 | żółty | 13 | 25 | 50 |
 | pomarańczowy | 16 | 32 | 64 |
 
-Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy).
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy). Placówka pomarańczowa z fioletowym pierścieniem zostaje przy 64 – w grze na 30 rund stawka i tak nie przekracza 50.
 
 ## Koniec gry
 

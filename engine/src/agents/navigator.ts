@@ -9,7 +9,6 @@
 // where the Earth will be, but not what the other players will do.
 
 import type { Agent, Decision } from '../decisions.ts';
-import { fare } from '../fares.ts';
 import { CHANGES, orbit, turns, type Change } from '../flight.ts';
 import { ZERO, alongRing, equals, hexKey, type Hex } from '../hex.ts';
 import { ROUNDS, type GameState } from '../state.ts';
@@ -118,7 +117,7 @@ export function plan(
       const left = fuel - h.used;
       const needed = ROUNDS - (state.round + h.rounds) < finalRounds ? 0 : reserve;
       if (left < needed) continue;
-      const score = fare(outposts.get(key)!.level) / (h.rounds + 1);
+      const score = state.variant.fares[outposts.get(key)!.level] / (h.rounds + 1);
       if (!best || score > best.score || (score === best.score && h.used < best.hit.used)) best = { score, hit: h };
     }
   }
