@@ -81,7 +81,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 | żółty | 13 | 25 | 50 |
 | pomarańczowy | 16 | 32 | 64 |
 
-- W 30 rundach każda placówka podbija się najwyżej 5 razy, więc najwyższa możliwa stawka to 50 (żółty z fioletowym pierścieniem); czarny pierścień (80, 100, 125) nie jest potrzebny. Pionki wystarczyłyby na 54 rundy.
+- W 30 rundach każda placówka podbija się najwyżej 5 razy, więc najwyższa możliwa stawka to 50 (żółty z fioletowym pierścieniem); czarny pierścień (80, 100, 125) nie jest potrzebny. Pionki wystarczyłyby na 54 rundy. Liczba elementów: po 30 pionków każdego koloru i po 30 pierścieni każdego koloru – tyle, ile placówek przy 5 graczach, więc wystarczy przy każdym rozkładzie stawek.
 
 ### Długość gry
 
