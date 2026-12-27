@@ -6,7 +6,7 @@
 
 The players are captains of space shuttles running between the Earth and the asteroid belt. The goal of the game is to earn as many Solar Credits as possible by servicing outposts in the belt.
 
-The game is for 2–5 players.
+The game is for 2–5 players. A whole game, with the more interesting situations described, is shown in the [example game](example.md).
 
 ## Components
 

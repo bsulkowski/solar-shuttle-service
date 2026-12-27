@@ -6,7 +6,7 @@
 
 Gracze są kapitanami promów kosmicznych, które kursują między Ziemią a pasem planetoid. Celem gry jest zarobienie jak największej liczby solarnych kredytów za obsługę placówek w pasie.
 
-Gra jest dla 2–5 graczy.
+Gra jest dla 2–5 graczy. Całą partię, z opisem ciekawszych sytuacji, pokazuje [przykładowa rozgrywka](example_pl.md).
 
 ## Elementy
 

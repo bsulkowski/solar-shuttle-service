@@ -4,7 +4,7 @@
 
 A board game about the early days of space travel in the inner Solar System – pulp in style, hard science fiction in its mechanics. Played on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board.
 
-Work in progress – see the [rules draft](rules.md), the [design notes](notes.md), the [game world](world.md) and the [random events](events.md). The [rules engine](engine/README.md) is a reference implementation of the rules in TypeScript.
+Work in progress – see the [rules draft](rules.md), the [design notes](notes.md), the [game world](world.md) and the [random events](events.md). An [example game](example.md) shows the rules at work. The [rules engine](engine/README.md) is a reference implementation of the rules in TypeScript.
 
 ## Revision History
 

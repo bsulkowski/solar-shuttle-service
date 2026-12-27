@@ -27,6 +27,7 @@ Where the rules can be read more than one way, the engine's reading is recorded 
 | `src/engine.ts` | The turn loop: the neutral turn, the players' turns, the end of the game |
 | `src/agents/random.ts` | The random agent: uniform over all legal options |
 | `src/agents/navigator.ts` | The Navigator: plans a few rounds ahead and flies for the best fare per round; smarter with options: trips through several outposts, raises anticipated; the aware one does not race for outposts someone else will reach first |
+| `examples/` | The [example game](../example.md): every turn and draw, the turn-by-turn log and JSON data for visualization |
 
 ### Decisions
 
@@ -97,6 +98,7 @@ Requires Node.js 22.12 or newer.
 
 ```sh
 npm test
+npm run example                 # the log of the example game in examples/
 npm run baselines
 npm run outposts
 npm run waiting                 # also: -- 40 --agents, -- 40 --lengths

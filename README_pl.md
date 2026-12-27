@@ -4,7 +4,7 @@
 
 Gra planszowa o początkach lotów w wewnętrznym Układzie Słonecznym – pulpowa w klimacie, twarda science fiction w mechanice. Na planszy [Hayabusa](https://github.com/bsulkowski/hayabusa).
 
-Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](notes_pl.md), [świat gry](world_pl.md) i [zdarzenia losowe](events_pl.md). [Silnik zasad](engine/README_pl.md) to referencyjna implementacja zasad w TypeScripcie.
+Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](notes_pl.md), [świat gry](world_pl.md) i [zdarzenia losowe](events_pl.md). Zasady w działaniu pokazuje [przykładowa rozgrywka](example_pl.md). [Silnik zasad](engine/README_pl.md) to referencyjna implementacja zasad w TypeScripcie.
 
 ## Historia wersji
 

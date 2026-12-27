@@ -27,6 +27,7 @@ Tam, gdzie zasady da się odczytać na więcej niż jeden sposób, interpretacja
 | `src/engine.ts` | Pętla tur: tura neutralna, tury graczy, koniec gry |
 | `src/agents/random.ts` | Agent losowy: jednostajnie spośród wszystkich dozwolonych opcji |
 | `src/agents/navigator.ts` | Nawigator: planuje kilka rund naprzód i leci po najlepszą stawkę na rundę; z opcjami sprytniejszy: trasy przez kilka placówek, przewidywanie podbić, a czujny nie ściga się do placówek, do których ktoś inny dotrze wcześniej |
+| `examples/` | [Przykładowa rozgrywka](../example_pl.md): wszystkie tury i losowania, zapis tura po turze i dane JSON do wizualizacji |
 
 ### Decyzje
 
@@ -97,6 +98,7 @@ Wymaga Node.js 22.12 lub nowszego.
 
 ```sh
 npm test
+npm run example                 # zapis przykładowej rozgrywki w examples/
 npm run baselines
 npm run outposts
 npm run waiting                 # także: -- 40 --agents, -- 40 --lengths
