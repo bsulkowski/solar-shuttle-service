@@ -254,7 +254,8 @@
        "type": "earth-dock",
        "player": 1,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -292,7 +293,8 @@
        "type": "earth-dock",
        "player": 2,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -330,7 +332,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -368,7 +371,8 @@
        "type": "earth-dock",
        "player": 0,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -624,7 +628,8 @@
         "name": "11/1"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -633,7 +638,8 @@
         "r": 5,
         "name": "7/6"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -970,7 +976,8 @@
         "name": "10/4"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -979,7 +986,8 @@
         "r": 0,
         "name": "8/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -1022,7 +1030,8 @@
         "name": "9/5"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -1031,7 +1040,8 @@
         "r": -2,
         "name": "2/4"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -1074,7 +1084,8 @@
         "name": "11/3"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -1083,7 +1094,8 @@
         "r": -5,
         "name": "11/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -1401,7 +1413,8 @@
         "name": "11/3"
        },
        "level": 0,
-       "fare": 10
+       "fare": 10,
+       "when": "start"
       },
       {
        "type": "outpost",
@@ -1410,7 +1423,8 @@
         "r": -5,
         "name": "12/5"
        },
-       "level": 0
+       "level": 0,
+       "when": "start"
       },
       {
        "type": "service",
@@ -1421,7 +1435,8 @@
         "name": "10/7"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -1430,7 +1445,8 @@
         "r": -2,
         "name": "10/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -1473,7 +1489,8 @@
         "name": "10/6"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -1482,7 +1499,8 @@
         "r": 5,
         "name": "7/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -1874,7 +1892,8 @@
         "name": "10/2"
        },
        "level": 0,
-       "fare": 10
+       "fare": 10,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -1883,7 +1902,8 @@
         "r": 0,
         "name": "2/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -2488,7 +2508,8 @@
         "name": "12/6"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -2497,7 +2518,8 @@
         "r": 4,
         "name": "4/5"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -2852,7 +2874,8 @@
         "name": "12/5"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -2861,7 +2884,8 @@
         "r": 0,
         "name": "9/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -2904,7 +2928,8 @@
         "name": "1/2"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -2913,7 +2938,8 @@
         "r": 1,
         "name": "8/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -2956,7 +2982,8 @@
         "name": "12/7"
        },
        "level": 4,
-       "fare": 25
+       "fare": 25,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -2965,7 +2992,8 @@
         "r": 4,
         "name": "7/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -3264,7 +3292,8 @@
         "name": "1/5"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -3273,7 +3302,8 @@
         "r": 4,
         "name": "5/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -3316,7 +3346,8 @@
         "name": "12/8"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -3325,7 +3356,8 @@
         "r": -3,
         "name": "11/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4035,7 +4067,8 @@
         "name": "2/2"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4044,7 +4077,8 @@
         "r": 3,
         "name": "4/4"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4087,7 +4121,8 @@
         "name": "2/4"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4096,7 +4131,8 @@
         "r": 3,
         "name": "8/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4340,7 +4376,8 @@
         "name": "2/7"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4349,7 +4386,8 @@
         "r": -4,
         "name": "1/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4680,7 +4718,8 @@
         "name": "3/2"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4689,7 +4728,8 @@
         "r": -2,
         "name": "10/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4763,7 +4803,8 @@
         "name": "3/3"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4772,7 +4813,8 @@
         "r": -4,
         "name": "1/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -4815,7 +4857,8 @@
         "name": "2/8"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -4824,7 +4867,8 @@
         "r": -6,
         "name": "12/6"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -5093,7 +5137,8 @@
       {
        "type": "emergency-refuel",
        "player": 3,
-       "fuel": 3
+       "fuel": 3,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -5130,7 +5175,8 @@
       {
        "type": "emergency-refuel",
        "player": 0,
-       "fuel": 5
+       "fuel": 5,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -5497,7 +5543,8 @@
         "name": "3/7"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -5506,7 +5553,8 @@
         "r": 5,
         "name": "4/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -5830,7 +5878,8 @@
         "name": "3/8"
        },
        "level": 4,
-       "fare": 25
+       "fare": 25,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -5839,7 +5888,8 @@
         "r": 4,
         "name": "7/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -5877,7 +5927,8 @@
        "type": "earth-dock",
        "player": 2,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -6164,7 +6215,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -6202,7 +6254,8 @@
        "type": "earth-dock",
        "player": 2,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -6240,7 +6293,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -6541,7 +6595,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -6579,7 +6634,8 @@
        "type": "earth-dock",
        "player": 0,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "between"
       }
      ],
      "shuttle": {
@@ -6616,7 +6672,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -6916,7 +6973,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 3
+       "fuel": 3,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7222,7 +7280,8 @@
         "name": "4/6"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -7231,7 +7290,8 @@
         "r": -5,
         "name": "12/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7567,7 +7627,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7610,7 +7671,8 @@
         "name": "4/8"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -7619,7 +7681,8 @@
         "r": -1,
         "name": "2/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7662,7 +7725,8 @@
         "name": "6/3"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -7671,7 +7735,8 @@
         "r": 4,
         "name": "6/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7714,7 +7779,8 @@
         "name": "6/1"
        },
        "level": 0,
-       "fare": 10
+       "fare": 10,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -7723,7 +7789,8 @@
         "r": -3,
         "name": "1/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -7979,7 +8046,8 @@
         "name": "5/6"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -7988,7 +8056,8 @@
         "r": 0,
         "name": "3/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8062,7 +8131,8 @@
         "name": "5/2"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -8071,7 +8141,8 @@
         "r": -4,
         "name": "12/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8114,7 +8185,8 @@
         "name": "4/5"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -8123,7 +8195,8 @@
         "r": 5,
         "name": "6/4"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8373,7 +8446,8 @@
         "name": "6/6"
        },
        "level": 4,
-       "fare": 25
+       "fare": 25,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -8382,7 +8456,8 @@
         "r": 2,
         "name": "8/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8425,7 +8500,8 @@
         "name": "5/1"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -8434,7 +8510,8 @@
         "r": 1,
         "name": "4/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8471,7 +8548,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8758,7 +8836,8 @@
         "name": "4/4"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -8767,7 +8846,8 @@
         "r": 6,
         "name": "6/6"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8804,7 +8884,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -8878,7 +8959,8 @@
         "name": "6/6"
        },
        "level": 0,
-       "fare": 10
+       "fare": 10,
+       "when": "start"
       },
       {
        "type": "outpost",
@@ -8887,7 +8969,8 @@
         "r": -6,
         "name": "11/7"
        },
-       "level": 0
+       "level": 0,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -9149,7 +9232,8 @@
         "name": "4/7"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -9158,7 +9242,8 @@
         "r": 0,
         "name": "3/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9232,7 +9317,8 @@
         "name": "7/2"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -9241,7 +9327,8 @@
         "r": 5,
         "name": "6/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9547,7 +9634,8 @@
         "name": "7/3"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -9556,7 +9644,8 @@
         "r": -6,
         "name": "12/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9599,7 +9688,8 @@
         "name": "4/1"
        },
        "level": 0,
-       "fare": 10
+       "fare": 10,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -9608,7 +9698,8 @@
         "r": -5,
         "name": "1/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9645,7 +9736,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9919,7 +10011,8 @@
         "name": "7/6"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -9928,7 +10021,8 @@
         "r": -1,
         "name": "10/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -9965,7 +10059,8 @@
       {
        "type": "emergency-refuel",
        "player": 0,
-       "fuel": 5
+       "fuel": 5,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -10002,7 +10097,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -10045,7 +10141,8 @@
         "name": "8/3"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -10054,7 +10151,8 @@
         "r": -4,
         "name": "1/5"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -10360,7 +10458,8 @@
         "name": "8/1"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -10369,7 +10468,8 @@
         "r": -4,
         "name": "11/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -10732,7 +10832,8 @@
        "type": "earth-dock",
        "player": 0,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11025,7 +11126,8 @@
       {
        "type": "delivery",
        "player": 3,
-       "fuel": 4
+       "fuel": 4,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11063,7 +11165,8 @@
        "type": "earth-dock",
        "player": 0,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -11106,7 +11209,8 @@
         "name": "6/3"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -11115,7 +11219,8 @@
         "r": 4,
         "name": "7/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11387,7 +11492,8 @@
         "q": -3,
         "r": 4,
         "name": "7/1"
-       }
+       },
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11430,7 +11536,8 @@
         "name": "1/2"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -11439,7 +11546,8 @@
         "r": 4,
         "name": "7/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11476,7 +11584,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11519,7 +11628,8 @@
         "name": "9/2"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -11528,7 +11638,8 @@
         "r": -3,
         "name": "2/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11772,7 +11883,8 @@
         "name": "1/5"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -11781,7 +11893,8 @@
         "r": 2,
         "name": "8/4"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11818,7 +11931,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -11890,7 +12004,8 @@
         "q": -3,
         "r": 4,
         "name": "7/1"
-       }
+       },
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -12164,7 +12279,8 @@
         "name": "6/4"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -12173,7 +12289,8 @@
         "r": 0,
         "name": "2/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12216,7 +12333,8 @@
         "name": "8/8"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -12225,7 +12343,8 @@
         "r": -1,
         "name": "9/6"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12263,7 +12382,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": true
+       "licenceReturned": true,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12306,7 +12426,8 @@
         "name": "1/7"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -12315,7 +12436,8 @@
         "r": -2,
         "name": "2/2"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12546,7 +12668,8 @@
         "name": "8/7"
        },
        "level": 5,
-       "fare": 32
+       "fare": 32,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -12555,7 +12678,8 @@
         "r": -5,
         "name": "1/6"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12593,7 +12717,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -12636,7 +12761,8 @@
         "name": "1/8"
        },
        "level": 2,
-       "fare": 16
+       "fare": 16,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -12645,7 +12771,8 @@
         "r": 6,
         "name": "6/8"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12682,7 +12809,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -12921,7 +13049,8 @@
        "type": "earth-dock",
        "player": 3,
        "fuel": 18,
-       "licenceReturned": false
+       "licenceReturned": false,
+       "when": "start"
       }
      ],
      "shuttle": {
@@ -12989,7 +13118,8 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -13026,7 +13156,8 @@
       {
        "type": "emergency-refuel",
        "player": 2,
-       "fuel": 1
+       "fuel": 1,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -13294,7 +13425,8 @@
         "name": "2/7"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -13303,7 +13435,8 @@
         "r": 3,
         "name": "8/3"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -13346,7 +13479,8 @@
         "name": "7/1"
        },
        "level": 1,
-       "fare": 13
+       "fare": 13,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -13355,7 +13489,8 @@
         "r": 4,
         "name": "7/1"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -13392,7 +13527,8 @@
       {
        "type": "emergency-refuel",
        "player": 2,
-       "fuel": 2
+       "fuel": 2,
+       "when": "end"
       }
      ],
      "shuttle": {
@@ -13435,7 +13571,8 @@
         "name": "3/2"
        },
        "level": 3,
-       "fare": 20
+       "fare": 20,
+       "when": "end"
       },
       {
        "type": "outpost",
@@ -13444,7 +13581,8 @@
         "r": 4,
         "name": "7/5"
        },
-       "level": 0
+       "level": 0,
+       "when": "end"
       }
      ],
      "shuttle": {

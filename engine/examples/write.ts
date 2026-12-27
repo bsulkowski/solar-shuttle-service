@@ -138,6 +138,8 @@ const shuttle = (s: GameState, p: number) => {
   const x = s.shuttles[p];
   return { at: at(x.pos), v: x.v, fuel: x.fuel, credits: x.credits, licence: x.licence, atStation: x.atStation };
 };
+/** Whether a shuttle stands still at the start of its turn: nobody else changes its speed in the round. */
+const stood = (s: GameState, p: number) => length(s.shuttles[p].v) === 0;
 const data = {
   captains: CAPTAINS,
   setup: { earth: at(setup.earth), mars: at(setup.mars), outposts: outposts(setup) },
@@ -150,15 +152,18 @@ const data = {
     raised: r.events.flatMap((e) => (e.type === 'raise' ? [{ ...at(e.hex), fare: FARES[e.level] }] : [])),
     turns: r.turns.map((t) => {
       const f = t.events.find((e) => e.type === 'flight')!;
+      // Docking happens at the start of the turn (standing still), between the two speed changes, or at the end.
+      const still = stood(r.neutral, t.player);
       return {
         player: t.player,
         begin: at(f.begin),
         before: t.before,
         to: at(f.to),
         after: t.after,
-        events: t.events
-          .filter((e) => e.type !== 'turn' && e.type !== 'flight')
-          .map((e) => ('hex' in e ? { ...e, hex: at(e.hex) } : e)),
+        events: t.events.flatMap((e, i) => {
+          if (e.type === 'turn' || e.type === 'flight') return [];
+          return [{ ...e, ...('hex' in e ? { hex: at(e.hex) } : {}), when: i > t.events.indexOf(f) ? 'end' : still ? 'start' : 'between' }];
+        }),
         shuttle: shuttle(t.state, t.player),
       };
     }),
