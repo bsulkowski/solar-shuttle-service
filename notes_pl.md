@@ -94,7 +94,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
 - Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Rozważana planszetka gracza: standardowa karta do gry (63 × 88 mm) z miejscem na trzy k6 paliwa i znacznikiem prędkości (0–2) – przepis „paliwo ≥ prędkość” sprawdza się wtedy jednym spojrzeniem.
 - Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty.
-- Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Planowane nominały: 1, 5, 20, 100.
+- Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Nominały: 1, 5, 20, 100; liczba żetonów: 25 × 1, 20 × 5, 25 × 20, 20 × 100. Przy ścisłej wymianie wystarczyłoby np. 4 × 5 = 20 jedynek (wszystkie zajęte dopiero, gdy każdy z 5 graczy ma resztę 4), ale nie zmuszamy graczy do wymiany do optymalnego rozkładu zawsze, gdy się da – średnio gracze potrzebują ok. 2 × 5 = 10 jedynek. Szacunek zarobku: ok. 200–250 kredytów na gracza w 30 rundach, cała pula przy 5 graczach ok. 1000–1500 (do sprawdzenia na testach).
 
 ### Zdarzenia losowe
 
