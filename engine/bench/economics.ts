@@ -1,4 +1,4 @@
-// The economics tweak: game length inversely proportional to the number of
+// The economics tweak of v0.6 (not kept): game length inversely proportional to the number of
 // players (10, 7, 5, 4 Earth orbits for 2–5 players), and two further changes
 // tested on top of it, outside the rules:
 // - fewer outposts: 4 per player instead of 6, at setup 2 × 10, 1 × 13, 1 × 16;
@@ -32,9 +32,12 @@ import { createGame, type Variant } from '../src/state.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 
+/** The normalized length: orbits by the number of players. */
+const NORMALIZED: Record<number, number> = { 2: 10, 3: 7, 4: 5, 5: 4 };
+
 const VARIANTS: Record<string, { label: string; variant: Partial<Variant> }> = {
   v05: { label: 'v0.5: 5 orbits', variant: { orbits: 5 } },
-  normalized: { label: 'normalized length', variant: {} },
+  normalized: { label: 'normalized length', variant: {} }, // NORMALIZED, as in the variants below
   fewer: { label: '+ 4 outposts per player instead of 6', variant: { setupLevels: [0, 0, 1, 2] } },
   faster: { label: '+ faster raises', variant: { raiseSectors: 3, raiseBy: 'marker' } },
   both: { label: '+ both', variant: { setupLevels: [0, 0, 1, 2], raiseSectors: 3, raiseBy: 'marker' } },
@@ -120,7 +123,7 @@ function setting(variant: Partial<Variant>, players: number, games: number, seat
 
 /** One setting: a row of measures, or for the duel the mean credits of both kinds. */
 function run(agent: string, variantName: string, players: number, games: number): Record<string, unknown> {
-  const { variant } = VARIANTS[variantName];
+  const variant = { orbits: NORMALIZED[players], ...VARIANTS[variantName].variant };
   if (agent !== 'duel') return { variant: variantName, players, ...setting(variant, players, games, AGENTS[agent].seats) };
   // Seats 0 and 1 smart, the rest plain, every seating rotated, so both kinds
   // sit everywhere; 2 players: 1 against 1.

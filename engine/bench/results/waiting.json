@@ -2,7 +2,7 @@
   "games": 40,
   "rows": [
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 2,
       "round": 30,
       "bins": [
@@ -31,7 +31,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 2,
       "round": 40,
       "bins": [
@@ -63,7 +63,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 2,
       "round": 50,
       "bins": [
@@ -98,7 +98,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 2,
       "round": 60,
       "bins": [
@@ -137,7 +137,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 3,
       "round": 30,
       "bins": [
@@ -166,7 +166,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 3,
       "round": 40,
       "bins": [
@@ -198,7 +198,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 3,
       "round": 50,
       "bins": [
@@ -233,7 +233,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 3,
       "round": 60,
       "bins": [
@@ -272,7 +272,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 4,
       "round": 30,
       "bins": [
@@ -301,7 +301,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 4,
       "round": 40,
       "bins": [
@@ -333,7 +333,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 4,
       "round": 50,
       "bins": [
@@ -368,7 +368,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 4,
       "round": 60,
       "bins": [
@@ -407,7 +407,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 5,
       "round": 30,
       "bins": [
@@ -436,7 +436,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 5,
       "round": 40,
       "bins": [
@@ -468,7 +468,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 5,
       "round": 50,
       "bins": [
@@ -503,7 +503,7 @@
       }
     },
     {
-      "variant": "rules",
+      "setting": "rules",
       "players": 5,
       "round": 60,
       "bins": [
@@ -542,7 +542,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 2,
       "round": 30,
       "bins": [
@@ -571,7 +571,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 2,
       "round": 40,
       "bins": [
@@ -603,7 +603,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 2,
       "round": 50,
       "bins": [
@@ -638,7 +638,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 2,
       "round": 60,
       "bins": [
@@ -677,7 +677,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 3,
       "round": 30,
       "bins": [
@@ -706,7 +706,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 3,
       "round": 40,
       "bins": [
@@ -738,7 +738,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 3,
       "round": 50,
       "bins": [
@@ -773,7 +773,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 3,
       "round": 60,
       "bins": [
@@ -812,7 +812,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 4,
       "round": 30,
       "bins": [
@@ -841,7 +841,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 4,
       "round": 40,
       "bins": [
@@ -873,7 +873,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 4,
       "round": 50,
       "bins": [
@@ -908,7 +908,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 4,
       "round": 60,
       "bins": [
@@ -947,7 +947,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 5,
       "round": 30,
       "bins": [
@@ -976,7 +976,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 5,
       "round": 40,
       "bins": [
@@ -1008,7 +1008,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 5,
       "round": 50,
       "bins": [
@@ -1043,7 +1043,7 @@
       }
     },
     {
-      "variant": "none",
+      "setting": "none",
       "players": 5,
       "round": 60,
       "bins": [
@@ -1082,7 +1082,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 2,
       "round": 30,
       "bins": [
@@ -1111,7 +1111,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 2,
       "round": 40,
       "bins": [
@@ -1143,7 +1143,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 2,
       "round": 50,
       "bins": [
@@ -1178,7 +1178,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 2,
       "round": 60,
       "bins": [
@@ -1217,7 +1217,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 3,
       "round": 30,
       "bins": [
@@ -1246,7 +1246,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 3,
       "round": 40,
       "bins": [
@@ -1278,7 +1278,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 3,
       "round": 50,
       "bins": [
@@ -1313,7 +1313,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 3,
       "round": 60,
       "bins": [
@@ -1352,7 +1352,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 4,
       "round": 30,
       "bins": [
@@ -1381,7 +1381,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 4,
       "round": 40,
       "bins": [
@@ -1413,7 +1413,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 4,
       "round": 50,
       "bins": [
@@ -1448,7 +1448,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 4,
       "round": 60,
       "bins": [
@@ -1487,7 +1487,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 5,
       "round": 30,
       "bins": [
@@ -1516,7 +1516,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 5,
       "round": 40,
       "bins": [
@@ -1548,7 +1548,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 5,
       "round": 50,
       "bins": [
@@ -1583,7 +1583,7 @@
       }
     },
     {
-      "variant": "faster",
+      "setting": "faster",
       "players": 5,
       "round": 60,
       "bins": [

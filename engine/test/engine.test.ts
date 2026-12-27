@@ -3,13 +3,13 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { SMART_NAVIGATOR, beltLegs, navigator } from '../src/agents/navigator.ts';
+import { AWARE_NAVIGATOR, SMART_NAVIGATOR, beltLegs, navigator, type NavigatorOptions } from '../src/agents/navigator.ts';
 import { randomAgent } from '../src/agents/random.ts';
 import { drawOutpost, outpostAt } from '../src/core.ts';
 import { drive, playRound, runGame } from '../src/engine.ts';
-import { fare } from '../src/fares.ts';
-import { DIRS, ZERO, beltField, beltHex, earthHex, equals, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
-import { FULL_TANK, createGame, force, type GameState } from '../src/state.ts';
+import { fare, pieceColour, ringColour } from '../src/fares.ts';
+import { DIRS, ZERO, beltField, beltHex, earthHex, equals, hexKey, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
+import { FULL_TANK, LONGER_ORBITS, createGame, force, type GameState } from '../src/state.ts';
 import { agent, recorder, script, stayer } from './helpers.ts';
 
 /** A 2-player game with no outposts but the given ones. */
@@ -62,27 +62,44 @@ describe('setup', () => {
 });
 
 describe('rounds', () => {
-  it('last 10, 7, 5 and 4 Earth orbits for 2, 3, 4 and 5 players', () => {
-    for (const [players, rounds] of [[2, 60], [3, 42], [4, 30], [5, 24]]) {
-      const s = createGame({ players, seed: 1 });
-      assert.equal(runGame(s, stayer).rounds, rounds);
-      assert.equal(s.counter, rounds / 6 + 1);
+  it('last 6 Earth orbits for every number of players', () => {
+    for (const players of [2, 3, 4, 5]) assert.equal(runGame(createGame({ players, seed: 1 }), stayer).rounds, 36);
+  });
+
+  it('last 8 or 10 orbits in the longer games; the counter shows 9 or 11 at the end', () => {
+    assert.deepEqual(LONGER_ORBITS, [8, 10]);
+    for (const orbits of LONGER_ORBITS) {
+      const s = createGame({ players: 2, seed: 1, variant: { orbits } });
+      assert.equal(runGame(s, stayer).rounds, orbits * 6);
+      assert.equal(s.counter, orbits + 1);
     }
   });
 
-  it('with 4 players last 30 rounds: the Earth orbits 5 times, the counter turns to 6, the token goes left', () => {
+  it('raise no fare above 64 in 36 rounds, and above 125 only in 60', () => {
+    // Nobody services anything: the orange outposts from setup go up once per orbit.
+    for (const [orbits, top] of [[6, 64], [8, 100], [10, 160]]) {
+      const s = createGame({ players: 5, seed: 1, variant: { orbits } });
+      runGame(s, stayer);
+      assert.equal(Math.max(...s.outposts.map((o) => fare(o.level))), top);
+    }
+    assert.deepEqual([fare(8), pieceColour(8), ringColour(8)], [64, 'orange', 'purple']);
+    assert.deepEqual([fare(9), pieceColour(9), ringColour(9)], [80, 'white', 'red and purple']);
+    assert.deepEqual([fare(11), pieceColour(11), ringColour(11), ringColour(12)], [125, 'orange', 'red and purple', null]);
+  });
+
+  it('of a game: the Earth orbits 6 times, the counter turns to 7, the token goes left', () => {
     const { events, onEvent } = recorder();
     const s = createGame({ players: 4, seed: 3, firstMaster: 1 });
     const out = runGame(s, stayer, { onEvent });
-    assert.equal(out.rounds, 30);
+    assert.equal(out.rounds, 36);
     const neutral = events.flatMap((e) => (e.type === 'neutral-turn' ? [e] : []));
-    assert.equal(neutral.length, 30);
+    assert.equal(neutral.length, 36);
     assert.deepEqual(neutral.slice(0, 7).map((e) => hourOf(e.earth)), [11, 9, 7, 5, 3, 1, 11]);
     assert.deepEqual(
       neutral.filter((e, i) => e.counter !== (neutral[i - 1]?.counter ?? 1)).map((e) => e.round),
-      [6, 12, 18, 24, 30],
+      [6, 12, 18, 24, 30, 36],
     );
-    assert.equal(neutral.at(-1)!.counter, 6);
+    assert.equal(neutral.at(-1)!.counter, 7);
     assert.deepEqual(neutral.slice(0, 3).map((e) => [e.by, e.master]), [[1, 2], [2, 3], [3, 0]]);
     // The new holder plays first, the Master who did the neutral turn last.
     const firstRound = events.filter((e) => e.type === 'turn' && e.round === 1).map((e) => (e.type === 'turn' ? e.player : -1));
@@ -271,6 +288,23 @@ describe('whole games', () => {
     const legs = beltLegs(from);
     assert.deepEqual(legs.get((next.q + 8) * 17 + next.r + 8), { rounds: 1, fuel: 2 });
     assert.ok(legs.size > 40);
+  });
+
+  it('the aware Navigator leaves an outpost to the one who arrives first', () => {
+    const [rich, poor] = [beltHex(5, 5)!, beltHex(8, 5)!];
+    const s = createGame({ players: 2, seed: 5 });
+    s.outposts = [{ hex: rich, level: 8 }, { hex: poor, level: 0 }];
+    // Both at rest in the belt, player 0 much closer to the rich outpost.
+    Object.assign(s.shuttles[0], { pos: beltHex(5, 2)!, atStation: false });
+    Object.assign(s.shuttles[1], { pos: beltHex(7, 5)!, atStation: false });
+    const targets = (options: NavigatorOptions) => {
+      const first: (number | null)[] = [];
+      const game = structuredClone(s);
+      rounds(game, navigator({ ...options, onTarget: (p, key) => (first[p] ??= key) }), 1);
+      return first;
+    };
+    assert.deepEqual(targets({}), [hexKey(rich), hexKey(rich)]);
+    assert.deepEqual(targets(AWARE_NAVIGATOR), [hexKey(rich), hexKey(poor)]);
   });
 
   it('the Navigator earns credits and comes home', () => {

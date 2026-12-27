@@ -9,7 +9,7 @@ npm run baselines          # 100 partii na ustawienie, około 6 minut
 npm run baselines -- 20    # mniej partii
 ```
 
-**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#poprawka-ekonomii-gałąź-economics-tweak) dotyczy eksperymentu z tej gałęzi, w którym długość zależy od liczby graczy (60, 42, 30, 24 rundy); to teraz domyślne ustawienie silnika.
+**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#poprawka-ekonomii-gałąź-economics-tweak) dotyczy eksperymentu z v0.6, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika.
 
 ## Ustawienia
 

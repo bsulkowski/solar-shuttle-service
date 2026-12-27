@@ -9,7 +9,7 @@ npm run baselines          # 100 games per setting, about 6 minutes
 npm run baselines -- 20    # fewer games
 ```
 
-**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#the-economics-tweak-branch-economics-tweak) covers the experiment of this branch, where the length depends on the number of players (60, 42, 30, 24 rounds), which is now the default of the engine.
+**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#the-economics-tweak-branch-economics-tweak) covers an experiment of v0.6 that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine.
 
 ## Setup
 

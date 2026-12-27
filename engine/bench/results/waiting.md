@@ -103,7 +103,7 @@ Share of the standing outposts by rounds waited, in %.
 
 ### 2 players
 
-| Rounds waited | after 30 | after 40 | after 50 | after 60 |
+| Rounds waited | after 30 rounds | after 40 rounds | after 50 rounds | after 60 rounds |
 |---|---|---|---|---|
 | 0–2 | 9.2 | 17.1 | 15.8 | 13.5 |
 | 3–5 | 14.6 | 17.1 | 10.4 | 15.6 |
@@ -124,7 +124,7 @@ Share of the standing outposts by rounds waited, in %.
 
 ### 3 players
 
-| Rounds waited | after 30 | after 40 | after 50 | after 60 |
+| Rounds waited | after 30 rounds | after 40 rounds | after 50 rounds | after 60 rounds |
 |---|---|---|---|---|
 | 0–2 | 8.6 | 19.2 | 20.8 | 13.1 |
 | 3–5 | 14.4 | 18.9 | 14.4 | 12.5 |
@@ -144,7 +144,7 @@ Share of the standing outposts by rounds waited, in %.
 
 ### 4 players
 
-| Rounds waited | after 30 | after 40 | after 50 | after 60 |
+| Rounds waited | after 30 rounds | after 40 rounds | after 50 rounds | after 60 rounds |
 |---|---|---|---|---|
 | 0–2 | 10.1 | 19.2 | 22.9 | 17.1 |
 | 3–5 | 13.5 | 19.7 | 15.2 | 12.4 |
@@ -164,7 +164,7 @@ Share of the standing outposts by rounds waited, in %.
 
 ### 5 players
 
-| Rounds waited | after 30 | after 40 | after 50 | after 60 |
+| Rounds waited | after 30 rounds | after 40 rounds | after 50 rounds | after 60 rounds |
 |---|---|---|---|---|
 | 0–2 | 14.3 | 18.3 | 23.3 | 21.6 |
 | 3–5 | 13.5 | 20.4 | 19.5 | 14 |

@@ -2,7 +2,7 @@
 
 *[Wersja polska](README_pl.md)*
 
-A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.6, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
+A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.7, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
 
 1. **Verifying the rules.** Writing them down as code surfaces ambiguities.
 2. **Checking the flight model** against the board's [example routes](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes.md).
@@ -26,7 +26,7 @@ Where the rules can be read more than one way, the engine's reading is recorded 
 | `src/events.ts` | Events reported while a game runs |
 | `src/engine.ts` | The turn loop: the neutral turn, the players' turns, the end of the game |
 | `src/agents/random.ts` | The random agent: uniform over all legal options |
-| `src/agents/navigator.ts` | The Navigator: plans a few rounds ahead and flies for the best fare per round; smarter with options: trips through several outposts, raises anticipated |
+| `src/agents/navigator.ts` | The Navigator: plans a few rounds ahead and flies for the best fare per round; smarter with options: trips through several outposts, raises anticipated; the aware one does not race for outposts someone else will reach first |
 
 ### Decisions
 
@@ -53,7 +53,7 @@ Play a whole game with an agent:
 import { createGame, runGame, navigator } from 's3-engine';
 
 const outcome = runGame(createGame({ players: 4, seed: 42 }), navigator());
-// { rounds: 30, credits: [...], stats: [{ services, earned, earthReturns, deliveries, ... }, ...] }
+// { rounds: 36, credits: [...], stats: [{ services, earned, earthReturns, deliveries, ... }, ...] }
 ```
 
 Or drive it step by step, e.g. from a user interface:
@@ -72,6 +72,12 @@ Variants outside the rules, for comparisons – here raises of 1 credit, with th
 const fares = Array.from({ length: 55 }, (_, i) => 10 + i); // 10, 11, 12, …
 createGame({ players: 4, variant: { fares, setupLevels: [0, 0, 3, 3, 6, 6] } });
 createGame({ players: 4, variant: { raises: false } });
+```
+
+The longer games of the rules, 48 and 60 rounds:
+
+```ts
+createGame({ players: 4, variant: { orbits: 8 } }); // or 10
 ```
 
 The building blocks can be used on their own:
@@ -93,7 +99,7 @@ Requires Node.js 22.12 or newer.
 npm test
 npm run baselines
 npm run outposts
-npm run waiting
+npm run waiting                 # also: -- 40 --agents
 npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 

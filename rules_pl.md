@@ -83,25 +83,24 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Ta sama tabela jest na karcie licencji.
 
-| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień |
-|--------|-----------------|--------------------|---------------------|
-| biały | 10 | 20 | 40 |
-| żółty | 13 | 25 | 50 |
-| pomarańczowy | 16 | 32 | 64 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
+|--------|-----------------|--------------------|---------------------|-----------------|
+| biały | 10 | 20 | 40 | 80 |
+| żółty | 13 | 25 | 50 | 100 |
+| pomarańczowy | 16 | 32 | 64 | 125 |
 
-Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy). Ponad 64 stawki rosną dalej według HSN: 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000 (oznaczenia pionków do ustalenia); placówka ze stawką 1000 zostaje przy niej.
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → oba naraz). W grze na 36 rund stawka nie przekracza 64; ostatnia kolumna jest na wszelki wypadek, na dłuższe gry. Ponad 125 stawki rosną dalej według HSN (160, 200…), ale może się to zdarzyć tylko w grze na 60 rund i w praktyce się nie zdarza.
 
 ## Koniec gry
 
-Długość gry zależy od liczby graczy – im mniej graczy, tym dłuższa gra:
+Gra trwa 36 rund – 6 okrążeń Ziemi. Przed grą można się umówić na dłuższą. Szacowany czas gry, bez przygotowania:
 
-| Gracze | Okrążenia Ziemi | Rundy | Licznik w ostatniej rundzie |
-|--------|-----------------|-------|-----------------------------|
-| 2 | 10 | 60 | 11 |
-| 3 | 7 | 42 | 8 |
-| 4 | 5 | 30 | 6 |
-| 5 | 4 | 24 | 5 |
+| Gra | Rundy | Okrążenia Ziemi | Licznik w ostatniej rundzie | 2 graczy | 3 graczy | 4 graczy | 5 graczy |
+|-----|-------|-----------------|-----------------------------|----------|----------|----------|----------|
+| zwykła | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
+| długa | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
+| bardzo długa | 60 | 10 | 11 | 2 h | 2¾ h | 3½ h | 4¼ h |
 
-Gdy licznik okrążeń pokaże liczbę o 1 większą niż liczba okrążeń, ta runda jest ostatnia.
+Gdy licznik okrążeń pokaże liczbę z tabeli – o 1 większą niż liczba okrążeń – ta runda jest ostatnia.
 
 Celem gry jest zarobienie jak największej liczby kredytów. Na koniec każdy gracz porównuje swój wynik z innymi – gra nie wyłania jednego zwycięzcy.

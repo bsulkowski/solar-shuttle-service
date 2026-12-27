@@ -25,7 +25,7 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 - **Gdzie:** Przygotowanie, punkt 1; Przebieg rundy, punkt 1.
 - **Interpretacje:** (a) pierwsza runda zaczyna się od tury neutralnej jak każda inna, więc w pierwszych turach graczy Ziemia jest już na godzinie 11, a stawki w sektorach 11 i 12 są podbite; (b) pierwsza runda nie ma tury neutralnej, Ziemia zostaje na godzinie 1.
 - **Przyjęto:** (a). Podbicie stawek bierze godzinę Ziemi po jej ruchu.
-- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 6 rund na okrążenie: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18 itd., więc przy 4 graczach (5 okrążeń) licznik pokazuje 6 w rundzie 30, ostatniej. Przy (b) byłaby to runda 31; przy innej liczbie graczy tak samo o rundę później.
+- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 6 rund na okrążenie: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18 itd., więc licznik pokazuje 7 w rundzie 36, ostatniej. Przy (b) byłaby to runda 37.
 - **Kod:** `engine.ts` `neutralTurn`.
 
 ### P14. Pierwszy Mistrz Sfer
@@ -105,9 +105,9 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 
 ### P9. Podbicie ponad górę tabeli
 
-- **Gdzie:** Stawki (ponad 64 według HSN do 1000).
+- **Gdzie:** Stawki (ponad 125 według HSN).
 - **Przyjęto:** stawka zostaje na 1000.
-- **Dlaczego:** to się nie zdarza. Stawki w każdym sektorze są podbijane raz na okrążenie Ziemi, czyli najwyżej 10 razy w najdłuższej grze (2 graczy, 10 okrążeń); pomarańczowa placówka z przygotowania dochodzi najwyżej do 160.
+- **Dlaczego:** to się nie zdarza. Stawki w każdym sektorze są podbijane raz na okrążenie Ziemi, czyli 6 razy w grze na 36 rund (najwyżej do 64) i najwyżej 10 razy w najdłuższej (60 rund, do 160).
 - **Kod:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## Interfejs silnika

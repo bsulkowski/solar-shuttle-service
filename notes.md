@@ -76,22 +76,25 @@ The current version of the rules is a draft for the first playtests: without ran
   - every ~4 years of game time (18 rounds) – fares double.
 - Purpose: a single forgotten outpost at the "end" of the asteroid belt eventually becomes relatively tempting to visit.
 - Lore of the fare raises and how to explain it in the rulebook: [world.md](world.md#fare-raises).
-- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook and on the licence card as a 3 × 3 table:
+- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook and on the licence card as a 3 × 4 table:
 
-| Piece | no ring | red ring | purple ring |
-|-------|---------|----------|-------------|
-| white | 10 | 20 | 40 |
-| yellow | 13 | 25 | 50 |
-| orange | 16 | 32 | 64 |
+| Piece | no ring | red ring | purple ring | both rings |
+|-------|---------|----------|-------------|------------|
+| white | 10 | 20 | 40 | 80 |
+| yellow | 13 | 25 | 50 | 100 |
+| orange | 16 | 32 | 64 | 125 |
 
-- In 30 rounds each outpost goes up at most 5 times, so the highest possible fare is 50 (yellow with a purple ring); the black ring (80, 100, 125) is not needed. The pieces would be enough for 54 rounds. Number of components: 30 pieces of each colour and 30 rings of each colour – as many as there are outposts with 5 players, so enough for any distribution of fares.
+- In 36 rounds each outpost goes up at most 6 times, so the highest possible fare is 64 (orange with a purple ring) – exactly as much as one ring can show. The longer games reach higher in theory (100 in 48 rounds, 160 in 60), but outposts waiting that long hardly ever happen; just in case, they are marked with both rings at once, without new components. Number of components: 30 pieces of each colour and 30 rings of each colour – as many as there are outposts with 5 players, so enough for any distribution of fares.
+- The pace of the raises stays: 2 sectors per round under the Earth. Faster raises change little in how long the outposts wait ([engine](engine/bench/README.md#waiting-in-longer-games)), and the rule with the Earth is clear to the players.
 
 ### Game length
 
-- 30 rounds – 5 orbits of the Earth. Any balance adjustments after playtests.
-- Experiment (branch `economics-tweak`): the number of rounds inversely proportional to the number of players – 10, 7, 5, 4 orbits for 2, 3, 4, 5 players – so that a game has about the same number of player turns (about 20 orbits × players) and the same pool of credits. With 2 players (60 rounds) an outpost can be raised 10 times, up to 160, so the fares go on by HSN above 64; the counter is a d12.
-- Estimates: one trip from the Earth to the belt and back is about 15–25 rounds, so in 30 rounds each player returns to the Earth once or twice. With 4 players and about 45 s per turn, a round takes about 3–4 min and the game about 1.5–2 h (to be checked in playtests).
-- Orbit counter: a d6 placed on the picture of the Earth; the Master of the Spheres turns it when the Earth returns to 1 o'clock.
+- 36 rounds – 6 orbits of the Earth, for every number of players; a longer game to choose from: 48 or 60 rounds, with the estimated playing time given. Any balance adjustments after playtests.
+- Why 36: the players should have time to see how the economic pressure works on the whole system. According to the [engine](engine/bench/README.md#waiting-in-longer-games) the tail of waiting outposts settles after about 30 rounds; a shorter game does not show the effect in full.
+- The outposts that wait the longest, about 25–30 rounds, wait 6–7 years of game time – in line with the corporate approach: they will be serviced in the end.
+- Rejected: the number of rounds inversely proportional to the number of players (60, 42, 30, 24 rounds for 2–5 players) – it evened out the pool of credits, but with 5 players the game was too short for this effect.
+- Estimates: one trip from the Earth to the belt and back is about 15–25 rounds, so in 36 rounds each player returns to the Earth once or twice. Playing time: about 45 s per player turn and 30 s per neutral turn, so a round takes about 2 min with 2 players, 3.5 min with 4 and over 4 min with 5 (to be checked in playtests).
+- Orbit counter: a d12 placed on the picture of the Earth (a d6 is not enough, as in the last round the counter shows 7, 9 or 11); the Master of the Spheres turns it when the Earth returns to 1 o'clock.
 
 ### Tracking
 

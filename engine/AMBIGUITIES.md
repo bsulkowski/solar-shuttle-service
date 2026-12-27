@@ -25,7 +25,7 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 - **Where:** Setup, point 1; Round sequence, point 1.
 - **Readings:** (a) the first round starts with a neutral turn like every other, so in the players' first turns the Earth is already at 11 o'clock and sectors 11 and 12 are raised; (b) the first round has no neutral turn, the Earth stays at 1 o'clock.
 - **Adopted:** (a). The fare raise uses the Earth's hour after its move.
-- **Why:** the rules list no exception. Reading (a) also gives exactly 6 rounds per orbit: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18 and so on, so with 4 players (5 orbits) the counter shows 6 in round 30, the last. With (b) that would be round 31; likewise one round later for the other numbers of players.
+- **Why:** the rules list no exception. Reading (a) also gives exactly 6 rounds per orbit: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18 and so on, so the counter shows 7 in round 36, the last. With (b) that would be round 37.
 - **Code:** `engine.ts` `neutralTurn`.
 
 ### P14. The first Master of the Spheres
@@ -105,9 +105,9 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 
 ### P9. A raise beyond the top of the table
 
-- **Where:** Fares (above 64 by HSN up to 1000).
+- **Where:** Fares (above 125 by HSN).
 - **Adopted:** the fare stays at 1000.
-- **Why:** it cannot happen. Each sector is raised once per Earth orbit, so at most 10 times in the longest game (2 players, 10 orbits); an orange outpost from setup reaches 160 at most.
+- **Why:** it cannot happen. Each sector is raised once per Earth orbit, so 6 times in a game of 36 rounds (up to 64) and at most 10 times in the longest one (60 rounds, up to 160).
 - **Code:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## The engine's interface

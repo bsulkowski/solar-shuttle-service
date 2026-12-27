@@ -76,22 +76,25 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 3:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
 
-| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień |
-|--------|-----------------|--------------------|---------------------|
-| biały | 10 | 20 | 40 |
-| żółty | 13 | 25 | 50 |
-| pomarańczowy | 16 | 32 | 64 |
+| Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
+|--------|-----------------|--------------------|---------------------|-----------------|
+| biały | 10 | 20 | 40 | 80 |
+| żółty | 13 | 25 | 50 | 100 |
+| pomarańczowy | 16 | 32 | 64 | 125 |
 
-- W 30 rundach każda placówka podbija się najwyżej 5 razy, więc najwyższa możliwa stawka to 50 (żółty z fioletowym pierścieniem); czarny pierścień (80, 100, 125) nie jest potrzebny. Pionki wystarczyłyby na 54 rundy. Liczba elementów: po 30 pionków każdego koloru i po 30 pierścieni każdego koloru – tyle, ile placówek przy 5 graczach, więc wystarczy przy każdym rozkładzie stawek.
+- W 36 rundach każda placówka podbija się najwyżej 6 razy, więc najwyższa możliwa stawka to 64 (pomarańczowy z fioletowym pierścieniem) – dokładnie tyle, ile mieści się na jednym pierścieniu. Dłuższe gry teoretycznie sięgają wyżej (100 w 48 rundach, 160 w 60), ale placówki czekające tak długo prawie się nie zdarzają; na wszelki wypadek oznacza się je oboma pierścieniami naraz, bez nowych elementów. Liczba elementów: po 30 pionków każdego koloru i po 30 pierścieni każdego koloru – tyle, ile placówek przy 5 graczach, więc wystarczy przy każdym rozkładzie stawek.
+- Tempo podbić zostaje: 2 sektory na rundę pod Ziemią. Szybsze podbicia mało zmieniają w tym, jak długo czekają placówki ([silnik](engine/bench/README_pl.md#czekanie-w-dłuższych-partiach)), a zasada z Ziemią jest czytelna dla graczy.
 
 ### Długość gry
 
-- 30 rund – 5 okrążeń Ziemi. Ewentualne poprawki do balansu po testowych rozgrywkach.
-- Eksperyment (gałąź `economics-tweak`): liczba rund odwrotnie proporcjonalna do liczby graczy – 10, 7, 5, 4 okrążenia przy 2, 3, 4, 5 graczach – tak, żeby partia miała mniej więcej tyle samo tur graczy (ok. 20 okrążeń × graczy) i tę samą pulę kredytów. Przy 2 graczach (60 rund) placówkę można podbić 10 razy, do 160, więc stawki ponad 64 idą dalej według HSN; licznik to k12.
-- Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 30 rundach każdy gracz wraca na Ziemię raz–dwa razy. Przy 4 graczach i ok. 45 s na turę runda trwa ok. 3–4 min, gra ok. 1,5–2 h (do sprawdzenia na testach).
-- Licznik okrążeń: kość k6 stawiana na obrazku Ziemi; przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
+- 36 rund – 6 okrążeń Ziemi, przy każdej liczbie graczy; do wyboru dłuższa gra: 48 albo 60 rund, z podanym szacunkowym czasem gry. Ewentualne poprawki do balansu po testowych rozgrywkach.
+- Dlaczego 36: gracze mają zdążyć zobaczyć, jak presja ekonomiczna działa na cały system. Według [silnika](engine/bench/README_pl.md#czekanie-w-dłuższych-partiach) ogon czekających placówek ustala się po ok. 30 rundach; w krótszej grze efektu nie widać w pełni.
+- Najdłużej czekające placówki, ok. 25–30 rund, to 6–7 lat czasu gry – zgodnie z korporacyjnym podejściem: w końcu zostaną obsłużone.
+- Odrzucone: liczba rund odwrotnie proporcjonalna do liczby graczy (60, 42, 30, 24 rundy przy 2–5 graczach) – wyrównywała pulę kredytów, ale przy 5 graczach gra była za krótka na ten efekt.
+- Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 36 rundach każdy gracz wraca na Ziemię raz–dwa razy. Czas gry: ok. 45 s na turę gracza i 30 s na turę neutralną, czyli runda trwa ok. 2 min przy 2 graczach, 3,5 min przy 4 i ponad 4 min przy 5 (do sprawdzenia na testach).
+- Licznik okrążeń: kość k12 stawiana na obrazku Ziemi (k6 nie wystarcza, bo w ostatniej rundzie licznik pokazuje 7, 9 albo 11); przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
 
 ### Śledzenie
 

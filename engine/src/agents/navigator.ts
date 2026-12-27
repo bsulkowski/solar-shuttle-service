@@ -8,7 +8,13 @@
 // fuel, round by round (as cheapest() in the board's tools/routes.py). It knows
 // where the Earth will be, but not what the other players will do.
 //
-// Two options make it smarter (the "smart Navigator" of the baselines):
+// Options make it smarter. The aware Navigator looks at the other players:
+// - yields: it works out from the open state of the game where every captain
+//   would like to go and when they would get there. A contested outpost goes to
+//   the one who arrives first; the others take their next best. So it flies to
+//   an outpost only if nobody who wants it gets there sooner.
+//
+// Two options make the "smart Navigator" of the benchmarks:
 // - tour: it judges an outpost by the best trip through up to that many
 //   outposts starting there, by credits per round of the whole trip, so a far
 //   outpost with others near it can win over a lone near one. The legs after
@@ -22,7 +28,10 @@ import { CHANGES, orbit, turns, type Change } from '../flight.ts';
 import { ZERO, alongRing, beltField, crossed, equals, hexKey, ring, type Hex } from '../hex.ts';
 import type { GameState } from '../state.ts';
 
-/** The smart Navigator of the baselines. */
+/** The aware Navigator: does not race for outposts another captain will reach first. */
+export const AWARE_NAVIGATOR: Readonly<NavigatorOptions> = { yields: true };
+
+/** The smart Navigator of the benchmarks. */
 export const SMART_NAVIGATOR: Readonly<NavigatorOptions> = { tour: 3, anticipate: true };
 
 export interface NavigatorOptions {
@@ -36,6 +45,10 @@ export interface NavigatorOptions {
   tour?: number;
   /** Counts the raises due before arrival, default false. */
   anticipate?: boolean;
+  /** Leaves an outpost to another player who wants it and gets there first, default false. */
+  yields?: boolean;
+  /** Told every turn which outpost the player heads for (its hex key), or null; for the benchmarks. */
+  onTarget?: (player: number, target: number | null) => void;
 }
 
 interface Leg {
@@ -98,25 +111,31 @@ const slot = new Int32Array(SLOTS);
 const stamp = new Int32Array(SLOTS);
 let layerNumber = 0;
 
-/** The first turn of the best plan, or undefined to stand still. */
-export function plan(
-  state: Readonly<GameState>,
-  player: number,
-  begin: Hex,
-  v: Hex,
-  fuel: number,
-  options: NavigatorOptions = {},
-): [Change, Change] | undefined {
-  const horizon = options.horizon ?? 8;
-  const reserve = options.reserve ?? 4;
-  const finalRounds = options.finalRounds ?? 4;
-  const s = state.shuttles[player];
-  const outposts = new Map(state.outposts.map((o) => [hexKey(o.hex), o]));
-  const hits = new Map<number, Hit>(); // outposts by hex key; the Earth under key −1
+interface Reach {
+  /** Every hex where the shuttle can stop, by hex key, in the order found. */
+  stops: Map<number, Hit>;
+  /** The Earth's station. */
+  earth?: Hit;
+}
 
-  const hit = (key: number, rounds: number, used: number, first: number) => {
-    const best = hits.get(key);
-    if (!best || rounds < best.rounds || (rounds === best.rounds && used < best.used)) hits.set(key, { rounds, used, first });
+const reachCache = new Map<string, Reach>();
+
+/**
+ * Where a shuttle can stop within the given number of rounds, starting its turn
+ * at `begin` after the orbital movement, with the Earth at `earth`: the fewest
+ * rounds to each hex, and then the least fuel. The last results are kept, as
+ * the aware Navigators look at the same shuttles in turn.
+ */
+function reach(begin: Hex, v: Hex, fuel: number, earth: Hex, rounds: number): Reach {
+  const cacheKey = `${hexKey(begin)},${v.q},${v.r},${fuel},${hexKey(earth)},${rounds}`;
+  const cached = reachCache.get(cacheKey);
+  if (cached) return cached;
+  const found: Reach = { stops: new Map() };
+  const better = (best: Hit | undefined, k: number, used: number) => !best || k < best.rounds || (k === best.rounds && used < best.used);
+  const hit = (at: number, station: number, k: number, used: number, first: number) => {
+    if (at === station) {
+      if (better(found.earth, k, used)) found.earth = { rounds: k, used, first };
+    } else if (better(found.stops.get(at), k, used)) found.stops.set(at, { rounds: k, used, first });
   };
 
   // One layer of the search per round: positions after the move, velocities,
@@ -125,8 +144,8 @@ export function plan(
   let vel: Hex[] = [v];
   let spent: number[] = [0];
   let firsts: number[] = [0];
-  for (let k = 0; k < horizon && state.round + k <= state.rounds; k++) {
-    const earth = hexKey(alongRing(state.earth, 2 * k));
+  for (let k = 0; k < rounds; k++) {
+    const station = hexKey(alongRing(earth, 2 * k));
     const layerId = ++layerNumber;
     const nTo: Hex[] = [];
     const nVel: Hex[] = [];
@@ -137,18 +156,9 @@ export function plan(
       for (const t of turns(from, vel[i], fuel - spent[i])) {
         const used = spent[i] + t.cost;
         const first = k === 0 ? firstIndex(t.before, t.after) : firsts[i];
-        if (isZero(t.v1)) {
-          // Arriving between the changes at once: stay there after docking.
-          const way = k === 0 ? firstIndex(t.before, null) : first;
-          const at = hexKey(from);
-          if (at === earth) hit(-1, k, used, way);
-          else if (outposts.has(at)) hit(at, k, used, way);
-        }
-        if (isZero(t.v2)) {
-          const at = t.toKey;
-          if (at === earth) hit(-1, k, used, first);
-          else if (outposts.has(at)) hit(at, k, used, first);
-        }
+        // Arriving between the changes at once: stay there after docking.
+        if (isZero(t.v1)) hit(hexKey(from), station, k, used, k === 0 ? firstIndex(t.before, null) : first);
+        if (isZero(t.v2)) hit(t.toKey, station, k, used, first);
         const key = t.endKey;
         if (stamp[key] !== layerId) {
           stamp[key] = layerId;
@@ -165,24 +175,42 @@ export function plan(
     }
     [to, vel, spent, firsts] = [nTo, nVel, nSpent, nFirsts];
   }
+  if (reachCache.size >= 64) reachCache.clear();
+  reachCache.set(cacheKey, found);
+  return found;
+}
 
+/** An outpost a player may head for. */
+interface Candidate {
+  key: number;
+  score: number;
+  hit: Hit;
+  /** The round of arrival. */
+  arrival: number;
+}
+
+/** The outposts a player with the licence may head for from the turn in the given round, the best first. */
+function candidates(state: Readonly<GameState>, round: number, fuel: number, stops: ReadonlyMap<number, Hit>, options: NavigatorOptions): Candidate[] {
+  const reserve = options.reserve ?? 4;
+  const finalRounds = options.finalRounds ?? 4;
+  const outposts = new Map(state.outposts.map((o) => [hexKey(o.hex), o]));
   const tour = options.tour ?? 1;
   const fares = state.variant.fares;
   const raisedIn = new Map<number, number[]>();
   /** The fare of an outpost serviced in the given round. */
-  const fareAt = (key: number, round: number): number => {
+  const fareAt = (key: number, at: number): number => {
     const o = outposts.get(key)!;
     if (!options.anticipate) return fares[o.level];
     const sector = beltField(o.hex)!.sector;
     let level = o.level;
-    for (let r = state.round + 1; r <= round; r++) {
+    for (let r = state.round + 1; r <= at; r++) {
       let sectors = raisedIn.get(r);
       if (!sectors) raisedIn.set(r, (sectors = state.variant.raises ? raisedSectors(state, r) : []));
       if (sectors.includes(sector)) level++;
     }
     return fares[Math.min(level, fares.length - 1)];
   };
-  const needed = (round: number) => (state.rounds - round < finalRounds ? 0 : reserve);
+  const needed = (at: number) => (state.rounds - at < finalRounds ? 0 : reserve);
 
   /** Best credits per round of a trip continuing from `key`, reached after `rounds` rounds. */
   const trip = (key: number, rounds: number, credits: number, left: number, depth: number, visited: number[]): number => {
@@ -192,7 +220,7 @@ export function plan(
     for (const [next, leg] of beltLegs(here)) {
       if (!outposts.has(next) || visited.includes(next)) continue;
       const total = rounds + leg.rounds;
-      const arrival = state.round + total - 1;
+      const arrival = round + total - 1;
       if (arrival > state.rounds || left - leg.fuel < needed(arrival)) continue;
       const rate = trip(next, total, credits + fareAt(next, arrival), left - leg.fuel, depth + 1, [...visited, next]);
       if (rate > best) best = rate;
@@ -200,18 +228,80 @@ export function plan(
     return best;
   };
 
-  let best: { score: number; hit: Hit } | undefined;
-  if (s.licence) {
-    for (const [key, h] of hits) {
-      if (key < 0) continue;
-      const left = fuel - h.used;
-      const arrival = state.round + h.rounds;
-      if (left < needed(arrival)) continue;
-      const score = trip(key, h.rounds + 1, fareAt(key, arrival), left, 1, [key]);
-      if (!best || score > best.score || (score === best.score && h.used < best.hit.used)) best = { score, hit: h };
+  const list: Candidate[] = [];
+  for (const [key, hit] of stops) {
+    if (!outposts.has(key)) continue;
+    const left = fuel - hit.used;
+    const arrival = round + hit.rounds;
+    if (left < needed(arrival)) continue;
+    list.push({ key, score: trip(key, hit.rounds + 1, fareAt(key, arrival), left, 1, [key]), hit, arrival });
+  }
+  // Equal ones stay in the order found.
+  return list.sort((a, b) => b.score - a.score || a.hit.used - b.hit.used);
+}
+
+/**
+ * Shares out the outposts among the captains: each asks for their best, a
+ * contested one goes to whoever arrives first, and the others ask for their
+ * next best (deferred acceptance, so nobody is left wanting an outpost they
+ * would reach before its holder). Returns the outpost of the given player.
+ */
+function share(lists: Candidate[][], time: (player: number, round: number) => number, player: number): Candidate | undefined {
+  const next = lists.map(() => 0);
+  const holder = new Map<number, number>();
+  const asking = lists.map((_, p) => p);
+  while (asking.length) {
+    const p = asking.pop()!;
+    const c = lists[p][next[p]];
+    if (!c) continue;
+    const q = holder.get(c.key);
+    if (q === undefined || time(p, c.arrival) < time(q, lists[q][next[q]].arrival)) {
+      holder.set(c.key, p);
+      if (q === undefined) continue;
+      next[q]++;
+      asking.push(q);
+    } else {
+      next[p]++;
+      asking.push(p);
     }
   }
-  const chosen = best?.hit ?? hits.get(-1);
+  return lists[player][next[player]];
+}
+
+/** The first turn of the best plan, or undefined to stand still. */
+export function plan(
+  state: Readonly<GameState>,
+  player: number,
+  begin: Hex,
+  v: Hex,
+  fuel: number,
+  options: NavigatorOptions = {},
+): [Change, Change] | undefined {
+  const horizon = options.horizon ?? 8;
+  const n = state.shuttles.length;
+  const ahead = (round: number) => Math.min(horizon, state.rounds - round + 1);
+  /** The place of a player in the order of play in a round, the current one or a later one. */
+  const place = (p: number, round: number) => (((p - state.master - (round - state.round)) % n) + n) % n;
+
+  const own = reach(begin, v, fuel, state.earth, ahead(state.round));
+  let best: Candidate | undefined;
+  if (state.shuttles[player].licence) {
+    const mine = candidates(state, state.round, fuel, own.stops, options);
+    if (!options.yields) best = mine[0];
+    else {
+      const lists = state.shuttles.map((s, p) => {
+        if (p === player) return mine;
+        // Those who have already played in this round fly on in the next one.
+        const round = place(p, state.round) < place(player, state.round) ? state.round + 1 : state.round;
+        if (!s.licence || round > state.rounds) return [];
+        const earth = alongRing(state.earth, 2 * (round - state.round));
+        return candidates(state, round, s.fuel, reach(orbit(s.pos), s.v, s.fuel, earth, ahead(round)).stops, options);
+      });
+      best = share(lists, (p, round) => round * n + place(p, round), player);
+    }
+  }
+  options.onTarget?.(player, best ? best.key : null);
+  const chosen = best?.hit ?? own.earth;
   return chosen && FIRSTS[chosen.first];
 }
 

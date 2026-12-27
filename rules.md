@@ -83,25 +83,24 @@ Examples: a hop of 1 hex (+1, move, −1) costs 2; accelerating from a standstil
 
 An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The same table is on the licence card.
 
-| Piece | no ring | red ring | purple ring |
-|-------|---------|----------|-------------|
-| white | 10 | 20 | 40 |
-| yellow | 13 | 25 | 50 |
-| orange | 16 | 32 | 64 |
+| Piece | no ring | red ring | purple ring | both rings |
+|-------|---------|----------|-------------|------------|
+| white | 10 | 20 | 40 | 80 |
+| yellow | 13 | 25 | 50 | 100 |
+| orange | 16 | 32 | 64 | 125 |
 
-Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple). Above 64 the fares go on rising by HSN: 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000 (piece markings to be settled); an outpost at 1000 stays there.
+Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple → both at once). In a game of 36 rounds no fare goes above 64; the last column is there just in case, for the longer games. Above 125 the fares go on rising by HSN (160, 200…), but this is possible only in a game of 60 rounds and does not happen in practice.
 
 ## End of the game
 
-The length of the game depends on the number of players – the fewer players, the longer the game:
+The game lasts 36 rounds – 6 orbits of the Earth. Before the game you can agree on a longer one. Estimated playing time, without setup:
 
-| Players | Earth orbits | Rounds | Counter in the last round |
-|---------|--------------|--------|---------------------------|
-| 2 | 10 | 60 | 11 |
-| 3 | 7 | 42 | 8 |
-| 4 | 5 | 30 | 6 |
-| 5 | 4 | 24 | 5 |
+| Game | Rounds | Earth orbits | Counter in the last round | 2 players | 3 players | 4 players | 5 players |
+|------|--------|--------------|---------------------------|-----------|-----------|-----------|-----------|
+| normal | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
+| long | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
+| very long | 60 | 10 | 11 | 2 h | 2¾ h | 3½ h | 4¼ h |
 
-When the orbit counter shows one more than the number of orbits, that round is the last.
+When the orbit counter shows the number in the table – one more than the number of orbits – that round is the last.
 
 The goal of the game is to earn as many credits as possible. At the end each player compares their result with the others – the game does not determine a single winner.

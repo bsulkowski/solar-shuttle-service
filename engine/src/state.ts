@@ -14,8 +14,10 @@ export const FULL_TANK = 18;
 export const DELIVERY = 4;
 /** Emergency refuelling in the belt, per full turn of stopover. */
 export const EMERGENCY_REFUEL = 1;
-/** Orbits of the Earth in a game, by the number of players: fewer players, longer game. */
-export const ORBITS: Readonly<Record<number, number>> = { 2: 10, 3: 7, 4: 5, 5: 4 };
+/** Orbits of the Earth in a game: 36 rounds. */
+export const ORBITS = 6;
+/** Orbits in the longer games the players can agree on: 48 and 60 rounds. */
+export const LONGER_ORBITS: readonly number[] = [8, 10];
 /** Rounds per orbit of the Earth. */
 export const ROUNDS_PER_ORBIT = 6;
 export const MIN_PLAYERS = 2;
@@ -42,8 +44,8 @@ export interface Variant {
    * sector is raised once per 12 / raiseSectors rounds.
    */
   raiseBy: 'earth' | 'marker';
-  /** Orbits of the Earth in the game; by default ORBITS for the number of players. */
-  orbits?: number;
+  /** Orbits of the Earth in the game: ORBITS by default; LONGER_ORBITS are within the rules too. */
+  orbits: number;
 }
 
 export const RULES_VARIANT: Readonly<Variant> = {
@@ -52,6 +54,7 @@ export const RULES_VARIANT: Readonly<Variant> = {
   raises: true,
   raiseSectors: 2,
   raiseBy: 'earth',
+  orbits: ORBITS,
 };
 
 export interface Outpost {
@@ -133,7 +136,6 @@ export function createGame(options: GameOptions = {}): GameState {
   if (!Number.isInteger(master) || master < 0 || master >= players) throw new RangeError(`no seat ${master}`);
   const earth = earthHex(1);
   const variant: Variant = { ...structuredClone(RULES_VARIANT), ...structuredClone(options.variant ?? {}) };
-  const orbits = variant.orbits ?? ORBITS[players];
   const state: GameState = {
     round: 0,
     counter: 1,
@@ -154,8 +156,8 @@ export function createGame(options: GameOptions = {}): GameState {
     forced: [],
     over: false,
     variant,
-    lastCounter: orbits + 1,
-    rounds: orbits * ROUNDS_PER_ORBIT,
+    lastCounter: variant.orbits + 1,
+    rounds: variant.orbits * ROUNDS_PER_ORBIT,
   };
   // The Master starts, then the others to the left; each draws all six in turn (#P1).
   for (let i = 0; i < players; i++) {
