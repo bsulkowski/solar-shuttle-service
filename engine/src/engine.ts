@@ -1,7 +1,7 @@
 // The turn loop (rules "Round sequence" and "A player's turn"): the neutral
 // turn of the Master of the Spheres, then each player's turn starting with the
-// player who has just received the token, until the round in which the orbit
-// counter shows 6 ends.
+// player who has just received the token, until the end of the round in
+// which the orbit counter shows the number of orbits in the game + 1.
 
 import { dock, type Emit } from './core.ts';
 import type { Agent, AfterOption, BeforeOption, Decision } from './decisions.ts';

@@ -4,7 +4,9 @@
 //   npm run baselines -- 20    # fewer games
 //
 // Game i of every setting uses seed i, so both agents face the same outposts
-// at setup. Writes results/summary.json and results/tables.md.
+// at setup. The games follow v0.5: 5 Earth orbits (30 rounds) for every number
+// of players, not the default length of the engine. Writes
+// results/summary.json and results/tables.md.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -75,7 +77,7 @@ for (const [name, make] of Object.entries(AGENTS)) {
     const start = performance.now();
     for (let i = 0; i < games; i++) {
       const agent = make(i);
-      const o = runGame(createGame({ players, seed: i }), agent, {
+      const o = runGame(createGame({ players, seed: i, variant: { orbits: 5 } }), agent, {
         onEvent: (e) => {
           if (e.type === 'service') {
             fareCounts.set(e.fare, (fareCounts.get(e.fare) ?? 0) + 1);
@@ -126,7 +128,7 @@ const table = (title: string, note: string, cell: (r: Setting) => string) => {
   return lines.join('\n');
 };
 const md = [
-  `# Baseline results\n\n${games} games per setting. Mean per player, with the 10th–90th percentile in brackets. Columns: number of players.`,
+  `# Baseline results\n\nRules v0.5: 30 rounds for every number of players. ${games} games per setting. Mean per player, with the 10th–90th percentile in brackets. Columns: number of players.`,
   table('Credits', 'Solar Credits earned in the game.', (r) => fmt(r.credits)),
   table('Spread', 'Best minus worst player in the same game.', (r) => fmt(r.spread)),
   table('Credits by seat', 'Mean credits by seat; seat 0 is the first Master of the Spheres.', (r) => r.creditsBySeat.join(' / ')),

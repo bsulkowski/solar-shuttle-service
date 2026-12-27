@@ -30,7 +30,7 @@ export const SETUP_LEVELS: readonly number[] = [0, 0, 1, 1, 2, 2];
 export interface Variant {
   /** Fare by level; a raise moves one level up, and the last level stays. */
   fares: number[];
-  /** Fare levels of the six outposts each player draws at setup. */
+  /** Fare levels of the outposts each player draws at setup, one per outpost; six in the rules. */
   setupLevels: number[];
   /** Whether the neutral turn raises fares. */
   raises: boolean;
@@ -56,7 +56,7 @@ export const RULES_VARIANT: Readonly<Variant> = {
 
 export interface Outpost {
   hex: Hex;
-  /** Fare level, 0–8: see fares.ts. */
+  /** Fare level, an index into the fares of the variant: see fares.ts. */
   level: number;
 }
 
@@ -88,7 +88,7 @@ export interface Shuttle {
 export interface GameState {
   /** The round being played, from 1; 0 before the first. */
   round: number;
-  /** The Earth orbit counter, 1–6. */
+  /** The Earth orbit counter, from 1 to lastCounter. */
   counter: number;
   /** Seat holding the Master of the Spheres token. */
   master: number;

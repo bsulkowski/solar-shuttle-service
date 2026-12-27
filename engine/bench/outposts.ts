@@ -2,6 +2,8 @@
 // care of every outpost? The Navigator at every seat, 2–5 players, with the
 // raises of the rules and, for comparison outside the rules, with raises of
 // 1 credit (10, 11, 12…, setup fares 10, 13, 16 kept) and with no raises.
+// The games follow v0.5: 5 Earth orbits (30 rounds) for every number of
+// players, not the default length of the engine.
 //
 //   npm run outposts          # 50 games per setting, about 9 minutes
 //   npm run outposts -- 20    # fewer games
@@ -58,7 +60,7 @@ for (const [name, { variant }] of Object.entries(VARIANTS)) {
     let survivors = 0;
     let credits = 0;
     for (let i = 0; i < games; i++) {
-      const state = createGame({ players, seed: i, variant });
+      const state = createGame({ players, seed: i, variant: { orbits: 5, ...variant } });
       const drawn = new Map(state.outposts.map((o) => [hexKey(o.hex), 0]));
       const o = runGame(state, navigator(), {
         onEvent: (e) => {
@@ -103,7 +105,7 @@ const table = (title: string, note: string, cell: (r: Setting) => string) =>
     `| ${label} | ${[2, 3, 4, 5].map((p) => cell(results.find((r) => r.variant === name && r.players === p)!)).join(' | ')} |`,
   ).join('\n')].join('\n\n');
 const md = [
-  `# Outposts at the end of the game\n\nThe Navigator at every seat, ${games} games per setting. Raises: by the rules (HSN table); for comparison outside the rules, by 1 credit (10, 11, 12…, setup fares 10, 13, 16 kept) or none. Columns: number of players.`,
+  `# Outposts at the end of the game\n\nRules v0.5: 30 rounds for every number of players. The Navigator at every seat, ${games} games per setting. Raises: by the rules (HSN table); for comparison outside the rules, by 1 credit (10, 11, 12…, setup fares 10, 13, 16 kept) or none. Columns: number of players.`,
   table('Fares at the end', 'Share of the outposts standing at the end of the game, by fare, in %.', (r) =>
     Object.entries(r.endFares).map(([f, p]) => `${f}: ${p}`).join(', ')),
   table('Waiting at the end', 'Share of the outposts standing at the end by rounds since drawn (0–5 / 6–11 / 12–17 / 18–23 / 24–30), in %. Each sector is raised once per 6 rounds.', (r) =>

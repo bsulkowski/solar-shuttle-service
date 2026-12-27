@@ -35,7 +35,7 @@ const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 const VARIANTS: Record<string, { label: string; variant: Partial<Variant> }> = {
   v05: { label: 'v0.5: 5 orbits', variant: { orbits: 5 } },
   normalized: { label: 'normalized length', variant: {} },
-  fewer: { label: '+ 4 outposts per player', variant: { setupLevels: [0, 0, 1, 2] } },
+  fewer: { label: '+ 4 outposts per player instead of 6', variant: { setupLevels: [0, 0, 1, 2] } },
   faster: { label: '+ faster raises', variant: { raiseSectors: 3, raiseBy: 'marker' } },
   both: { label: '+ both', variant: { setupLevels: [0, 0, 1, 2], raiseSectors: 3, raiseBy: 'marker' } },
 };
@@ -158,10 +158,9 @@ if (args[0] === 'one') {
     while (next < tasks.length) {
       const i = next++;
       const { v, players } = tasks[i];
-      const child = spawn(process.execPath, [...process.execArgv, fileURLToPath(import.meta.url), 'one', agent, v, String(players), String(games)]);
+      const child = spawn(process.execPath, [...process.execArgv, fileURLToPath(import.meta.url), 'one', agent, v, String(players), String(games)], { stdio: ['ignore', 'pipe', 'inherit'] });
       let text = '';
       child.stdout.on('data', (d) => (text += d));
-      child.stderr.pipe(process.stderr);
       const code = await new Promise<number>((done) => child.on('close', done));
       if (code !== 0) throw new Error(`${agent}, ${v}, ${players} players failed`);
       rows[i] = JSON.parse(text);
@@ -177,7 +176,7 @@ if (args[0] === 'one') {
   };
   const head = '| Variant | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|';
   const sections: string[] = [
-    '# The economics tweak\n\nNormalized length: 10, 7, 5, 4 Earth orbits (60, 42, 30, 24 rounds) for 2, 3, 4, 5 players. The rows below it add changes outside the rules: 4 outposts per player (2 × 10, 1 × 13, 1 × 16); faster raises (3 neighbouring sectors per round under an independent marker, every sector once per 4 rounds); both. v0.5 (5 orbits for everyone) for reference. Columns: number of players.',
+    '# The economics tweak\n\nNormalized length: 10, 7, 5, 4 Earth orbits (60, 42, 30, 24 rounds) for 2, 3, 4, 5 players. The rows below it add changes outside the rules: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16); faster raises (3 neighbouring sectors per round under an independent marker, every sector once per 4 rounds); both. v0.5 (5 orbits for everyone) for reference. Columns: number of players.',
   ];
   for (const name of ['plain', 'smart']) {
     const p = part(name);

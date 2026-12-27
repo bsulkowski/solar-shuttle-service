@@ -1,6 +1,6 @@
 # Outposts at the end of the game
 
-The Navigator at every seat, 50 games per setting. Raises: by the rules (HSN table); for comparison outside the rules, by 1 credit (10, 11, 12…, setup fares 10, 13, 16 kept) or none. Columns: number of players.
+Rules v0.5: 30 rounds for every number of players. The Navigator at every seat, 50 games per setting. Raises: by the rules (HSN table); for comparison outside the rules, by 1 credit (10, 11, 12…, setup fares 10, 13, 16 kept) or none. Columns: number of players.
 
 ## Fares at the end
 

@@ -2,7 +2,7 @@
 
 *[Wersja polska](README_pl.md)*
 
-A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.5, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
+A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.6, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
 
 1. **Verifying the rules.** Writing them down as code surfaces ambiguities.
 2. **Checking the flight model** against the board's [example routes](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes.md).

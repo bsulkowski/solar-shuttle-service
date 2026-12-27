@@ -25,7 +25,7 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 - **Where:** Setup, point 1; Round sequence, point 1.
 - **Readings:** (a) the first round starts with a neutral turn like every other, so in the players' first turns the Earth is already at 11 o'clock and sectors 11 and 12 are raised; (b) the first round has no neutral turn, the Earth stays at 1 o'clock.
 - **Adopted:** (a). The fare raise uses the Earth's hour after its move.
-- **Why:** the rules list no exception. Reading (a) also gives exactly 30 rounds: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18, 24 and 30, so the counter shows 6 in round 30, the last. With (b) the counter would show 6 in round 31.
+- **Why:** the rules list no exception. Reading (a) also gives exactly 6 rounds per orbit: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18 and so on, so with 4 players (5 orbits) the counter shows 6 in round 30, the last. With (b) that would be round 31; likewise one round later for the other numbers of players.
 - **Code:** `engine.ts` `neutralTurn`.
 
 ### P14. The first Master of the Spheres

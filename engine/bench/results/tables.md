@@ -1,6 +1,6 @@
 # Baseline results
 
-100 games per setting. Mean per player, with the 10th–90th percentile in brackets. Columns: number of players.
+Rules v0.5: 30 rounds for every number of players. 100 games per setting. Mean per player, with the 10th–90th percentile in brackets. Columns: number of players.
 
 ## Credits
 

@@ -25,7 +25,7 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 - **Gdzie:** Przygotowanie, punkt 1; Przebieg rundy, punkt 1.
 - **Interpretacje:** (a) pierwsza runda zaczyna się od tury neutralnej jak każda inna, więc w pierwszych turach graczy Ziemia jest już na godzinie 11, a stawki w sektorach 11 i 12 są podbite; (b) pierwsza runda nie ma tury neutralnej, Ziemia zostaje na godzinie 1.
 - **Przyjęto:** (a). Podbicie stawek bierze godzinę Ziemi po jej ruchu.
-- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 30 rund: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18, 24 i 30, więc licznik pokazuje 6 w rundzie 30, ostatniej. Przy (b) licznik pokazałby 6 w rundzie 31.
+- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 6 rund na okrążenie: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18 itd., więc przy 4 graczach (5 okrążeń) licznik pokazuje 6 w rundzie 30, ostatniej. Przy (b) byłaby to runda 31; przy innej liczbie graczy tak samo o rundę później.
 - **Kod:** `engine.ts` `neutralTurn`.
 
 ### P14. Pierwszy Mistrz Sfer
