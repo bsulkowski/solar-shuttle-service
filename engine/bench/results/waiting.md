@@ -78,9 +78,9 @@ Rounds waited.
 | 5 | no raises | 11.9 / 10 / 27 | 12.3 / 8 / 30 | 12.3 / 9 / 31 | 13.5 / 10 / 32 |
 | 5 | faster raises | 10.5 / 9 / 21 | 9.4 / 7 / 20 | 9.6 / 9 / 19 | 10.1 / 9 / 21 |
 
-## The longest wait
+## The oldest outpost
 
-In a game (mean over games) / in any game, rounds.
+Rounds waited: the oldest in a game, mean of the 40 games / the oldest in all 40 games.
 
 | Players | Raises | 30 | 40 | 50 | 60 |
 |---|---|---|---|---|---|

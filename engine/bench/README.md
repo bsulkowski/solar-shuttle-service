@@ -55,7 +55,7 @@ Rules / +1 credit / no raises:
 | Outposts at the end waiting 24–30 rounds, % | 9 / 12 / 15 | 6 / 8 / 12 | 4 / 7 / 12 | 3 / 6 / 12 |
 | Outposts at the end waiting 18+ rounds, % | 24 / 24 / 26 | 20 / 21 / 25 | 17 / 17 / 24 | 14 / 15 / 24 |
 | Setup outposts still standing at the end, % | 3.5 / 6.7 / 9.0 | 2.2 / 3.6 / 7.4 | 1.5 / 3.3 / 6.9 | 1.0 / 2.8 / 7.5 |
-| The oldest outpost at the end, rounds | 25 / 27 / 28 | 26 / 27 / 28 | 24 / 26 / 29 | 25 / 26 / 29 |
+| The oldest outpost at the end, mean over games, rounds | 25 / 27 / 28 | 26 / 27 / 28 | 24 / 26 / 29 | 25 / 26 / 29 |
 | Credits per player | 196 / 143 / 125 | 203 / 151 / 131 | 211 / 158 / 138 | 217 / 166 / 145 |
 
 1. **The raises shorten the tail of waiting, but do not remove it.** About two thirds of the outposts at the end are under 12 rounds old in every setting. What changes is the tail: without raises 12–15% of the outposts at the end have waited 24 rounds or more, with the raises of the rules 3–9%; setup outposts never serviced: 7–9% without raises, 1–3.5% with them.
@@ -71,18 +71,20 @@ Does the waiting settle down when the game goes on? `npm run waiting` (40 games 
 
 ![Histograms of the rounds waited after 30, 40, 50 and 60 rounds, for 2–5 players](results/waiting.svg)
 
-After 30 / 40 / 50 / 60 rounds:
+The bars take the standing outposts of all 40 games together; each covers 3 rounds of waiting (the one starting at 36: 36–38 rounds). After 30 / 40 / 50 / 60 rounds:
 
 | Players | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
 | Waiting 24+ rounds, rules, % | 14.8 / 8.5 / 15.6 / 13.5 | 9.2 / 6.7 / 10.4 / 9.0 | 6.8 / 4.9 / 8.4 / 7.3 | 4.3 / 4.3 / 4.3 / 6.0 |
 | Waiting 24+ rounds, no raises, % | 18.8 / 18.3 / 24.0 / 24.4 | 16.8 / 12.8 / 16.5 / 16.4 | 14.8 / 15.3 / 19.8 / 16.6 | 14.8 / 15.1 / 17.2 / 18.8 |
 | Waiting 24+ rounds, faster raises, % | 10.6 / 7.1 / 15.0 / 12.9 | 7.5 / 4.7 / 11.9 / 8.1 | 4.6 / 3.2 / 7.2 / 6.1 | 4.4 / 3.8 / 4.8 / 5.3 |
-| Longest wait in a game, rules, rounds | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
-| Longest wait in a game, no raises, rounds | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+| Oldest outpost in a game, mean of 40 games, rules, rounds | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
+| Oldest outpost in all 40 games, rules, rounds | 30 / 40 / 42 / 48 | 30 / 40 / 47 / 41 | 30 / 40 / 45 / 41 | 30 / 34 / 41 / 41 |
+| Oldest outpost in a game, mean of 40 games, no raises, rounds | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+| Oldest outpost in all 40 games, no raises, rounds | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 |
 
-1. **With the raises the tail settles at about 30 rounds.** The longest wait in a game stays at 26–30 rounds on average however long the game lasts. Longer waits happen but are rare: 36 rounds or more for at most 2.5% of the outposts with 2 players and under 1% with 3–5; the record is 48.
-2. **Without raises it does not settle:** the longest wait keeps growing with the game, to 41–49 rounds after 60. It is the raises that keep outposts from being forgotten for good.
+1. **With the raises the tail settles at about 30 rounds.** The oldest outpost in a game stays at 26–30 rounds on average however long the game lasts. Longer waits happen but are rare: 36 rounds or more for at most 2.5% of the outposts with 2 players and under 1% with 3–5; the record is 48.
+2. **Without raises it does not settle:** the oldest outpost in a game keeps ageing with it, on average to 41–49 rounds after 60. It is the raises that keep outposts from being forgotten for good.
 3. **The tail needs about 30 rounds to form.** In a shorter game no outpost can wait that long, so the players do not see the effect in full.
 4. **Faster raises change little in the waiting:** at most about 4 percentage points in the 24+ share, against 7–13 between the rules and no raises after 60 rounds.
 5. **Only the tail is stable.** The rest of the histogram still moves in waves, as all captains start together and service the belt in rounds of visits.
@@ -93,7 +95,7 @@ The plain Navigator flies to an outpost even when someone else will get there fi
 
 ![Histograms of the rounds waited after 36 rounds with four kinds of the Navigator, for 2–5 players](results/waiting-agents.svg)
 
-After 36 / 48 / 60 rounds:
+After 36 / 48 / 60 rounds (no outpost can be older than the game):
 
 | Players | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
@@ -101,12 +103,16 @@ After 36 / 48 / 60 rounds:
 | Aware: waiting 24+ rounds, % | 9.8 / 10.2 / 7.7 | 5.6 / 6.3 / 5.4 | 4.9 / 4.2 / 5.7 | 3.3 / 3.1 / 3.8 |
 | Smart: waiting 24+ rounds, % | 13.8 / 15.0 / 9.8 | 10.1 / 10.4 / 8.6 | 9.2 / 11.0 / 7.3 | 6.5 / 7.8 / 7.8 |
 | Smart and aware: waiting 24+ rounds, % | 12.3 / 14.4 / 12.1 | 7.4 / 7.1 / 7.6 | 3.9 / 4.9 / 7.2 | 3.3 / 3.7 / 3.8 |
-| Plain: longest wait in a game, rounds | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
-| Aware: longest wait in a game, rounds | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
-| Smart: longest wait in a game, rounds | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
-| Smart and aware: longest wait in a game, rounds | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+| Plain: oldest outpost in a game, mean of 40 games, rounds | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
+| Plain: oldest outpost in all 40 games, rounds | 36 / 43 / 48 | 36 / 45 / 41 | 36 / 43 / 41 | 36 / 40 / 41 |
+| Aware: oldest outpost in a game, mean of 40 games, rounds | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
+| Aware: oldest outpost in all 40 games, rounds | 36 / 45 / 41 | 36 / 36 / 34 | 36 / 39 / 37 | 36 / 31 / 35 |
+| Smart: oldest outpost in a game, mean of 40 games, rounds | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
+| Smart: oldest outpost in all 40 games, rounds | 36 / 42 / 41 | 36 / 40 / 41 | 36 / 40 / 39 | 36 / 40 / 41 |
+| Smart and aware: oldest outpost in a game, mean of 40 games, rounds | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+| Smart and aware: oldest outpost in all 40 games, rounds | 36 / 43 / 40 | 36 / 42 / 44 | 36 / 36 / 42 | 36 / 37 / 41 |
 
-1. **Looking at the others shortens the tail.** With aware captains a third to a half fewer outposts wait 24 rounds or more, and the longest wait in a game is 24–27 rounds instead of 26–30. Probably because the captains spread over the belt instead of flying in vain to the same place.
+1. **Looking at the others shortens the tail.** With aware captains a third to a half fewer outposts wait 24 rounds or more, and the oldest outpost in a game has waited 24–27 rounds on average instead of 26–30. Single outposts wait longer: at most 45 rounds with 2 players and 36–39 with 3–5. Probably because the captains spread over the belt instead of flying in vain to the same place.
 2. **Planning trips and anticipating raises does not.** The smart Navigator leaves about the same tail as the plain one, with 5 players a slightly longer one.
 3. **Both at once** shorten the tail with 3–5 players, but no more than looking at the others alone; with 2 players hardly at all.
 4. **The tail stays stable** from 36 to 60 rounds with every Navigator, so the conclusion about the raises does not depend on the strategy.
@@ -117,7 +123,7 @@ The baselines and outposts above were measured on v0.5, with 30 rounds for every
 
 Navigator at every seat, columns 2 / 3 / 4 / 5 players:
 
-| Variant | Credits per game, all players | Returns to the Earth per player | Mean fare | Setup outposts never serviced, % | Oldest outpost at the end, rounds |
+| Variant | Credits per game, all players | Returns to the Earth per player | Mean fare | Setup outposts never serviced, % | Oldest outpost at the end, mean over games, rounds |
 |---|---|---|---|---|---|
 | v0.5: 5 orbits | 400 / 614 / 854 / 1095 | 1 / 1 / 1 / 1 | 18–19 | 2.3 / 2.2 / 1.0 / 0.5 | 24–26 |
 | normalized length | 824 / 881 / 854 / 829 | 3 / 1.9 / 1 / 0.5 | 18–21 | 0 / 0 / 1.0 / 9.5 | 24–28 |

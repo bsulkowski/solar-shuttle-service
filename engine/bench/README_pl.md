@@ -55,7 +55,7 @@ Zasady / +1 kredyt / bez podbić:
 | Placówki na koniec czekające 24–30 rund, % | 9 / 12 / 15 | 6 / 8 / 12 | 4 / 7 / 12 | 3 / 6 / 12 |
 | Placówki na koniec czekające 18+ rund, % | 24 / 24 / 26 | 20 / 21 / 25 | 17 / 17 / 24 | 14 / 15 / 24 |
 | Placówki z przygotowania stojące na koniec, % | 3,5 / 6,7 / 9,0 | 2,2 / 3,6 / 7,4 | 1,5 / 3,3 / 6,9 | 1,0 / 2,8 / 7,5 |
-| Najstarsza placówka na koniec, rundy | 25 / 27 / 28 | 26 / 27 / 28 | 24 / 26 / 29 | 25 / 26 / 29 |
+| Najstarsza placówka na koniec, średnio w partii, rundy | 25 / 27 / 28 | 26 / 27 / 28 | 24 / 26 / 29 | 25 / 26 / 29 |
 | Kredyty na gracza | 196 / 143 / 125 | 203 / 151 / 131 | 211 / 158 / 138 | 217 / 166 / 145 |
 
 1. **Podbicia skracają ogon oczekiwania, ale go nie usuwają.** We wszystkich ustawieniach około dwóch trzecich placówek na koniec ma mniej niż 12 rund. Zmienia się ogon: bez podbić 12–15% placówek na koniec czeka 24 rundy lub dłużej, z podbiciami według zasad 3–9%; placówki z przygotowania nigdy nie obsłużone: 7–9% bez podbić, 1–3,5% z nimi.
@@ -71,18 +71,20 @@ Czy czekanie stabilizuje się, gdy gra trwa dłużej? `npm run waiting` (40 part
 
 ![Histogramy czasu czekania po 30, 40, 50 i 60 rundach dla 2–5 graczy](results/waiting.svg)
 
-Po 30 / 40 / 50 / 60 rundach:
+Słupki obejmują stojące placówki ze wszystkich 40 partii razem; każdy to 3 rundy czekania (ten zaczynający się przy 36: 36–38 rund). Po 30 / 40 / 50 / 60 rundach:
 
 | Gracze | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
 | Czekające 24+ rund, zasady, % | 14,8 / 8,5 / 15,6 / 13,5 | 9,2 / 6,7 / 10,4 / 9,0 | 6,8 / 4,9 / 8,4 / 7,3 | 4,3 / 4,3 / 4,3 / 6,0 |
 | Czekające 24+ rund, bez podbić, % | 18,8 / 18,3 / 24,0 / 24,4 | 16,8 / 12,8 / 16,5 / 16,4 | 14,8 / 15,3 / 19,8 / 16,6 | 14,8 / 15,1 / 17,2 / 18,8 |
 | Czekające 24+ rund, szybsze podbicia, % | 10,6 / 7,1 / 15,0 / 12,9 | 7,5 / 4,7 / 11,9 / 8,1 | 4,6 / 3,2 / 7,2 / 6,1 | 4,4 / 3,8 / 4,8 / 5,3 |
-| Najdłuższe czekanie w partii, zasady, rundy | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
-| Najdłuższe czekanie w partii, bez podbić, rundy | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+| Najstarsza placówka w partii, średnia z 40 partii, zasady, rundy | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
+| Najstarsza placówka we wszystkich 40 partiach, zasady, rundy | 30 / 40 / 42 / 48 | 30 / 40 / 47 / 41 | 30 / 40 / 45 / 41 | 30 / 34 / 41 / 41 |
+| Najstarsza placówka w partii, średnia z 40 partii, bez podbić, rundy | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+| Najstarsza placówka we wszystkich 40 partiach, bez podbić, rundy | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 | 30 / 40 / 50 / 60 |
 
-1. **Z podbiciami ogon ustala się na około 30 rundach.** Najdłuższe czekanie w partii to średnio 26–30 rund, niezależnie od tego, jak długo trwa gra. Dłuższe się zdarzają, ale rzadko: 36 rund lub więcej czeka najwyżej 2,5% placówek przy 2 graczach i poniżej 1% przy 3–5; rekord to 48.
-2. **Bez podbić się nie ustala:** najdłuższe czekanie rośnie razem z grą, do 41–49 rund po 60 rundach. To podbicia sprawiają, że placówki nie zostają zapomniane na dobre.
+1. **Z podbiciami ogon ustala się na około 30 rundach.** Najstarsza placówka w partii czeka średnio 26–30 rund, niezależnie od tego, jak długo trwa gra. Dłuższe czekanie się zdarza, ale rzadko: 36 rund lub więcej czeka najwyżej 2,5% placówek przy 2 graczach i poniżej 1% przy 3–5; rekord to 48.
+2. **Bez podbić się nie ustala:** najstarsza placówka w partii starzeje się razem z grą, średnio do 41–49 rund po 60 rundach. To podbicia sprawiają, że placówki nie zostają zapomniane na dobre.
 3. **Ogon potrzebuje około 30 rund, żeby powstać.** W krótszej grze żadna placówka nie może czekać tak długo, więc gracze nie zobaczą efektu w pełni.
 4. **Szybsze podbicia niewiele zmieniają w czekaniu:** najwyżej około 4 punktów procentowych w udziale czekających 24+ rund, wobec 7–13 między zasadami a brakiem podbić po 60 rundach.
 5. **Stabilny jest tylko ogon.** Reszta histogramu nadal faluje, bo wszyscy kapitanowie startują razem i obsługują pas falami.
@@ -93,7 +95,7 @@ Zwykły Nawigator leci do placówki także wtedy, gdy ktoś inny dotrze tam pier
 
 ![Histogramy czasu czekania po 36 rundach z czterema rodzajami Nawigatora dla 2–5 graczy](results/waiting-agents.svg)
 
-Po 36 / 48 / 60 rundach:
+Po 36 / 48 / 60 rundach (żadna placówka nie może być starsza niż gra):
 
 | Gracze | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
@@ -101,12 +103,16 @@ Po 36 / 48 / 60 rundach:
 | Czujny: czekające 24+ rund, % | 9,8 / 10,2 / 7,7 | 5,6 / 6,3 / 5,4 | 4,9 / 4,2 / 5,7 | 3,3 / 3,1 / 3,8 |
 | Sprytny: czekające 24+ rund, % | 13,8 / 15,0 / 9,8 | 10,1 / 10,4 / 8,6 | 9,2 / 11,0 / 7,3 | 6,5 / 7,8 / 7,8 |
 | Sprytny i czujny: czekające 24+ rund, % | 12,3 / 14,4 / 12,1 | 7,4 / 7,1 / 7,6 | 3,9 / 4,9 / 7,2 | 3,3 / 3,7 / 3,8 |
-| Zwykły: najdłuższe czekanie w partii, rundy | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
-| Czujny: najdłuższe czekanie w partii, rundy | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
-| Sprytny: najdłuższe czekanie w partii, rundy | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
-| Sprytny i czujny: najdłuższe czekanie w partii, rundy | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+| Zwykły: najstarsza placówka w partii, średnia z 40 partii, rundy | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
+| Zwykły: najstarsza placówka we wszystkich 40 partiach, rundy | 36 / 43 / 48 | 36 / 45 / 41 | 36 / 43 / 41 | 36 / 40 / 41 |
+| Czujny: najstarsza placówka w partii, średnia z 40 partii, rundy | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
+| Czujny: najstarsza placówka we wszystkich 40 partiach, rundy | 36 / 45 / 41 | 36 / 36 / 34 | 36 / 39 / 37 | 36 / 31 / 35 |
+| Sprytny: najstarsza placówka w partii, średnia z 40 partii, rundy | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
+| Sprytny: najstarsza placówka we wszystkich 40 partiach, rundy | 36 / 42 / 41 | 36 / 40 / 41 | 36 / 40 / 39 | 36 / 40 / 41 |
+| Sprytny i czujny: najstarsza placówka w partii, średnia z 40 partii, rundy | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+| Sprytny i czujny: najstarsza placówka we wszystkich 40 partiach, rundy | 36 / 43 / 40 | 36 / 42 / 44 | 36 / 36 / 42 | 36 / 37 / 41 |
 
-1. **Patrzenie na innych skraca ogon.** Przy czujnych kapitanach o jedną trzecią do połowy mniej placówek czeka 24 rundy lub dłużej, a najdłuższe czekanie w partii to 24–27 rund zamiast 26–30. Pewnie dlatego, że kapitanowie rozlatują się po pasie, zamiast na próżno lecieć w to samo miejsce.
+1. **Patrzenie na innych skraca ogon.** Przy czujnych kapitanach o jedną trzecią do połowy mniej placówek czeka 24 rundy lub dłużej, a najstarsza placówka w partii czeka średnio 24–27 rund zamiast 26–30. Pojedyncze placówki czekają dłużej: najwyżej 45 rund przy 2 graczach i 36–39 przy 3–5. Pewnie dlatego, że kapitanowie rozlatują się po pasie, zamiast na próżno lecieć w to samo miejsce.
 2. **Planowanie tras i przewidywanie podbić – nie.** Sprytny Nawigator zostawia mniej więcej taki sam ogon jak zwykły, a przy 5 graczach trochę dłuższy.
 3. **Jedno i drugie naraz** skraca ogon przy 3–5 graczach, ale nie bardziej niż samo patrzenie na innych; przy 2 graczach prawie wcale.
 4. **Ogon jest stabilny** od 36 do 60 rund przy każdym Nawigatorze, więc wniosek o podbiciach nie zależy od strategii.
@@ -117,7 +123,7 @@ Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami prz
 
 Nawigator na każdym miejscu, kolumny 2 / 3 / 4 / 5 graczy:
 
-| Wariant | Kredyty na partię, wszyscy gracze | Powroty na Ziemię na gracza | Średnia stawka | Placówki z przygotowania nigdy nieobsłużone, % | Najstarsza placówka na koniec, rundy |
+| Wariant | Kredyty na partię, wszyscy gracze | Powroty na Ziemię na gracza | Średnia stawka | Placówki z przygotowania nigdy nieobsłużone, % | Najstarsza placówka na koniec, średnio w partii, rundy |
 |---|---|---|---|---|---|
 | v0.5: 5 okrążeń | 400 / 614 / 854 / 1095 | 1 / 1 / 1 / 1 | 18–19 | 2,3 / 2,2 / 1,0 / 0,5 | 24–26 |
 | długość znormalizowana | 824 / 881 / 854 / 829 | 3 / 1,9 / 1 / 0,5 | 18–21 | 0 / 0 / 1,0 / 9,5 | 24–28 |

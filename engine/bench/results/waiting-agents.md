@@ -94,9 +94,9 @@ Rounds waited.
 | 5 | smart | 9.6 / 9 / 19 | 10.4 / 10 / 22 | 10.4 / 9 / 22 |
 | 5 | smart and aware | 8.1 / 6 / 18 | 8.8 / 8 / 18 | 9.1 / 8 / 19 |
 
-## The longest wait
+## The oldest outpost
 
-In a game (mean over games) / in any game, rounds.
+Rounds waited: the oldest in a game, mean of the 40 games / the oldest in all 40 games.
 
 | Players | Navigator | 36 | 48 | 60 |
 |---|---|---|---|---|

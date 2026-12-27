@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1052 766" width="1052" height="766" font-family="system-ui, sans-serif" font-size="12" fill="#52514e">
 <rect width="100%" height="100%" fill="#fcfcfb"/>
 <text x="16.0" y="26.0" font-size="17" font-weight="600" fill="#0b0b0b">How long the standing outposts have waited after 36 rounds</text>
-<text x="16.0" y="46.0" >% of outposts by rounds waited, bins of 3 rounds. Navigator at every seat, raises by the rules, 40 games.</text>
+<text x="16.0" y="46.0" >% of the standing outposts of all 40 games together. Each bar covers 3 rounds of waiting, from its left edge (0–2, 3–5, …). Navigator at every seat, raises by the rules.</text>
 <text x="16.0" y="62.0" >Dashed line: the longest wait possible, an outpost standing since setup.</text>
 <text x="104.0" y="84.0" font-weight="600" fill="#0b0b0b">plain</text>
 <text x="341.0" y="84.0" font-weight="600" fill="#0b0b0b">aware</text>

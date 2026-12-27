@@ -179,7 +179,7 @@ function charts(study: Study, { games, rows }: { games: number; rows: Row[] }) {
       table('Waiting 30 rounds or more', 'Share of the standing outposts, in %.', (r) => String(r.waited[30])),
       table('Waiting 36 rounds or more', 'Share of the standing outposts, in %.', (r) => String(r.waited[36])),
       table('Mean / median / 90th percentile', 'Rounds waited.', (r) => `${r.mean} / ${r.median} / ${r.p90}`),
-      table('The longest wait', 'In a game (mean over games) / in any game, rounds.', (r) => `${r.oldest} / ${r.max}`),
+      table('The oldest outpost', `Rounds waited: the oldest in a game, mean of the ${games} games / the oldest in all ${games} games.`, (r) => `${r.oldest} / ${r.max}`),
       ...(study === AGENTS ? [races()] : []),
       `## Histogram, ${study === AGENTS ? `after ${SNAPSHOTS[0]} rounds` : 'raises by the rules'}\n\nShare of the standing outposts by rounds waited, in %.`,
       ...PLAYERS.map(histogram),
@@ -195,7 +195,7 @@ function charts(study: Study, { games, rows }: { games: number; rows: Row[] }) {
   const s: string[] = [];
   const text = (x: number, y: number, t: string, extra = '') => s.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" ${extra}>${t}</text>`);
   text(16, 26, study === AGENTS ? `How long the standing outposts have waited after ${SNAPSHOTS[0]} rounds` : 'How long the standing outposts have waited', 'font-size="17" font-weight="600" fill="#0b0b0b"');
-  text(16, 46, `% of outposts by rounds waited, bins of ${BIN} rounds. Navigator at every seat, raises by the rules, ${games} games.`);
+  text(16, 46, `% of the standing outposts of all ${games} games together. Each bar covers ${BIN} rounds of waiting, from its left edge (0–2, 3–5, …). Navigator at every seat, raises by the rules.`);
   text(16, 62, 'Dashed line: the longest wait possible, an outpost standing since setup.');
   columns.forEach((c, i) => text(L + i * (W + GX), T - 8, c.title, 'font-weight="600" fill="#0b0b0b"'));
   PLAYERS.forEach((p, row) => {
