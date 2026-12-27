@@ -9,7 +9,7 @@ npm run baselines          # 100 games per setting, about 6 minutes
 npm run baselines -- 20    # fewer games
 ```
 
-**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#the-economics-tweak-branch-economics-tweak) covers an experiment of v0.6 that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine.
+**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#an-economics-experiment-not-kept) covers an experiment that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine.
 
 ## Setup
 
@@ -139,7 +139,7 @@ At the end of a game of 36 / 48 / 60 rounds:
 2. **Longer games do not lengthen the tail, they shorten it a little.** The oldest outpost in a game has waited 26–27 rounds on average after 36 rounds and 24–27 after 60. Part of the tail in the short game are outposts from the setup, drawn all at once.
 3. **The raises matter with this Navigator too.** Without them 1.7–4.4 outposts per game wait 24 rounds or more, and the oldest one has waited 32–33 rounds on average after 36 rounds and 38–43 after 60. So the raises keep the oldest outpost 5–7 rounds younger in a game of 36 rounds, and 11–18 in one of 60.
 
-## The economics tweak (branch `economics-tweak`)
+## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.
 

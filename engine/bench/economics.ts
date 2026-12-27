@@ -1,4 +1,4 @@
-// The economics tweak of v0.6 (not kept): game length inversely proportional to the number of
+// The economics tweak, an experiment that was not kept: game length inversely proportional to the number of
 // players (10, 7, 5, 4 Earth orbits for 2–5 players), and two further changes
 // tested on top of it, outside the rules:
 // - fewer outposts: 4 per player instead of 6, at setup 2 × 10, 1 × 13, 1 × 16;

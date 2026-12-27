@@ -9,7 +9,7 @@ npm run baselines          # 100 partii na ustawienie, około 6 minut
 npm run baselines -- 20    # mniej partii
 ```
 
-**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#poprawka-ekonomii-gałąź-economics-tweak) dotyczy eksperymentu z v0.6, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika.
+**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#eksperyment-z-ekonomią-nieprzyjęty) dotyczy eksperymentu, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika.
 
 ## Ustawienia
 
@@ -139,7 +139,7 @@ Na koniec partii na 36 / 48 / 60 rund:
 2. **Dłuższe partie nie wydłużają ogona, tylko trochę go skracają.** Najstarsza placówka w partii czeka średnio 26–27 rund po 36 rundach i 24–27 po 60. Część ogona w krótkiej partii to placówki z przygotowania, wylosowane wszystkie naraz.
 3. **Podbicia mają znaczenie także przy tym Nawigatorze.** Bez nich 24 rundy lub dłużej czeka 1,7–4,4 placówki na partię, a najstarsza czeka średnio 32–33 rundy po 36 rundach i 38–43 po 60. Dzięki podbiciom najstarsza placówka jest więc młodsza o 5–7 rund w partii na 36 rund i o 11–18 w partii na 60.
 
-## Poprawka ekonomii (gałąź `economics-tweak`)
+## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.
 

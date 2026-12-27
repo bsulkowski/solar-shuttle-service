@@ -2,7 +2,7 @@
 
 *[English version](README.md)*
 
-Referencyjna implementacja [zasad](../rules_pl.md) S³: Solar Shuttle Service (v0.7, bez zdarzeń losowych) na planszy [Hayabusa](https://github.com/bsulkowski/hayabusa). Służy trzem celom:
+Referencyjna implementacja [zasad](../rules_pl.md) S³: Solar Shuttle Service (v0.6, bez zdarzeń losowych) na planszy [Hayabusa](https://github.com/bsulkowski/hayabusa). Służy trzem celom:
 
 1. **Weryfikacja zasad.** Zapisanie ich w kodzie wydobywa niejednoznaczności.
 2. **Sprawdzenie modelu lotu** na [przykładowych trasach](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes_pl.md) planszy.
