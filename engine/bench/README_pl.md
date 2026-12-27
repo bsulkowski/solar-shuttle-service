@@ -87,6 +87,30 @@ Po 30 / 40 / 50 / 60 rundach:
 4. **Szybsze podbicia niewiele zmieniają w czekaniu:** najwyżej około 4 punktów procentowych w udziale czekających 24+ rund, wobec 7–13 między zasadami a brakiem podbić po 60 rundach.
 5. **Stabilny jest tylko ogon.** Reszta histogramu nadal faluje, bo wszyscy kapitanowie startują razem i obsługują pas falami.
 
+### Nawigatorzy, którzy patrzą na innych
+
+Zwykły Nawigator leci do placówki także wtedy, gdy ktoś inny dotrze tam pierwszy. **Czujny** ustala, dokąd chciałby lecieć każdy kapitan; sporna placówka przypada temu, kto dotrze pierwszy, a pozostali biorą następną najlepszą. Przegrane wyścigi spadają z 4–8 na gracza w 72 rundach do mniej niż 1. `npm run waiting -- 40 --agents` porównuje Nawigatora zwykłego, czujnego, sprytnego oraz sprytnego i czujnego naraz po 36, 48 i 60 rundach, czyli w długościach gry z zasad. Wyniki w `results/waiting-agents.md`.
+
+![Histogramy czasu czekania po 36 rundach z czterema rodzajami Nawigatora dla 2–5 graczy](results/waiting-agents.svg)
+
+Po 36 / 48 / 60 rundach:
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Zwykły: czekające 24+ rund, % | 13,5 / 14,8 / 13,5 | 10,4 / 13,3 / 9,0 | 7,9 / 10,1 / 7,3 | 5,2 / 5,1 / 6,0 |
+| Czujny: czekające 24+ rund, % | 9,8 / 10,2 / 7,7 | 5,6 / 6,3 / 5,4 | 4,9 / 4,2 / 5,7 | 3,3 / 3,1 / 3,8 |
+| Sprytny: czekające 24+ rund, % | 13,8 / 15,0 / 9,8 | 10,1 / 10,4 / 8,6 | 9,2 / 11,0 / 7,3 | 6,5 / 7,8 / 7,8 |
+| Sprytny i czujny: czekające 24+ rund, % | 12,3 / 14,4 / 12,1 | 7,4 / 7,1 / 7,6 | 3,9 / 4,9 / 7,2 | 3,3 / 3,7 / 3,8 |
+| Zwykły: najdłuższe czekanie w partii, rundy | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
+| Czujny: najdłuższe czekanie w partii, rundy | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
+| Sprytny: najdłuższe czekanie w partii, rundy | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
+| Sprytny i czujny: najdłuższe czekanie w partii, rundy | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+
+1. **Patrzenie na innych skraca ogon.** Przy czujnych kapitanach o jedną trzecią do połowy mniej placówek czeka 24 rundy lub dłużej, a najdłuższe czekanie w partii to 24–27 rund zamiast 26–30. Pewnie dlatego, że kapitanowie rozlatują się po pasie, zamiast na próżno lecieć w to samo miejsce.
+2. **Planowanie tras i przewidywanie podbić – nie.** Sprytny Nawigator zostawia mniej więcej taki sam ogon jak zwykły, a przy 5 graczach trochę dłuższy.
+3. **Jedno i drugie naraz** skraca ogon przy 3–5 graczach, ale nie bardziej niż samo patrzenie na innych; przy 2 graczach prawie wcale.
+4. **Ogon jest stabilny** od 36 do 60 rund przy każdym Nawigatorze, więc wniosek o podbiciach nie zależy od strategii.
+
 ## Poprawka ekonomii (gałąź `economics-tweak`)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

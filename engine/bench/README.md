@@ -87,6 +87,30 @@ After 30 / 40 / 50 / 60 rounds:
 4. **Faster raises change little in the waiting:** at most about 4 percentage points in the 24+ share, against 7–13 between the rules and no raises after 60 rounds.
 5. **Only the tail is stable.** The rest of the histogram still moves in waves, as all captains start together and service the belt in rounds of visits.
 
+### Navigators that look at the others
+
+The plain Navigator flies to an outpost even when someone else will get there first. The **aware** one works out where every captain would like to go; a contested outpost goes to the one who arrives first, and the others take their next best. Races lost fall from 4–8 per player in 72 rounds to under 1. `npm run waiting -- 40 --agents` compares the plain, the aware, the smart Navigator and one both smart and aware, after 36, 48 and 60 rounds: the lengths of the game in the rules. Results in `results/waiting-agents.md`.
+
+![Histograms of the rounds waited after 36 rounds with four kinds of the Navigator, for 2–5 players](results/waiting-agents.svg)
+
+After 36 / 48 / 60 rounds:
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Plain: waiting 24+ rounds, % | 13.5 / 14.8 / 13.5 | 10.4 / 13.3 / 9.0 | 7.9 / 10.1 / 7.3 | 5.2 / 5.1 / 6.0 |
+| Aware: waiting 24+ rounds, % | 9.8 / 10.2 / 7.7 | 5.6 / 6.3 / 5.4 | 4.9 / 4.2 / 5.7 | 3.3 / 3.1 / 3.8 |
+| Smart: waiting 24+ rounds, % | 13.8 / 15.0 / 9.8 | 10.1 / 10.4 / 8.6 | 9.2 / 11.0 / 7.3 | 6.5 / 7.8 / 7.8 |
+| Smart and aware: waiting 24+ rounds, % | 12.3 / 14.4 / 12.1 | 7.4 / 7.1 / 7.6 | 3.9 / 4.9 / 7.2 | 3.3 / 3.7 / 3.8 |
+| Plain: longest wait in a game, rounds | 29 / 29 / 30 | 28 / 29 / 27 | 27 / 28 / 27 | 26 / 26 / 26 |
+| Aware: longest wait in a game, rounds | 26 / 27 / 26 | 25 / 25 / 25 | 26 / 25 / 26 | 24 / 25 / 25 |
+| Smart: longest wait in a game, rounds | 29 / 29 / 29 | 29 / 29 / 27 | 28 / 29 / 29 | 27 / 28 / 28 |
+| Smart and aware: longest wait in a game, rounds | 28 / 28 / 28 | 27 / 26 / 28 | 25 / 27 / 27 | 25 / 25 / 26 |
+
+1. **Looking at the others shortens the tail.** With aware captains a third to a half fewer outposts wait 24 rounds or more, and the longest wait in a game is 24–27 rounds instead of 26–30. Probably because the captains spread over the belt instead of flying in vain to the same place.
+2. **Planning trips and anticipating raises does not.** The smart Navigator leaves about the same tail as the plain one, with 5 players a slightly longer one.
+3. **Both at once** shorten the tail with 3–5 players, but no more than looking at the others alone; with 2 players hardly at all.
+4. **The tail stays stable** from 36 to 60 rounds with every Navigator, so the conclusion about the raises does not depend on the strategy.
+
 ## The economics tweak (branch `economics-tweak`)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.
