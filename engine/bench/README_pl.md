@@ -42,7 +42,7 @@ npm run baselines -- 20    # mniej partii
 4. **Środki awaryjne przy planowanej grze są rzadkie.** Awaryjne dostawy: poniżej 2% kapitanów Nawigatora. Awaryjne tankowanie: 1,5–1,8 tury na gracza, głównie w ostatnich rundach, gdy Nawigator stoi, bo żadna placówka nie jest osiągalna przed końcem.
 5. **Wysokie stawki są rzadkie, a 50 to szczyt.** Stawki 40 to poniżej 2% obsług Nawigatora, 50 najwyżej 0,2%; 64 nie pojawia się w tych partiach na 30 rund. Nawigator wybiera według stawki na rundę, więc bierze bliskie placówki i więcej dziesiątek niż gra losowa (11–15% wobec 3–7%). Podbicia nagradzają dalekie placówki, ale gracz planujący i tak woli zwykle bliskie.
 6. **Rozrzut w partii rośnie z liczbą graczy:** najlepszy minus najsłabszy to 40 kredytów przy 2 graczach i 112 przy 5, choć każde miejsce gra tą samą strategią. Bierze się z losowania placówek i z tego, kto pierwszy doleci do placówki.
-7. **Przy 4 i 5 graczach pierwszy ruch w rundzie 1 to gorsza pozycja.** Kapitan, który w rundzie 1 gra pierwszy (miejsce 1 w `tables.md`, gdzie miejsca liczy się od 0, a miejsce 0 to pierwszy Mistrz Sfer), zarabia mniej niż średnio pozostali: około 6% mniej przy 4 graczach i 9% przy 5, czyli o 3–3,6 błędu standardowego. Przy 3 graczach różnica to około 4% (2 błędy standardowe), przy 2 mieści się w szumie. Zmierzone z Nawigatorem na każdym miejscu; przy innych strategiach może być inaczej.
+7. **Przy 4 i 5 graczach pierwszy ruch w rundzie 1 to gorsza pozycja.** Kapitan, który w rundzie 1 gra pierwszy (miejsce 1 w `tables.md`, gdzie miejsca liczy się od 0, a miejsce 0 to pierwszy Mistrz Sfer), zarabia mniej niż średnio pozostali: około 6% mniej przy 4 graczach i 9% przy 5, czyli o 3–3,6 błędu standardowego. Przy 3 graczach różnica to około 4% (2 błędy standardowe), przy 2 mieści się w szumie. Zmierzone z Nawigatorem na każdym miejscu; Nawigator nie zważa na innych graczy i leci do placówki także wtedy, gdy ktoś inny dotrze tam pierwszy, więc nie jest miarodajnym sprawdzianem miejsc: prawdziwi gracze będą działać inaczej.
 
 ## Placówki pod koniec gry
 
@@ -64,6 +64,28 @@ Zasady / +1 kredyt / bez podbić:
 4. **Nawet podbicie o 1 kredyt trochę pomaga,** w placówkach z przygotowania mniej więcej w połowie między zasadami a brakiem podbić. Dla Nawigatora każde podbicie rozstrzyga remis między równie odległymi placówkami.
 5. **Około jednej trzeciej zarobków pochodzi z podbić.** Bez nich gracz zarabia 125–145 zamiast 196–217.
 6. **Na koniec w pasie stoją głównie niskie stawki.** Według zasad około 57% placówek stojących na koniec ma stawkę 10 albo 13, 16–26% stawkę 16, 11–14% stawkę 20; 25 i więcej to 6–14%, 40 i 50 prawie nigdy.
+
+## Czekanie w dłuższych partiach
+
+Czy czekanie stabilizuje się, gdy gra trwa dłużej? `npm run waiting` (40 partii na ustawienie, około 5 minut) rozgrywa Nawigatorem 72 rundy z 6 placówkami na gracza i zapisuje, jak długo czeka każda stojąca placówka po 30, 40, 50 i 60 rundach. Wyniki w `results/waiting.md`.
+
+![Histogramy czasu czekania po 30, 40, 50 i 60 rundach dla 2–5 graczy](results/waiting.svg)
+
+Po 30 / 40 / 50 / 60 rundach:
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Czekające 24+ rund, zasady, % | 14,8 / 8,5 / 15,6 / 13,5 | 9,2 / 6,7 / 10,4 / 9,0 | 6,8 / 4,9 / 8,4 / 7,3 | 4,3 / 4,3 / 4,3 / 6,0 |
+| Czekające 24+ rund, bez podbić, % | 18,8 / 18,3 / 24,0 / 24,4 | 16,8 / 12,8 / 16,5 / 16,4 | 14,8 / 15,3 / 19,8 / 16,6 | 14,8 / 15,1 / 17,2 / 18,8 |
+| Czekające 24+ rund, szybsze podbicia, % | 10,6 / 7,1 / 15,0 / 12,9 | 7,5 / 4,7 / 11,9 / 8,1 | 4,6 / 3,2 / 7,2 / 6,1 | 4,4 / 3,8 / 4,8 / 5,3 |
+| Najdłuższe czekanie w partii, zasady, rundy | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
+| Najdłuższe czekanie w partii, bez podbić, rundy | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+
+1. **Z podbiciami ogon ustala się na około 30 rundach.** Najdłuższe czekanie w partii to średnio 26–30 rund, niezależnie od tego, jak długo trwa gra. Dłuższe się zdarzają, ale rzadko: 36 rund lub więcej czeka najwyżej 2,5% placówek przy 2 graczach i poniżej 1% przy 3–5; rekord to 48.
+2. **Bez podbić się nie ustala:** najdłuższe czekanie rośnie razem z grą, do 41–49 rund po 60 rundach. To podbicia sprawiają, że placówki nie zostają zapomniane na dobre.
+3. **Ogon potrzebuje około 30 rund, żeby powstać.** W krótszej grze żadna placówka nie może czekać tak długo, więc gracze nie zobaczą efektu w pełni.
+4. **Szybsze podbicia niewiele zmieniają w czekaniu:** najwyżej około 4 punktów procentowych w udziale czekających 24+ rund, wobec 7–13 między zasadami a brakiem podbić po 60 rundach.
+5. **Stabilny jest tylko ogon.** Reszta histogramu nadal faluje, bo wszyscy kapitanowie startują razem i obsługują pas falami.
 
 ## Poprawka ekonomii (gałąź `economics-tweak`)
 

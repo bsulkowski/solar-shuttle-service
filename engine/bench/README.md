@@ -42,7 +42,7 @@ Mean per player, with the 10th–90th percentile in brackets:
 4. **The emergency measures are rare in planned play.** Emergency deliveries: under 2% of Navigator captains. Emergency refuelling: 1.5–1.8 turns per player, mostly in the last rounds, when the Navigator stands still with no outpost in reach before the end.
 5. **High fares are rare, and 50 is the top.** Fares of 40 make under 2% of the Navigator's services, 50 at most 0.2%; 64 never comes up in these 30-round games. The Navigator chooses by fare per round, so it takes nearby outposts and more of the 10s than random play does (11–15% against 3–7%). The raises reward far outposts, but a planning player still mostly prefers the near ones.
 6. **The spread within a game grows with the number of players:** best minus worst 40 credits with 2 players, 112 with 5, although every seat plays the same strategy. It comes from the setup draw and from who gets to an outpost first.
-7. **Playing first in round 1 is a disadvantage with 4 and 5 players.** The captain who plays first in round 1 (seat 1 in `tables.md`, where seats count from 0 and seat 0 is the first Master of the Spheres) earns less than the average of the others: about 6% less with 4 players and 9% with 5, or 3–3.6 standard errors. With 3 players the difference is about 4% (2 standard errors), with 2 it is within the noise. This is measured with the Navigator at every seat; other strategies may differ.
+7. **Playing first in round 1 is a disadvantage with 4 and 5 players.** The captain who plays first in round 1 (seat 1 in `tables.md`, where seats count from 0 and seat 0 is the first Master of the Spheres) earns less than the average of the others: about 6% less with 4 players and 9% with 5, or 3–3.6 standard errors. With 3 players the difference is about 4% (2 standard errors), with 2 it is within the noise. This is measured with the Navigator at every seat; the Navigator ignores the other players and flies to an outpost even when someone else will get there first, so it is not a reliable test of the seats: real players will act differently.
 
 ## Outposts at the end of the game
 
@@ -64,6 +64,28 @@ Rules / +1 credit / no raises:
 4. **Even a raise of 1 credit helps a little,** about halfway between the rules and no raises in the setup outposts left. For the Navigator any raise breaks the tie between outposts equally far away.
 5. **About a third of the earnings come from the raises.** Without them, a player earns 125–145 instead of 196–217.
 6. **At the end the belt holds mostly low fares.** With the rules, about 57% of the outposts standing at the end are at 10 or 13, 16–26% at 16, 11–14% at 20; 25 and above make 6–14%, 40 and 50 almost never.
+
+## Waiting in longer games
+
+Does the waiting settle down when the game goes on? `npm run waiting` (40 games per setting, about 5 minutes) plays the Navigator for 72 rounds with 6 outposts per player and records how long each standing outpost has waited after 30, 40, 50 and 60 rounds. Results in `results/waiting.md`.
+
+![Histograms of the rounds waited after 30, 40, 50 and 60 rounds, for 2–5 players](results/waiting.svg)
+
+After 30 / 40 / 50 / 60 rounds:
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Waiting 24+ rounds, rules, % | 14.8 / 8.5 / 15.6 / 13.5 | 9.2 / 6.7 / 10.4 / 9.0 | 6.8 / 4.9 / 8.4 / 7.3 | 4.3 / 4.3 / 4.3 / 6.0 |
+| Waiting 24+ rounds, no raises, % | 18.8 / 18.3 / 24.0 / 24.4 | 16.8 / 12.8 / 16.5 / 16.4 | 14.8 / 15.3 / 19.8 / 16.6 | 14.8 / 15.1 / 17.2 / 18.8 |
+| Waiting 24+ rounds, faster raises, % | 10.6 / 7.1 / 15.0 / 12.9 | 7.5 / 4.7 / 11.9 / 8.1 | 4.6 / 3.2 / 7.2 / 6.1 | 4.4 / 3.8 / 4.8 / 5.3 |
+| Longest wait in a game, rules, rounds | 28 / 28 / 29 / 30 | 27 / 28 / 28 / 27 | 27 / 27 / 28 / 27 | 26 / 26 / 26 / 26 |
+| Longest wait in a game, no raises, rounds | 29 / 35 / 40 / 44 | 29 / 34 / 37 / 41 | 29 / 37 / 43 / 43 | 30 / 37 / 42 / 49 |
+
+1. **With the raises the tail settles at about 30 rounds.** The longest wait in a game stays at 26–30 rounds on average however long the game lasts. Longer waits happen but are rare: 36 rounds or more for at most 2.5% of the outposts with 2 players and under 1% with 3–5; the record is 48.
+2. **Without raises it does not settle:** the longest wait keeps growing with the game, to 41–49 rounds after 60. It is the raises that keep outposts from being forgotten for good.
+3. **The tail needs about 30 rounds to form.** In a shorter game no outpost can wait that long, so the players do not see the effect in full.
+4. **Faster raises change little in the waiting:** at most about 4 percentage points in the 24+ share, against 7–13 between the rules and no raises after 60 rounds.
+5. **Only the tail is stable.** The rest of the histogram still moves in waves, as all captains start together and service the belt in rounds of visits.
 
 ## The economics tweak (branch `economics-tweak`)
 

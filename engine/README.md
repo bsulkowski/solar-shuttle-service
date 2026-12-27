@@ -93,6 +93,7 @@ Requires Node.js 22.12 or newer.
 npm test
 npm run baselines
 npm run outposts
+npm run waiting
 npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 
