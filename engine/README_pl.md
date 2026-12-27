@@ -26,7 +26,7 @@ Tam, gdzie zasady da się odczytać na więcej niż jeden sposób, interpretacja
 | `src/events.ts` | Zdarzenia zgłaszane w trakcie partii |
 | `src/engine.ts` | Pętla tur: tura neutralna, tury graczy, koniec gry |
 | `src/agents/random.ts` | Agent losowy: jednostajnie spośród wszystkich dozwolonych opcji |
-| `src/agents/navigator.ts` | Nawigator: planuje kilka rund naprzód i leci po najlepszą stawkę na rundę |
+| `src/agents/navigator.ts` | Nawigator: planuje kilka rund naprzód i leci po najlepszą stawkę na rundę; z opcjami sprytniejszy: trasy przez kilka placówek, przewidywanie podbić |
 
 ### Decyzje
 
@@ -93,6 +93,7 @@ Wymaga Node.js 22.12 lub nowszego.
 npm test
 npm run baselines
 npm run outposts
+npm run economics -- 25 plain   # także: smart, duel; potem: tables
 ```
 
 Node zdejmuje typy, nie sprawdzając ich. Do sprawdzenia źródeł służy jednorazowy kompilator TypeScript (nie jest zależnością):

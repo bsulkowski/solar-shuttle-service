@@ -89,6 +89,7 @@ The current version of the rules is a draft for the first playtests: without ran
 ### Game length
 
 - 30 rounds – 5 orbits of the Earth. Any balance adjustments after playtests.
+- Experiment (branch `economics-tweak`): the number of rounds inversely proportional to the number of players – 10, 7, 5, 4 orbits for 2, 3, 4, 5 players – so that a game has about the same number of player turns (about 20 orbits × players) and the same pool of credits. With 2 players (60 rounds) an outpost can be raised 10 times, up to 160, so the fares go on by HSN above 64; the counter is a d12.
 - Estimates: one trip from the Earth to the belt and back is about 15–25 rounds, so in 30 rounds each player returns to the Earth once or twice. With 4 players and about 45 s per turn, a round takes about 3–4 min and the game about 1.5–2 h (to be checked in playtests).
 - Orbit counter: a d6 placed on the picture of the Earth; the Master of the Spheres turns it when the Earth returns to 1 o'clock.
 

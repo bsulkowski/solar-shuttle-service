@@ -10,4 +10,4 @@ export * from './events.ts';
 export * from './decisions.ts';
 export * from './engine.ts';
 export { randomAgent } from './agents/random.ts';
-export { navigator, plan, type NavigatorOptions } from './agents/navigator.ts';
+export { SMART_NAVIGATOR, beltLegs, navigator, plan, type NavigatorOptions } from './agents/navigator.ts';

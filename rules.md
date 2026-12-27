@@ -17,13 +17,13 @@ The game is for 2–5 players.
 - three d6 for each player – the fuel tanks,
 - a d12 and a d8 – for drawing outposts,
 - the Master of the Spheres token,
-- a d6 – the Earth orbit counter,
+- a d12 – the Earth orbit counter,
 - an outpost service licence card for each player – with the fare table,
 - Solar Credit tokens: 25 × 1, 20 × 5, 25 × 20 and 20 × 100.
 
 ## Setup
 
-1. Place the Earth and Mars at 1 o'clock. Place the orbit counter – a d6 – showing 1 on the picture of the Earth by the station space.
+1. Place the Earth and Mars at 1 o'clock. Place the orbit counter – a d12 – showing 1 on the picture of the Earth by the station space.
 2. Each player places their shuttle on the Earth's station space, sets three d6 to 6 – full tanks, 18 units of fuel – and takes a licence card.
 3. The Master of the Spheres token goes to the player who is first to point correctly in the direction of north. A compass decides; if nobody points exactly, the closest one wins.
 4. The players take turns drawing outposts in the asteroid belt – the Master of the Spheres starts, then the other players to the left; each draws all their 6 at once: two white (fare 10), two yellow (13) and two orange (16). The hex is drawn with the d12 and d8, as described by the [board](https://github.com/bsulkowski/hayabusa/blob/main/docs/board.md#random-placement-of-objects): the d12 is the sector, the d8 the hex within the sector; a 4 in an odd sector means rolling both dice again. If the result is a hex that already has an outpost, roll again as well.
@@ -89,10 +89,19 @@ An outpost's fare depends on the colour of its piece and its ring (fares accordi
 | yellow | 13 | 25 | 50 |
 | orange | 16 | 32 | 64 |
 
-Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple). An orange outpost with a purple ring stays at 64 – in a game of 30 rounds the fare does not exceed 50 anyway.
+Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple). Above 64 the fares go on rising by HSN: 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000 (piece markings to be settled); an outpost at 1000 stays there.
 
 ## End of the game
 
-The game lasts 30 rounds – 5 orbits of the Earth. When the orbit counter shows 6, that round is the last.
+The length of the game depends on the number of players – the fewer players, the longer the game:
+
+| Players | Earth orbits | Rounds | Counter in the last round |
+|---------|--------------|--------|---------------------------|
+| 2 | 10 | 60 | 11 |
+| 3 | 7 | 42 | 8 |
+| 4 | 5 | 30 | 6 |
+| 5 | 4 | 24 | 5 |
+
+When the orbit counter shows one more than the number of orbits, that round is the last.
 
 The goal of the game is to earn as many credits as possible. At the end each player compares their result with the others – the game does not determine a single winner.

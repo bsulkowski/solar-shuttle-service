@@ -89,6 +89,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 ### Długość gry
 
 - 30 rund – 5 okrążeń Ziemi. Ewentualne poprawki do balansu po testowych rozgrywkach.
+- Eksperyment (gałąź `economics-tweak`): liczba rund odwrotnie proporcjonalna do liczby graczy – 10, 7, 5, 4 okrążenia przy 2, 3, 4, 5 graczach – tak, żeby partia miała mniej więcej tyle samo tur graczy (ok. 20 okrążeń × graczy) i tę samą pulę kredytów. Przy 2 graczach (60 rund) placówkę można podbić 10 razy, do 160, więc stawki ponad 64 idą dalej według HSN; licznik to k12.
 - Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 30 rundach każdy gracz wraca na Ziemię raz–dwa razy. Przy 4 graczach i ok. 45 s na turę runda trwa ok. 3–4 min, gra ok. 1,5–2 h (do sprawdzenia na testach).
 - Licznik okrążeń: kość k6 stawiana na obrazku Ziemi; przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
 

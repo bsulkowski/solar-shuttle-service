@@ -62,3 +62,25 @@ Zasady / +1 kredyt / bez podbić:
 4. **Nawet podbicie o 1 kredyt trochę pomaga,** w placówkach z przygotowania mniej więcej w połowie między zasadami a brakiem podbić. Dla Nawigatora każde podbicie rozstrzyga remis między równie odległymi placówkami.
 5. **Większość zarobków pochodzi z podbić.** Bez nich gracz zarabia 125–145 zamiast 196–217.
 6. **Na koniec w pasie stoją głównie niskie stawki.** Według zasad około 57% placówek stojących na koniec ma stawkę 10 albo 13, 16–26% stawkę 16, 11–14% stawkę 20; 25 i więcej to 6–14%, 40 i 50 prawie nigdy.
+
+## Poprawka ekonomii (gałąź `economics-tweak`)
+
+Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.
+
+Nawigator na każdym miejscu, kolumny 2 / 3 / 4 / 5 graczy:
+
+| Wariant | Kredyty na partię, wszyscy gracze | Powroty na Ziemię na gracza | Średnia stawka | Placówki z przygotowania nigdy nieobsłużone, % | Najstarsza placówka na koniec, rundy |
+|---|---|---|---|---|---|
+| v0.5: 5 okrążeń | 400 / 614 / 854 / 1095 | 1 / 1 / 1 / 1 | 18–19 | 2,3 / 2,2 / 1,0 / 0,5 | 24–26 |
+| długość znormalizowana | 824 / 881 / 854 / 829 | 3 / 1,9 / 1 / 0,5 | 18–21 | 0 / 0 / 1,0 / 9,5 | 24–28 |
+| + 4 placówki na gracza | 606 / 648 / 625 / 596 | 2,9 / 1,9 / 1 / 0,6 | 16–18 | 0 / 0 / 0,3 / 5,8 | 19–23 |
+| + szybsze podbicia | 1170 / 1144 / 1075 / 1019 | 3 / 1,8 / 1 / 0,6 | 23–31 | 0 / 0 / 0,7 / 8,1 | 23–27 |
+| + oba | 782 / 803 / 778 / 691 | 2,9 / 1,8 / 1 / 0,6 | 20–25 | 0 / 0 / 0,3 / 4,6 | 19–22 |
+
+1. **Znormalizowana długość wyrównuje pulę:** 824–881 kredytów na partię przy 2–5 graczach, wobec 400–1095 w v0.5. Na gracza: 412, 294, 213, 166.
+2. **Powroty na Ziemię idą za długością gry:** 3 przy 2 graczach, pół powrotu przy 5 – w 24 rundach połowa kapitanów w ogóle nie wraca, bo pełny zbiornik starcza na ok. 15 rund planowanego latania.
+3. **Krótkie partie zostawiają placówki.** Przy 5 graczach (24 rundy) 9,5% placówek z przygotowania nigdy nie zostaje obsłużonych; w długich partiach 2 i 3 graczy – żadna.
+4. **Mniej placówek to mniej pieniędzy i mniej zaniedbań.** 4 placówki na gracza zmniejszają pulę o ćwierć, a średnią stawkę do 16–18, ale najstarsza placówka na koniec jest o 4–5 rund młodsza.
+5. **Szybsze podbicia dają pieniądze, a nie opiekę.** Pula rośnie o ćwierć do dwóch piątych, średnia stawka do 23–31, najwyższe wypłaty do 64–125; zapomniane placówki są mniej więcej tak samo stare. Przy 5 graczach więcej kapitanom kończy się paliwo (awaryjna dostawa u 9,6% graczy wobec 4%).
+6. **Obie zmiany razem najlepiej dbają o placówki:** czekające 24 rundy lub dłużej to na koniec 0,8–4,6%, najstarsza ma 19–22 rundy, a pula jest o ok. jedną dziesiątą mniejsza niż przy samej znormalizowanej długości.
+7. **Sprytny Nawigator nic nie zyskuje, gdy wszyscy są sprytni.** Na każdym miejscu zarabia w granicach ok. 5% tego co zwykły, czasem mniej: sprytni kapitanowie lecą w te same bogate miejsca i wchodzą sobie w drogę. W pojedynku ze zwykłymi Nawigatorami zwykle wygrywa – przy znormalizowanej długości o 4–25% więcej na gracza – choć przy 5 partiach na rozsadzenie pojedynek jest tylko orientacyjny.

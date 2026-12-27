@@ -105,10 +105,10 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 
 ### P9. A raise beyond the top of the table
 
-- **Where:** Fares (orange with a purple ring, 64, is the last level).
-- **Adopted:** the fare stays at 64.
-- **Why:** it cannot happen in a game of 30 rounds. Each sector is raised once per Earth orbit, so at most 5 times; an orange outpost from setup reaches 50 at most.
-- **Code:** `fares.ts` `raise`.
+- **Where:** Fares (above 64 by HSN up to 1000).
+- **Adopted:** the fare stays at 1000.
+- **Why:** it cannot happen. Each sector is raised once per Earth orbit, so at most 10 times in the longest game (2 players, 10 orbits); an orange outpost from setup reaches 160 at most.
+- **Code:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## The engine's interface
 

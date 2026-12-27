@@ -14,10 +14,10 @@ export const FULL_TANK = 18;
 export const DELIVERY = 4;
 /** Emergency refuelling in the belt, per full turn of stopover. */
 export const EMERGENCY_REFUEL = 1;
-/** The game ends with the round in which the orbit counter shows this. */
-export const LAST_ORBIT = 6;
-/** Rounds in a game: 5 orbits of the Earth, 6 rounds each. */
-export const ROUNDS = 30;
+/** Orbits of the Earth in a game, by the number of players: fewer players, longer game. */
+export const ORBITS: Readonly<Record<number, number>> = { 2: 10, 3: 7, 4: 5, 5: 4 };
+/** Rounds per orbit of the Earth. */
+export const ROUNDS_PER_ORBIT = 6;
 export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 5;
 /** Outposts each player draws at setup, by fare level: two white, two yellow, two orange. */
@@ -34,9 +34,25 @@ export interface Variant {
   setupLevels: number[];
   /** Whether the neutral turn raises fares. */
   raises: boolean;
+  /** Sectors raised per round, default 2. */
+  raiseSectors: number;
+  /**
+   * Raised sectors chosen by the Earth (h, h+1, the rules) or by an
+   * independent marker moving raiseSectors sectors per round, so that every
+   * sector is raised once per 12 / raiseSectors rounds.
+   */
+  raiseBy: 'earth' | 'marker';
+  /** Orbits of the Earth in the game; by default ORBITS for the number of players. */
+  orbits?: number;
 }
 
-export const RULES_VARIANT: Readonly<Variant> = { fares: [...FARES], setupLevels: [...SETUP_LEVELS], raises: true };
+export const RULES_VARIANT: Readonly<Variant> = {
+  fares: [...FARES],
+  setupLevels: [...SETUP_LEVELS],
+  raises: true,
+  raiseSectors: 2,
+  raiseBy: 'earth',
+};
 
 export interface Outpost {
   hex: Hex;
@@ -86,6 +102,10 @@ export interface GameState {
   forced: number[];
   over: boolean;
   variant: Variant;
+  /** The game ends with the round in which the orbit counter shows this: the number of orbits + 1. */
+  lastCounter: number;
+  /** Rounds in the game. */
+  rounds: number;
 }
 
 export interface GameOptions {
@@ -112,6 +132,8 @@ export function createGame(options: GameOptions = {}): GameState {
   const master = options.firstMaster ?? 0;
   if (!Number.isInteger(master) || master < 0 || master >= players) throw new RangeError(`no seat ${master}`);
   const earth = earthHex(1);
+  const variant: Variant = { ...structuredClone(RULES_VARIANT), ...structuredClone(options.variant ?? {}) };
+  const orbits = variant.orbits ?? ORBITS[players];
   const state: GameState = {
     round: 0,
     counter: 1,
@@ -131,7 +153,9 @@ export function createGame(options: GameOptions = {}): GameState {
     rng: createRng(options.seed ?? 0),
     forced: [],
     over: false,
-    variant: { ...structuredClone(RULES_VARIANT), ...structuredClone(options.variant ?? {}) },
+    variant,
+    lastCounter: orbits + 1,
+    rounds: orbits * ROUNDS_PER_ORBIT,
   };
   // The Master starts, then the others to the left; each draws all six in turn (#P1).
   for (let i = 0; i < players; i++) {

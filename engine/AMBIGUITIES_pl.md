@@ -105,10 +105,10 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 
 ### P9. Podbicie ponad górę tabeli
 
-- **Gdzie:** Stawki (pomarańczowa z fioletowym pierścieniem, 64, to ostatni poziom).
-- **Przyjęto:** stawka zostaje na 64.
-- **Dlaczego:** w grze na 30 rund to się nie zdarza. Stawki w każdym sektorze są podbijane raz na okrążenie Ziemi, czyli najwyżej 5 razy; pomarańczowa placówka z przygotowania dochodzi najwyżej do 50.
-- **Kod:** `fares.ts` `raise`.
+- **Gdzie:** Stawki (ponad 64 według HSN do 1000).
+- **Przyjęto:** stawka zostaje na 1000.
+- **Dlaczego:** to się nie zdarza. Stawki w każdym sektorze są podbijane raz na okrążenie Ziemi, czyli najwyżej 10 razy w najdłuższej grze (2 graczy, 10 okrążeń); pomarańczowa placówka z przygotowania dochodzi najwyżej do 160.
+- **Kod:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## Interfejs silnika
 

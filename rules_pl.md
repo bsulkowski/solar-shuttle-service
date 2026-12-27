@@ -17,13 +17,13 @@ Gra jest dla 2–5 graczy.
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
 - kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,
-- kość k6 – licznik okrążeń Ziemi,
+- kość k12 – licznik okrążeń Ziemi,
 - karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
 - żetony solarnych kredytów: 25 × 1, 20 × 5, 25 × 20 i 20 × 100.
 
 ## Przygotowanie
 
-1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k6 – stawia się na 1 na obrazku Ziemi przy polu stacji.
+1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k12 – stawia się na 1 na obrazku Ziemi przy polu stacji.
 2. Każdy gracz stawia swój prom na polu stacji Ziemi, ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa – i bierze kartę licencji.
 3. Żeton Mistrza Sfer dostaje gracz, który jako pierwszy prawidłowo wskaże, w którym kierunku jest północ. Rozstrzyga kompas; jeśli nikt nie wskaże dokładnie, wygrywa ten, kto był najbliżej.
 4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy losuje od razu wszystkie swoje 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
@@ -89,10 +89,19 @@ Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](h
 | żółty | 13 | 25 | 50 |
 | pomarańczowy | 16 | 32 | 64 |
 
-Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy). Placówka pomarańczowa z fioletowym pierścieniem zostaje przy 64 – w grze na 30 rund stawka i tak nie przekracza 50.
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy). Ponad 64 stawki rosną dalej według HSN: 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000 (oznaczenia pionków do ustalenia); placówka ze stawką 1000 zostaje przy niej.
 
 ## Koniec gry
 
-Gra trwa 30 rund – 5 okrążeń Ziemi. Gdy licznik okrążeń pokaże 6, ta runda jest ostatnia.
+Długość gry zależy od liczby graczy – im mniej graczy, tym dłuższa gra:
+
+| Gracze | Okrążenia Ziemi | Rundy | Licznik w ostatniej rundzie |
+|--------|-----------------|-------|-----------------------------|
+| 2 | 10 | 60 | 11 |
+| 3 | 7 | 42 | 8 |
+| 4 | 5 | 30 | 6 |
+| 5 | 4 | 24 | 5 |
+
+Gdy licznik okrążeń pokaże liczbę o 1 większą niż liczba okrążeń, ta runda jest ostatnia.
 
 Celem gry jest zarobienie jak największej liczby kredytów. Na koniec każdy gracz porównuje swój wynik z innymi – gra nie wyłania jednego zwycięzcy.

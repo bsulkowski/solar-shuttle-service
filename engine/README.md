@@ -26,7 +26,7 @@ Where the rules can be read more than one way, the engine's reading is recorded 
 | `src/events.ts` | Events reported while a game runs |
 | `src/engine.ts` | The turn loop: the neutral turn, the players' turns, the end of the game |
 | `src/agents/random.ts` | The random agent: uniform over all legal options |
-| `src/agents/navigator.ts` | The Navigator: plans a few rounds ahead and flies for the best fare per round |
+| `src/agents/navigator.ts` | The Navigator: plans a few rounds ahead and flies for the best fare per round; smarter with options: trips through several outposts, raises anticipated |
 
 ### Decisions
 
@@ -93,6 +93,7 @@ Requires Node.js 22.12 or newer.
 npm test
 npm run baselines
 npm run outposts
+npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 
 Node strips the types without checking them. To check the sources, use a one-off TypeScript compiler (it is not a dependency):

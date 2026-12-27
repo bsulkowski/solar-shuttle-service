@@ -8,7 +8,7 @@ import type { Agent, AfterOption, BeforeOption, Decision } from './decisions.ts'
 import type { GameEvent } from './events.ts';
 import { changeCost, changeVector, orbit, secondChanges, turns } from './flight.ts';
 import { ZERO, add, alongRing, beltField, equals, hourOf, length, ring } from './hex.ts';
-import { EMERGENCY_REFUEL, FULL_TANK, LAST_ORBIT, type GameState, type PlayerStats } from './state.ts';
+import { EMERGENCY_REFUEL, FULL_TANK, type GameState, type PlayerStats } from './state.ts';
 
 export interface PlayOptions {
   onEvent?: (event: GameEvent) => void;
@@ -26,10 +26,8 @@ export function neutralTurn(state: GameState, emit: Emit): void {
   state.earth = alongRing(state.earth, 2);
   state.mars = alongRing(state.mars, 1);
   for (const s of state.shuttles) if (s.atStation) s.pos = state.earth;
-  const h = hourOf(state.earth);
-  if (h === 1) state.counter++;
-  // Sectors h and h+1, with the Earth's hour after its move (#P2).
-  const sectors = [h, (h % 12) + 1];
+  if (hourOf(state.earth) === 1) state.counter++;
+  const sectors = raisedSectors(state, state.round);
   for (const o of state.variant.raises ? state.outposts : []) {
     if (sectors.includes(beltField(o.hex)!.sector)) {
       o.level = Math.min(o.level + 1, state.variant.fares.length - 1); // the last level stays (#P9)
@@ -38,6 +36,21 @@ export function neutralTurn(state: GameState, emit: Emit): void {
   }
   state.master = (by + 1) % state.shuttles.length;
   emit({ type: 'neutral-turn', round: state.round, by, master: state.master, earth: state.earth, mars: state.mars, counter: state.counter });
+}
+
+/**
+ * Sectors whose fares are raised in the neutral turn of a round, the current
+ * one or a later one: h and h+1 with the Earth at h o'clock after its move
+ * (#P2); or, in the variant, k sectors under a marker that moves k sectors per
+ * round (with k = 2 the marker covers the same sectors as the Earth).
+ */
+export function raisedSectors(state: Readonly<GameState>, round: number): number[] {
+  const k = state.variant.raiseSectors;
+  const first =
+    state.variant.raiseBy === 'earth'
+      ? hourOf(alongRing(state.earth, 2 * (round - state.round)))
+      : ((((12 - k * round) % 12) + 12) % 12) + 1;
+  return Array.from({ length: k }, (_, i) => ((first - 1 + i) % 12) + 1);
 }
 
 /** One player's turn; yields the decisions with more than one option. */
@@ -105,7 +118,7 @@ export function* playRound(state: GameState, emit: Emit = () => {}): Generator<D
   state.round++;
   neutralTurn(state, emit);
   for (let i = 0; i < n; i++) yield* playerTurn(state, (state.master + i) % n, emit);
-  if (state.counter >= LAST_ORBIT) state.over = true;
+  if (state.counter >= state.lastCounter) state.over = true;
 }
 
 /** Drives a generator of decisions with agents: one for every seat, or one per seat. */

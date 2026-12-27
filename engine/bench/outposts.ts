@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { navigator } from '../src/agents/navigator.ts';
 import { runGame } from '../src/engine.ts';
 import { hexKey } from '../src/hex.ts';
-import { ROUNDS, createGame, type Variant } from '../src/state.ts';
+import { createGame, type Variant } from '../src/state.ts';
 
 const games = Number(process.argv[2] ?? 50);
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
@@ -67,7 +67,7 @@ for (const [name, { variant }] of Object.entries(VARIANTS)) {
         },
       });
       credits += o.credits.reduce((a, b) => a + b, 0) / players;
-      const ages = state.outposts.map((x) => ROUNDS - drawn.get(hexKey(x.hex))!);
+      const ages = state.outposts.map((x) => state.rounds - drawn.get(hexKey(x.hex))!);
       for (const x of state.outposts) {
         const f = state.variant.fares[x.level];
         endFareCounts.set(f, (endFareCounts.get(f) ?? 0) + 1);

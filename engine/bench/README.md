@@ -62,3 +62,25 @@ Rules / +1 credit / no raises:
 4. **Even a raise of 1 credit helps a little,** about halfway between the rules and no raises in the setup outposts left. For the Navigator any raise breaks the tie between outposts equally far away.
 5. **Most of the earnings come from the raises.** Without them, a player earns 125–145 instead of 196–217.
 6. **At the end the belt holds mostly low fares.** With the rules, about 57% of the outposts standing at the end are at 10 or 13, 16–26% at 16, 11–14% at 20; 25 and above make 6–14%, 40 and 50 almost never.
+
+## The economics tweak (branch `economics-tweak`)
+
+The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.
+
+Navigator at every seat, columns 2 / 3 / 4 / 5 players:
+
+| Variant | Credits per game, all players | Returns to the Earth per player | Mean fare | Setup outposts never serviced, % | Oldest outpost at the end, rounds |
+|---|---|---|---|---|---|
+| v0.5: 5 orbits | 400 / 614 / 854 / 1095 | 1 / 1 / 1 / 1 | 18–19 | 2.3 / 2.2 / 1.0 / 0.5 | 24–26 |
+| normalized length | 824 / 881 / 854 / 829 | 3 / 1.9 / 1 / 0.5 | 18–21 | 0 / 0 / 1.0 / 9.5 | 24–28 |
+| + 4 outposts per player | 606 / 648 / 625 / 596 | 2.9 / 1.9 / 1 / 0.6 | 16–18 | 0 / 0 / 0.3 / 5.8 | 19–23 |
+| + faster raises | 1170 / 1144 / 1075 / 1019 | 3 / 1.8 / 1 / 0.6 | 23–31 | 0 / 0 / 0.7 / 8.1 | 23–27 |
+| + both | 782 / 803 / 778 / 691 | 2.9 / 1.8 / 1 / 0.6 | 20–25 | 0 / 0 / 0.3 / 4.6 | 19–22 |
+
+1. **The normalized length evens out the pool:** 824–881 credits per game for 2–5 players, against 400–1095 in v0.5. Per player: 412, 294, 213, 166.
+2. **Returns to the Earth follow the length of the game:** 3 with 2 players, half a return with 5 – in 24 rounds half the captains never come home, as a full tank lasts about 15 rounds of planned flying.
+3. **Short games leave outposts behind.** With 5 players (24 rounds) 9.5% of the setup outposts are never serviced; in the long games of 2 and 3 players, none.
+4. **Fewer outposts mean less money and less neglect.** 4 outposts per player cut the pool by a quarter and the mean fare to 16–18, but the oldest outpost at the end is 4–5 rounds younger.
+5. **Faster raises bring money, not care.** The pool grows by a quarter to two fifths, the mean fare to 23–31, the highest fares paid to 64–125; the forgotten outposts stay about as old. With 5 players more captains run dry (emergency deliveries for 9.6% of players against 4%).
+6. **Both together take the best care of the outposts:** outposts waiting 24 rounds or more make 0.8–4.6% at the end, the oldest is 19–22 rounds old, and the pool is about a tenth below the normalized length alone.
+7. **The smart Navigator gains nothing when everyone is smart.** At every seat it earns within about 5% of the plain Navigator, sometimes less: the smart captains fly to the same rich places and crowd each other. In a duel against plain Navigators it mostly wins – with the normalized length 4–25% more per player – though with 5 games per seating the duel is only indicative.

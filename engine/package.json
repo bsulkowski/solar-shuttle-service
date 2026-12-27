@@ -23,6 +23,7 @@
   "scripts": {
     "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
     "baselines": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/baselines.ts",
-    "outposts": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/outposts.ts"
+    "outposts": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/outposts.ts",
+    "economics": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/economics.ts"
   }
 }

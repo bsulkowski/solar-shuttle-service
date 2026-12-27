@@ -1,0 +1,101 @@
+{
+  "games": 5,
+  "rows": [
+    {
+      "variant": "normalized",
+      "players": 2,
+      "smart": 441.6,
+      "plain": 416.6
+    },
+    {
+      "variant": "normalized",
+      "players": 3,
+      "smart": 300.7,
+      "plain": 289.5
+    },
+    {
+      "variant": "normalized",
+      "players": 4,
+      "smart": 239.8,
+      "plain": 192.4
+    },
+    {
+      "variant": "normalized",
+      "players": 5,
+      "smart": 189.1,
+      "plain": 165.9
+    },
+    {
+      "variant": "fewer",
+      "players": 2,
+      "smart": 355.3,
+      "plain": 288.6
+    },
+    {
+      "variant": "fewer",
+      "players": 3,
+      "smart": 219.9,
+      "plain": 230.5
+    },
+    {
+      "variant": "fewer",
+      "players": 4,
+      "smart": 178.9,
+      "plain": 155.2
+    },
+    {
+      "variant": "fewer",
+      "players": 5,
+      "smart": 143.1,
+      "plain": 122.3
+    },
+    {
+      "variant": "faster",
+      "players": 2,
+      "smart": 581.6,
+      "plain": 550.3
+    },
+    {
+      "variant": "faster",
+      "players": 3,
+      "smart": 393.3,
+      "plain": 353.1
+    },
+    {
+      "variant": "faster",
+      "players": 4,
+      "smart": 282.2,
+      "plain": 257.8
+    },
+    {
+      "variant": "faster",
+      "players": 5,
+      "smart": 219.1,
+      "plain": 214.1
+    },
+    {
+      "variant": "both",
+      "players": 2,
+      "smart": 433.8,
+      "plain": 373.4
+    },
+    {
+      "variant": "both",
+      "players": 3,
+      "smart": 277.3,
+      "plain": 282.6
+    },
+    {
+      "variant": "both",
+      "players": 4,
+      "smart": 196,
+      "plain": 185.5
+    },
+    {
+      "variant": "both",
+      "players": 5,
+      "smart": 173.1,
+      "plain": 142.3
+    }
+  ]
+}
