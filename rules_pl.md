@@ -13,7 +13,7 @@ Gra jest dla 2–5 graczy.
 - plansza [Hayabusa](https://github.com/bsulkowski/hayabusa) (wewnętrzny Układ Słoneczny),
 - pionki planet: Ziemi i Marsa,
 - pionek promu dla każdego gracza i znacznik prędkości,
-- pionki placówek: po 24 białe, żółte i pomarańczowe, oraz pierścienie: 20 czerwonych i 10 fioletowych,
+- pionki placówek: po 25 białych, żółtych i pomarańczowych, oraz pierścienie: 20 czerwonych i 10 fioletowych,
 - trzy kości k6 dla każdego gracza – zbiorniki paliwa,
 - kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,

@@ -13,7 +13,7 @@ The game is for 2–5 players.
 - the [Hayabusa](https://github.com/bsulkowski/hayabusa) board (the inner Solar System),
 - planet pieces: the Earth and Mars,
 - a shuttle piece for each player and a speed marker,
-- outpost pieces: 24 each of white, yellow and orange, and rings: 20 red and 10 purple,
+- outpost pieces: 25 each of white, yellow and orange, and rings: 20 red and 10 purple,
 - three d6 for each player – the fuel tanks,
 - a d12 and a d8 – for drawing outposts,
 - the Master of the Spheres token,
