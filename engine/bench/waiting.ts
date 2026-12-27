@@ -187,30 +187,37 @@ function charts(study: Study, { games, rows }: { games: number; rows: Row[] }) {
   );
 
   // Small multiples: a row per number of players, a column per snapshot or setting.
-  const [W, H, GX, GY, L, T] = [215, 120, 22, 44, 104, 92];
+  // The bars count outposts, mean per game, on one scale in the whole chart; the
+  // rows are as tall as their numbers need.
+  const [W, UNIT, GX, GY, L, T] = [215, 20, 22, 44, 104, 92];
   const width = L + columns.length * (W + GX);
-  const height = T + PLAYERS.length * (H + GY) + 18;
-  const top = 10 * Math.ceil(Math.max(...columns.flatMap((c) => PLAYERS.flatMap((p) => c.row(p).bins))) / 10);
+  /** Outposts per game in a bar. */
+  const count = (p: number, share: number) => (share / 100) * 6 * p;
+  const tops = PLAYERS.map((p) => Math.ceil(Math.max(...columns.flatMap((c) => c.row(p).bins.map((v) => count(p, v))))));
+  const height = T + tops.reduce((sum, n) => sum + n * UNIT + GY, 0) + 18;
   const step = W / bins;
   const s: string[] = [];
   const text = (x: number, y: number, t: string, extra = '') => s.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" ${extra}>${t}</text>`);
   text(16, 26, study === AGENTS ? `How long the standing outposts have waited after ${SNAPSHOTS[0]} rounds` : 'How long the standing outposts have waited', 'font-size="17" font-weight="600" fill="#0b0b0b"');
-  text(16, 46, `% of the standing outposts of all ${games} games together. Each bar covers ${BIN} rounds of waiting, from its left edge (0–2, 3–5, …). Navigator at every seat, raises by the rules.`);
+  text(16, 46, `Number of standing outposts, mean per game (${games} games). Each bar covers ${BIN} rounds of waiting, from its left edge (0–2, 3–5, …). Navigator at every seat, raises by the rules.`);
   text(16, 62, 'Dashed line: the longest wait possible, an outpost standing since setup.');
   columns.forEach((c, i) => text(L + i * (W + GX), T - 8, c.title, 'font-weight="600" fill="#0b0b0b"'));
+  let y0 = T - GY;
   PLAYERS.forEach((p, row) => {
-    const y0 = T + row * (H + GY) + H;
+    const H = tops[row] * UNIT;
+    y0 += GY + H;
     text(16, y0 - H / 2, `${p} players`, 'font-weight="600" fill="#0b0b0b"');
+    text(16, y0 - H / 2 + 15, `${6 * p} outposts`);
     columns.forEach((c, i) => {
       const x0 = L + i * (W + GX);
       const data = c.row(p);
-      for (let g = 10; g <= top; g += 10) {
-        const y = y0 - (g / top) * H;
+      for (let g = 1; g <= tops[row]; g++) {
+        const y = y0 - g * UNIT;
         s.push(`<line x1="${x0}" x2="${x0 + W}" y1="${y}" y2="${y}" stroke="#e1e0d9"/>`);
         if (i === 0) text(x0 - 5, y + 4, String(g), 'text-anchor="end"');
       }
       data.bins.forEach((v, b) => {
-        if (v > 0) s.push(`<rect x="${(x0 + b * step + 1).toFixed(1)}" y="${(y0 - (v / top) * H).toFixed(1)}" width="${(step - 2).toFixed(1)}" height="${((v / top) * H).toFixed(1)}" fill="#2a78d6"><title>${b * BIN}–${b * BIN + BIN - 1} rounds: ${v}%</title></rect>`);
+        if (v > 0) s.push(`<rect x="${(x0 + b * step + 1).toFixed(1)}" y="${(y0 - count(p, v) * UNIT).toFixed(1)}" width="${(step - 2).toFixed(1)}" height="${(count(p, v) * UNIT).toFixed(1)}" fill="#2a78d6"><title>${b * BIN}–${b * BIN + BIN - 1} rounds: ${count(p, v).toFixed(2)} outposts per game (${v}%)</title></rect>`);
       });
       const cap = x0 + ((data.round + 1) / BIN) * step;
       s.push(`<line x1="${cap.toFixed(1)}" x2="${cap.toFixed(1)}" y1="${y0 - H}" y2="${y0}" stroke="#898781" stroke-dasharray="3 3"/>`);

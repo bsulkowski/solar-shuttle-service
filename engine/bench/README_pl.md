@@ -71,7 +71,7 @@ Czy czekanie stabilizuje się, gdy gra trwa dłużej? `npm run waiting` (40 part
 
 ![Histogramy czasu czekania po 30, 40, 50 i 60 rundach dla 2–5 graczy](results/waiting.svg)
 
-Słupki obejmują stojące placówki ze wszystkich 40 partii razem; każdy to 3 rundy czekania (ten zaczynający się przy 36: 36–38 rund). Po 30 / 40 / 50 / 60 rundach:
+Słupki pokazują liczbę stojących placówek, średnio na partię (jest ich 6 na gracza); każdy to 3 rundy czekania (ten zaczynający się przy 36: 36–38 rund). Po 30 / 40 / 50 / 60 rundach:
 
 | Gracze | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|

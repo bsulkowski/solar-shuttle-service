@@ -71,7 +71,7 @@ Does the waiting settle down when the game goes on? `npm run waiting` (40 games 
 
 ![Histograms of the rounds waited after 30, 40, 50 and 60 rounds, for 2–5 players](results/waiting.svg)
 
-The bars take the standing outposts of all 40 games together; each covers 3 rounds of waiting (the one starting at 36: 36–38 rounds). After 30 / 40 / 50 / 60 rounds:
+The bars show the number of standing outposts, mean per game (there are 6 per player); each covers 3 rounds of waiting (the one starting at 36: 36–38 rounds). After 30 / 40 / 50 / 60 rounds:
 
 | Players | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
