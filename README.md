@@ -4,7 +4,7 @@
 
 A board game about the early days of space travel in the inner Solar System – pulp in style, hard science fiction in its mechanics. Played on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board.
 
-Work in progress – see the [rules draft](rules.md), the [design notes](notes.md), the [game world](world.md) and the [random events](events.md).
+Work in progress – see the [rules draft](rules.md), the [design notes](notes.md), the [game world](world.md) and the [random events](events.md). The [rules engine](engine/README.md) is a reference implementation of the rules in TypeScript.
 
 ## Revision History
 
@@ -21,4 +21,4 @@ Work in progress – see the [rules draft](rules.md), the [design notes](notes.m
 
 ## Licence
 
-[CC BY 4.0](LICENSE) – © 2026 Bartosz Sułkowski
+[CC BY 4.0](LICENSE) – © 2026 Bartosz Sułkowski. The code of the rules engine is under the [MIT License](engine/LICENSE).

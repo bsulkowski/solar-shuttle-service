@@ -1,0 +1,219 @@
+// The rules as the engine plays them: setup, rounds, docking, fuel and payments.
+
+import assert from 'node:assert/strict';
+import { describe, it } from 'node:test';
+
+import { navigator } from '../src/agents/navigator.ts';
+import { randomAgent } from '../src/agents/random.ts';
+import { drawOutpost, outpostAt } from '../src/core.ts';
+import { drive, playRound, runGame } from '../src/engine.ts';
+import { fare } from '../src/fares.ts';
+import { DIRS, ZERO, beltField, beltHex, earthHex, equals, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
+import { FULL_TANK, ROUNDS, createGame, force, type GameState } from '../src/state.ts';
+import { agent, recorder, script, stayer } from './helpers.ts';
+
+/** A 2-player game with no outposts but the given ones. */
+function bare(outposts: { hex: Hex; level: number }[] = []): GameState {
+  const state = createGame({ players: 2, seed: 7 });
+  state.outposts = outposts.map((o) => ({ ...o }));
+  return state;
+}
+
+function rounds(state: GameState, agents: Parameters<typeof drive>[2], n: number, onEvent = recorder().onEvent) {
+  for (let i = 0; i < n; i++) drive(playRound(state, onEvent), state, agents);
+}
+
+describe('setup', () => {
+  it('places the planets at 1 o’clock and the shuttles at the station with full tanks', () => {
+    const s = createGame({ players: 3, seed: 1 });
+    assert.equal(hourOf(s.earth), 1);
+    assert.equal(ring(s.mars), 3);
+    assert.equal(hourOf(s.mars), 1);
+    assert.equal(s.counter, 1);
+    for (const sh of s.shuttles) {
+      assert.ok(equals(sh.pos, s.earth) && sh.atStation && sh.licence);
+      assert.deepEqual([sh.fuel, sh.credits, sh.v], [FULL_TANK, 0, ZERO]);
+    }
+  });
+
+  it('draws 6 outposts per player, two of each colour, on distinct belt hexes', () => {
+    for (let players = 2; players <= 5; players++) {
+      const s = createGame({ players, seed: players });
+      assert.equal(s.outposts.length, 6 * players);
+      for (const level of [0, 1, 2]) assert.equal(s.outposts.filter((o) => o.level === level).length, 2 * players);
+      assert.equal(new Set(s.outposts.map((o) => `${o.hex.q},${o.hex.r}`)).size, 6 * players);
+      assert.ok(s.outposts.every((o) => beltField(o.hex)));
+    }
+  });
+
+  it('rejects other numbers of players', () => {
+    assert.throws(() => createGame({ players: 1 }));
+    assert.throws(() => createGame({ players: 6 }));
+    assert.throws(() => createGame({ players: 3, firstMaster: 3 }));
+  });
+
+  it('rolls again on a 4 in an odd sector and on a hex with an outpost', () => {
+    const s = bare([{ hex: beltHex(12, 1)!, level: 0 }]);
+    force(s, 1, 4, 12, 1, 3, 3);
+    const o = drawOutpost(s, 0);
+    assert.ok(equals(o.hex, beltHex(3, 3)!));
+    assert.equal(s.forced.length, 0);
+  });
+});
+
+describe('rounds', () => {
+  it('last 30 rounds: the Earth orbits 5 times, the counter turns to 6, the token goes left', () => {
+    const { events, onEvent } = recorder();
+    const s = createGame({ players: 3, seed: 3, firstMaster: 1 });
+    const out = runGame(s, stayer, { onEvent });
+    assert.equal(out.rounds, ROUNDS);
+    const neutral = events.flatMap((e) => (e.type === 'neutral-turn' ? [e] : []));
+    assert.equal(neutral.length, 30);
+    assert.deepEqual(neutral.slice(0, 7).map((e) => hourOf(e.earth)), [11, 9, 7, 5, 3, 1, 11]);
+    assert.deepEqual(
+      neutral.filter((e, i) => e.counter !== (neutral[i - 1]?.counter ?? 1)).map((e) => e.round),
+      [6, 12, 18, 24, 30],
+    );
+    assert.equal(neutral.at(-1)!.counter, 6);
+    assert.deepEqual(neutral.slice(0, 3).map((e) => [e.by, e.master]), [[1, 2], [2, 0], [0, 1]]);
+    // The new holder plays first, the Master who did the neutral turn last.
+    const firstRound = events.filter((e) => e.type === 'turn' && e.round === 1).map((e) => (e.type === 'turn' ? e.player : -1));
+    assert.deepEqual(firstRound, [2, 0, 1]);
+  });
+
+  it('raise the fares in sectors h and h+1 when the Earth is at h o’clock', () => {
+    const s = bare([10, 11, 12, 1].map((sector) => ({ hex: beltHex(sector, 2)!, level: 0 })));
+    rounds(s, stayer, 1); // the Earth moves to 11 o'clock
+    assert.deepEqual(s.outposts.map((o) => o.level), [0, 1, 1, 0]);
+    rounds(s, stayer, 5); // back at 1 o'clock: sectors 1 and 2
+    assert.deepEqual(s.outposts.map((o) => o.level), [1, 1, 1, 1]);
+  });
+
+  it('move a shuttle at the station together with the Earth', () => {
+    const s = bare();
+    rounds(s, stayer, 2);
+    assert.ok(s.shuttles.every((sh) => sh.atStation && equals(sh.pos, s.earth)));
+    assert.equal(hourOf(s.earth), 9);
+  });
+});
+
+describe('flights and docking', () => {
+  it('Earth → belt 11/5 services the outpost at the raised fare and draws a new one at 10', () => {
+    const target = beltHex(11, 5)!;
+    const s = bare([{ hex: target, level: 2 }]);
+    s.earth = earthHex(3); // after the first neutral turn the Earth is at 1 o'clock
+    s.shuttles.forEach((sh) => (sh.pos = s.earth));
+    const { events, onEvent } = recorder();
+    force(s, 6, 6); // the new outpost: belt 6/6
+    rounds(s, script(0, [['NW', null], [null, null], [null, 'SE']]), 3, onEvent);
+    const sh = s.shuttles[0];
+    assert.ok(equals(sh.pos, target) && equals(sh.v, ZERO));
+    assert.equal(sh.fuel, FULL_TANK - 2);
+    // Sector 11 was raised once on the way (round 2, the Earth at 11 o'clock): orange → white with a red ring.
+    assert.equal(sh.credits, fare(3));
+    assert.equal(outpostAt(s, target), undefined);
+    assert.deepEqual(s.outposts.map((o) => [o.hex, o.level]), [[beltHex(6, 6), 0]]);
+    assert.ok(events.some((e) => e.type === 'service' && e.fare === 20));
+  });
+
+  it('services an outpost on a touch-and-go stop and flies on', () => {
+    const at = beltHex(5, 5)!;
+    const s = bare([{ hex: at, level: 1 }]);
+    Object.assign(s.shuttles[1], { pos: at, v: DIRS.E, fuel: 10, atStation: false });
+    force(s, 8, 8);
+    rounds(s, script(1, [['W', 'E']]), 1);
+    const sh = s.shuttles[1];
+    assert.deepEqual([sh.credits, sh.fuel, sh.v, sh.stats.services], [13, 8, DIRS.E, 1]);
+  });
+
+  it('pays nothing and leaves the outpost without the licence card', () => {
+    const at = beltHex(5, 5)!;
+    const s = bare([{ hex: at, level: 1 }]);
+    Object.assign(s.shuttles[1], { pos: at, v: DIRS.E, fuel: 10, atStation: false, licence: false });
+    const { events, onEvent } = recorder();
+    rounds(s, script(1, [['W', null]]), 1, onEvent);
+    assert.equal(s.shuttles[1].credits, 0);
+    assert.ok(outpostAt(s, at));
+    assert.ok(events.some((e) => e.type === 'unlicensed'));
+  });
+
+  it('refuels to full and returns the licence card on docking at the Earth', () => {
+    const s = bare();
+    s.earth = earthHex(5); // the Earth at 3 o'clock in round 1, as in the board's example route
+    s.shuttles.forEach((sh) => (sh.pos = s.earth));
+    Object.assign(s.shuttles[0], { pos: beltHex(11, 5)!, atStation: false, fuel: 5, licence: false });
+    rounds(s, script(0, [['SE', null], [null, null], [null, 'NW']]), 3);
+    const sh = s.shuttles[0];
+    assert.ok(equals(sh.pos, s.earth) && sh.atStation && sh.licence);
+    assert.equal(sh.fuel, FULL_TANK);
+    assert.equal(sh.stats.earthReturns, 1);
+  });
+});
+
+describe('fuel', () => {
+  it('a stop on an inner ring with less than 4 brings the emergency delivery, and the licence is handed in', () => {
+    const s = bare();
+    const from = ringHexes(3)[4];
+    Object.assign(s.shuttles[1], { pos: from, v: DIRS.SE, fuel: 1, atStation: false });
+    const { events, onEvent } = recorder();
+    const brake = (['E', 'NE', 'NW', 'W', 'SW', 'SE'] as const).find((d) => equals(DIRS[d], { q: 0, r: -1 }))!;
+    rounds(s, script(1, [[brake, null]]), 1, onEvent);
+    const sh = s.shuttles[1];
+    assert.deepEqual([sh.fuel, sh.licence, sh.stats.deliveries], [4, false, 1]);
+    assert.ok(events.some((e) => e.type === 'delivery'));
+  });
+
+  it('a full turn of stopover in the belt gives 1 unit, up to 18', () => {
+    const s = bare();
+    Object.assign(s.shuttles[0], { pos: beltHex(2, 2)!, atStation: false, fuel: 16 });
+    rounds(s, stayer, 4);
+    assert.equal(s.shuttles[0].fuel, 18);
+    assert.equal(s.shuttles[0].stats.emergencyRefuels, 2);
+  });
+
+  it('no emergency refuelling on the inner rings', () => {
+    const s = bare();
+    Object.assign(s.shuttles[0], { pos: ringHexes(3)[0], atStation: false, fuel: 6 });
+    rounds(s, stayer, 3);
+    assert.equal(s.shuttles[0].fuel, 6);
+  });
+
+  it('a decision with one option is not asked: an empty tank in the belt', () => {
+    const s = bare();
+    Object.assign(s.shuttles[0], { pos: beltHex(2, 2)!, atStation: false, fuel: 0 });
+    const asked: number[] = [];
+    rounds(s, agent((d, st) => (asked.push(d.player), stayer.decide(d, st))), 1);
+    assert.ok(!asked.includes(0));
+    assert.equal(s.shuttles[0].fuel, 1);
+  });
+});
+
+describe('whole games', () => {
+  it('random play keeps every rule invariant and is reproducible', () => {
+    for (let players = 2; players <= 5; players++) {
+      for (let seed = 0; seed < 25; seed++) {
+        const s = createGame({ players, seed });
+        let paid = 0;
+        const out = runGame(s, randomAgent(1000 + seed), {
+          onEvent: (e) => {
+            if (e.type === 'service') paid += e.fare;
+            for (const sh of s.shuttles) {
+              assert.ok(sh.fuel >= length(sh.v) && sh.fuel <= FULL_TANK, 'fuel within 0–18 and at least the speed');
+              assert.ok(ring(sh.pos) >= 2 && ring(sh.pos) <= 6);
+            }
+            if (e.type !== 'service') assert.equal(s.outposts.length, 6 * players); // the new one follows the service
+          },
+        });
+        assert.equal(out.rounds, ROUNDS);
+        assert.equal(out.credits.reduce((a, b) => a + b, 0), paid);
+        assert.deepEqual(runGame(createGame({ players, seed }), randomAgent(1000 + seed)), out);
+      }
+    }
+  });
+
+  it('the Navigator earns credits and comes home', () => {
+    const out = runGame(createGame({ players: 2, seed: 5 }), navigator());
+    assert.ok(out.credits.every((c) => c > 0));
+    assert.ok(out.stats.every((st) => st.services > 0));
+  });
+});

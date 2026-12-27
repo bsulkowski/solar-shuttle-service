@@ -1,0 +1,27 @@
+{
+  "name": "s3-engine",
+  "version": "0.1.0",
+  "description": "Reference implementation of the rules of S³: Solar Shuttle Service, a board game on the Hayabusa board of the inner Solar System.",
+  "license": "MIT",
+  "author": "Bartosz Sułkowski (https://bsulkowski.pl)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bsulkowski/solar-shuttle-service.git",
+    "directory": "engine"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
+    "baselines": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/baselines.ts"
+  }
+}

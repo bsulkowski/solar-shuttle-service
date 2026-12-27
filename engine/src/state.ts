@@ -1,0 +1,130 @@
+// The game state as plain data, and a new game set up by the rules ("Setup").
+// The engine changes the state in place as the game runs; copy it with
+// structuredClone to keep a position.
+
+import { drawOutpost } from './core.ts';
+import type { GameEvent } from './events.ts';
+import { ZERO, earthHex, hexAtHour, type Hex } from './hex.ts';
+import { createRng, type Rng } from './random.ts';
+
+/** Full tanks: three d6 showing 6. */
+export const FULL_TANK = 18;
+/** The emergency delivery from the Earth tops the fuel up to this. */
+export const DELIVERY = 4;
+/** Emergency refuelling in the belt, per full turn of stopover. */
+export const EMERGENCY_REFUEL = 1;
+/** The game ends with the round in which the orbit counter shows this. */
+export const LAST_ORBIT = 6;
+/** Rounds in a game: 5 orbits of the Earth, 6 rounds each. */
+export const ROUNDS = 30;
+export const MIN_PLAYERS = 2;
+export const MAX_PLAYERS = 5;
+/** Outposts each player draws at setup, by fare level: two white, two yellow, two orange. */
+export const SETUP_LEVELS: readonly number[] = [0, 0, 1, 1, 2, 2];
+
+export interface Outpost {
+  hex: Hex;
+  /** Fare level, 0–8: see fares.ts. */
+  level: number;
+}
+
+/** Counters for the baselines; not part of the rules. */
+export interface PlayerStats {
+  services: number;
+  earned: number;
+  /** Dockings at the Earth's station after having left it. */
+  earthReturns: number;
+  deliveries: number;
+  emergencyRefuels: number;
+  /** Dockings on an outpost without the licence card. */
+  unlicensed: number;
+}
+
+export interface Shuttle {
+  pos: Hex;
+  /** Own velocity: the speed marker. */
+  v: Hex;
+  fuel: number;
+  credits: number;
+  /** Holds the outpost service licence card. */
+  licence: boolean;
+  /** On the Earth's station space. */
+  atStation: boolean;
+  stats: PlayerStats;
+}
+
+export interface GameState {
+  /** The round being played, from 1; 0 before the first. */
+  round: number;
+  /** The Earth orbit counter, 1–6. */
+  counter: number;
+  /** Seat holding the Master of the Spheres token. */
+  master: number;
+  earth: Hex;
+  mars: Hex;
+  outposts: Outpost[];
+  /** By seat; seat i + 1 sits to the left of seat i. */
+  shuttles: Shuttle[];
+  rng: Rng;
+  /** Die results to use before the generator's, for tests: see force(). */
+  forced: number[];
+  over: boolean;
+}
+
+export interface GameOptions {
+  /** 2–5, default 4. */
+  players?: number;
+  seed?: number;
+  /** Seat of the first Master of the Spheres (the first to point to north), default 0 (#P14). */
+  firstMaster?: number;
+  onEvent?: (event: GameEvent) => void;
+}
+
+export function newStats(): PlayerStats {
+  return { services: 0, earned: 0, earthReturns: 0, deliveries: 0, emergencyRefuels: 0, unlicensed: 0 };
+}
+
+/** A new game, set up by the rules: planets at 1 o'clock, shuttles at the station, outposts drawn. */
+export function createGame(options: GameOptions = {}): GameState {
+  const players = options.players ?? 4;
+  if (!Number.isInteger(players) || players < MIN_PLAYERS || players > MAX_PLAYERS) {
+    throw new RangeError(`the game is for ${MIN_PLAYERS}–${MAX_PLAYERS} players, not ${players}`);
+  }
+  const master = options.firstMaster ?? 0;
+  if (!Number.isInteger(master) || master < 0 || master >= players) throw new RangeError(`no seat ${master}`);
+  const earth = earthHex(1);
+  const state: GameState = {
+    round: 0,
+    counter: 1,
+    master,
+    earth,
+    mars: hexAtHour(3, 1)!,
+    outposts: [],
+    shuttles: Array.from({ length: players }, () => ({
+      pos: earth,
+      v: ZERO,
+      fuel: FULL_TANK,
+      credits: 0,
+      licence: true,
+      atStation: true,
+      stats: newStats(),
+    })),
+    rng: createRng(options.seed ?? 0),
+    forced: [],
+    over: false,
+  };
+  // The Master starts, then the others to the left; each draws all six in turn (#P1).
+  for (let i = 0; i < players; i++) {
+    const seat = (master + i) % players;
+    for (const level of SETUP_LEVELS) {
+      const o = drawOutpost(state, level);
+      options.onEvent?.({ type: 'setup-outpost', player: seat, hex: o.hex, level });
+    }
+  }
+  return state;
+}
+
+/** Makes the next die rolls give these results, in order (d12 and d8 alternately when drawing outposts). */
+export function force(state: GameState, ...results: number[]): void {
+  state.forced.push(...results);
+}

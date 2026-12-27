@@ -1,0 +1,537 @@
+{
+  "games": 100,
+  "results": [
+    {
+      "agent": "random",
+      "players": 2,
+      "games": 100,
+      "msPerGame": 1,
+      "credits": {
+        "mean": 13.9,
+        "p10": 0,
+        "median": 0,
+        "p90": 45
+      },
+      "spread": {
+        "mean": 19.7,
+        "p10": 0,
+        "median": 16,
+        "p90": 50
+      },
+      "creditsBySeat": [
+        16.5,
+        11.3
+      ],
+      "services": {
+        "mean": 0.6,
+        "p10": 0,
+        "median": 0,
+        "p90": 2
+      },
+      "meanFare": 22.2,
+      "fares": {
+        "10": 3.2,
+        "13": 12,
+        "16": 20.8,
+        "20": 20.8,
+        "25": 24.8,
+        "32": 9.6,
+        "40": 8,
+        "50": 0.8
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 0.1,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "playersWithDelivery": 44.5,
+      "deliveries": {
+        "mean": 1,
+        "p10": 0,
+        "median": 0,
+        "p90": 3
+      },
+      "emergencyRefuels": {
+        "mean": 9.1,
+        "p10": 6,
+        "median": 10,
+        "p90": 12
+      },
+      "unlicensed": {
+        "mean": 0.4,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      }
+    },
+    {
+      "agent": "random",
+      "players": 3,
+      "games": 100,
+      "msPerGame": 0,
+      "credits": {
+        "mean": 21,
+        "p10": 0,
+        "median": 16,
+        "p90": 53
+      },
+      "spread": {
+        "mean": 34.6,
+        "p10": 0,
+        "median": 33,
+        "p90": 66
+      },
+      "creditsBySeat": [
+        19.3,
+        23.8,
+        20
+      ],
+      "services": {
+        "mean": 1,
+        "p10": 0,
+        "median": 1,
+        "p90": 2
+      },
+      "meanFare": 21.7,
+      "fares": {
+        "10": 4.1,
+        "13": 14.1,
+        "16": 21,
+        "20": 22.1,
+        "25": 19.7,
+        "32": 11.7,
+        "40": 5.9,
+        "50": 1.4
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 0.1,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "playersWithDelivery": 42.3,
+      "deliveries": {
+        "mean": 1,
+        "p10": 0,
+        "median": 0,
+        "p90": 3
+      },
+      "emergencyRefuels": {
+        "mean": 9.2,
+        "p10": 6,
+        "median": 10,
+        "p90": 12
+      },
+      "unlicensed": {
+        "mean": 0.8,
+        "p10": 0,
+        "median": 0,
+        "p90": 4
+      }
+    },
+    {
+      "agent": "random",
+      "players": 4,
+      "games": 100,
+      "msPerGame": 0,
+      "credits": {
+        "mean": 27.9,
+        "p10": 0,
+        "median": 20,
+        "p90": 67
+      },
+      "spread": {
+        "mean": 55.7,
+        "p10": 25,
+        "median": 53,
+        "p90": 96
+      },
+      "creditsBySeat": [
+        30.2,
+        25.5,
+        29.7,
+        26
+      ],
+      "services": {
+        "mean": 1.3,
+        "p10": 0,
+        "median": 1,
+        "p90": 3
+      },
+      "meanFare": 22.3,
+      "fares": {
+        "10": 5.8,
+        "13": 13.2,
+        "16": 16.6,
+        "20": 24.6,
+        "25": 17.2,
+        "32": 13.6,
+        "40": 7.4,
+        "50": 1.6
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 0.1,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "playersWithDelivery": 39.5,
+      "deliveries": {
+        "mean": 1,
+        "p10": 0,
+        "median": 0,
+        "p90": 3
+      },
+      "emergencyRefuels": {
+        "mean": 9.3,
+        "p10": 6,
+        "median": 10,
+        "p90": 12
+      },
+      "unlicensed": {
+        "mean": 0.8,
+        "p10": 0,
+        "median": 0,
+        "p90": 4
+      }
+    },
+    {
+      "agent": "random",
+      "players": 5,
+      "games": 100,
+      "msPerGame": 0,
+      "credits": {
+        "mean": 33.1,
+        "p10": 0,
+        "median": 25,
+        "p90": 76
+      },
+      "spread": {
+        "mean": 66.2,
+        "p10": 32,
+        "median": 67,
+        "p90": 94
+      },
+      "creditsBySeat": [
+        31.3,
+        33.6,
+        30,
+        34.8,
+        36
+      ],
+      "services": {
+        "mean": 1.5,
+        "p10": 0,
+        "median": 1,
+        "p90": 3
+      },
+      "meanFare": 22,
+      "fares": {
+        "10": 6.5,
+        "13": 12.9,
+        "16": 18,
+        "20": 21.9,
+        "25": 18.4,
+        "32": 14.5,
+        "40": 7,
+        "50": 0.8
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 0.1,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "playersWithDelivery": 44.2,
+      "deliveries": {
+        "mean": 1,
+        "p10": 0,
+        "median": 0,
+        "p90": 3
+      },
+      "emergencyRefuels": {
+        "mean": 9.2,
+        "p10": 6,
+        "median": 10,
+        "p90": 12
+      },
+      "unlicensed": {
+        "mean": 1.2,
+        "p10": 0,
+        "median": 0,
+        "p90": 5
+      }
+    },
+    {
+      "agent": "navigator",
+      "players": 2,
+      "games": 100,
+      "msPerGame": 471,
+      "credits": {
+        "mean": 198.7,
+        "p10": 160,
+        "median": 199,
+        "p90": 240
+      },
+      "spread": {
+        "mean": 39.7,
+        "p10": 11,
+        "median": 36,
+        "p90": 82
+      },
+      "creditsBySeat": [
+        199.9,
+        197.5
+      ],
+      "services": {
+        "mean": 10.4,
+        "p10": 8,
+        "median": 10,
+        "p90": 13
+      },
+      "meanFare": 19.1,
+      "fares": {
+        "10": 11,
+        "13": 18.5,
+        "16": 18.2,
+        "20": 25.7,
+        "25": 15.5,
+        "32": 9.1,
+        "40": 1.7,
+        "50": 0.2
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1
+      },
+      "playersWithDelivery": 0.5,
+      "deliveries": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "emergencyRefuels": {
+        "mean": 1.5,
+        "p10": 0,
+        "median": 1,
+        "p90": 3
+      },
+      "unlicensed": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      }
+    },
+    {
+      "agent": "navigator",
+      "players": 3,
+      "games": 100,
+      "msPerGame": 822,
+      "credits": {
+        "mean": 202.5,
+        "p10": 154,
+        "median": 200,
+        "p90": 255
+      },
+      "spread": {
+        "mean": 72.8,
+        "p10": 25,
+        "median": 72,
+        "p90": 121
+      },
+      "creditsBySeat": [
+        206.8,
+        196.4,
+        204.2
+      ],
+      "services": {
+        "mean": 10.8,
+        "p10": 8,
+        "median": 11,
+        "p90": 13
+      },
+      "meanFare": 18.8,
+      "fares": {
+        "10": 12.3,
+        "13": 18.3,
+        "16": 20.2,
+        "20": 24.9,
+        "25": 14.1,
+        "32": 8.5,
+        "40": 1.6,
+        "50": 0.1
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1
+      },
+      "playersWithDelivery": 0.3,
+      "deliveries": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "emergencyRefuels": {
+        "mean": 1.6,
+        "p10": 0,
+        "median": 2,
+        "p90": 3
+      },
+      "unlicensed": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      }
+    },
+    {
+      "agent": "navigator",
+      "players": 4,
+      "games": 100,
+      "msPerGame": 1036,
+      "credits": {
+        "mean": 210.6,
+        "p10": 160,
+        "median": 212,
+        "p90": 262
+      },
+      "spread": {
+        "mean": 86.1,
+        "p10": 37,
+        "median": 81,
+        "p90": 144
+      },
+      "creditsBySeat": [
+        212.4,
+        201,
+        213.6,
+        215.3
+      ],
+      "services": {
+        "mean": 11.3,
+        "p10": 9,
+        "median": 11,
+        "p90": 14
+      },
+      "meanFare": 18.7,
+      "fares": {
+        "10": 13,
+        "13": 19.5,
+        "16": 21.1,
+        "20": 21.9,
+        "25": 13.8,
+        "32": 8.6,
+        "40": 1.9,
+        "50": 0.2
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1
+      },
+      "playersWithDelivery": 0.8,
+      "deliveries": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "emergencyRefuels": {
+        "mean": 1.6,
+        "p10": 0,
+        "median": 2,
+        "p90": 3
+      },
+      "unlicensed": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      }
+    },
+    {
+      "agent": "navigator",
+      "players": 5,
+      "games": 100,
+      "msPerGame": 1424,
+      "credits": {
+        "mean": 215.9,
+        "p10": 162,
+        "median": 214,
+        "p90": 271
+      },
+      "spread": {
+        "mean": 111.7,
+        "p10": 65,
+        "median": 108,
+        "p90": 168
+      },
+      "creditsBySeat": [
+        212.3,
+        200.9,
+        224.7,
+        222.9,
+        219
+      ],
+      "services": {
+        "mean": 11.7,
+        "p10": 9,
+        "median": 12,
+        "p90": 15
+      },
+      "meanFare": 18.5,
+      "fares": {
+        "10": 15.2,
+        "13": 19.2,
+        "16": 19.7,
+        "20": 22,
+        "25": 13.5,
+        "32": 8.5,
+        "40": 1.9,
+        "50": 0.1
+      },
+      "maxFare": 50,
+      "earthReturns": {
+        "mean": 1,
+        "p10": 1,
+        "median": 1,
+        "p90": 1
+      },
+      "playersWithDelivery": 1.6,
+      "deliveries": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      },
+      "emergencyRefuels": {
+        "mean": 1.8,
+        "p10": 0,
+        "median": 2,
+        "p90": 3
+      },
+      "unlicensed": {
+        "mean": 0,
+        "p10": 0,
+        "median": 0,
+        "p90": 0
+      }
+    }
+  ]
+}
