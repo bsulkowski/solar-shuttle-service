@@ -18,7 +18,7 @@ Gra jest dla 2–5 graczy. Całą partię, z opisem ciekawszych sytuacji, pokazu
 - kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,
 - kość k12 – licznik okrążeń Ziemi,
-- karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
+- karta licencji przewoźnika na obsługę placówek dla każdego gracza – ze skrótem stawek ([arkusz do druku](cards/cards_pl.pdf), razem z kartą tytułową gry),
 - żetony solarnych kredytów: 25 × 1, 20 × 5, 25 × 20 i 20 × 100.
 
 ## Przygotowanie
@@ -81,7 +81,7 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 
 ## Stawki
 
-Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Ta sama tabela jest na karcie licencji.
+Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Stawki do 64, w kolejności podbijania, są też na karcie licencji.
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|

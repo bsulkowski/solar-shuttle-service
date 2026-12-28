@@ -76,7 +76,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji jako tabela 3 × 4, a na karcie licencji – tylko do 64, bo wyższe w praktyce się nie zdarzają – jako kolorowe koła z pierścieniami, połączone strzałkami w kolejności podbijania. Tabela:
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|

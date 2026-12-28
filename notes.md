@@ -76,7 +76,7 @@ The current version of the rules is a draft for the first playtests: without ran
   - every ~4 years of game time (18 rounds) – fares double.
 - Purpose: a single forgotten outpost at the "end" of the asteroid belt eventually becomes relatively tempting to visit.
 - Lore of the fare raises and how to explain it in the rulebook: [world.md](world.md#fare-raises).
-- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook and on the licence card as a 3 × 4 table:
+- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook as a 3 × 4 table, on the licence card – only up to 64, as higher ones do not happen in practice – as coloured circles with rings, linked by arrows in the order of raising. The table:
 
 | Piece | no ring | red ring | purple ring | both rings |
 |-------|---------|----------|-------------|------------|

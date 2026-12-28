@@ -18,7 +18,7 @@ The game is for 2–5 players. A whole game, with the more interesting situation
 - a d12 and a d8 – for drawing outposts,
 - the Master of the Spheres token,
 - a d12 – the Earth orbit counter,
-- an outpost service licence card for each player – with the fare table,
+- a carrier licence card for servicing outposts for each player – with a summary of the fares ([sheet for printing](cards/cards.pdf), together with the title card of the game),
 - Solar Credit tokens: 25 × 1, 20 × 5, 25 × 20 and 20 × 100.
 
 ## Setup
@@ -81,7 +81,7 @@ Examples: a hop of 1 hex (+1, move, −1) costs 2; accelerating from a standstil
 
 ## Fares
 
-An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The same table is on the licence card.
+An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The fares up to 64, in the order of raising, are on the licence card too.
 
 | Piece | no ring | red ring | purple ring | both rings |
 |-------|---------|----------|-------------|------------|
