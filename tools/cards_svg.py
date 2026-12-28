@@ -1,5 +1,6 @@
-"""Generator of the card sheet: one A4 page to cut into 6 cards of 95 x 90 mm,
-five carrier licences with the fare table and the title card of the game.
+"""Generator of the card sheet: one A4 page to cut into 6 cards of 95 x 94 mm:
+five carrier licences, with the fares and room for the fuel dice, and the title
+card of the game.
 
 For both languages (EN, PL) it writes:
   cards/cards[_pl].svg  - the sheet
@@ -24,7 +25,7 @@ RULES_VERSION = "0.6"
 
 # --- sheet (millimetres) -----------------------------------------------------
 PAGE_W, PAGE_H = 210, 297
-CARD_W, CARD_H = 95, 90
+CARD_W, CARD_H = 95, 94
 LEFT, TOP = (PAGE_W - 2 * CARD_W) / 2, (PAGE_H - 3 * CARD_H) / 2
 EDGE = 3.5                              # white edge around the frame: room for an uneven cut
 W, H = CARD_W - 2 * EDGE, CARD_H - 2 * EDGE     # the frame; cards are drawn in its coordinates
@@ -40,12 +41,10 @@ FARES = [10, 13, 16, 20, 25, 32, 40, 50, 64]    # higher ones do not happen in p
 
 REPO = "https://github.com/bsulkowski/solar-shuttle-service"
 TEXT = {
-    "en": dict(url=REPO, title="Carrier licence", scope="for servicing outposts in the asteroid belt", fares="fares",
-               loss="After an emergency delivery hand this in; get it back at the Earth.",
+    "en": dict(url=REPO, title="Carrier licence", scope="for servicing outposts in the asteroid belt", fares="Fares", fuel="Fuel",
                rules=f"rules v{RULES_VERSION}"),
     "pl": dict(url=REPO + "/blob/master/README_pl.md", title="Licencja przewoźnika",
-               scope="na obsługę placówek w pasie planetoid", fares="stawki",
-               loss="Po awaryjnej dostawie paliwa oddaj licencję – odzyskasz ją na Ziemi.",
+               scope="na obsługę placówek w pasie planetoid", fares="Stawki", fuel="Paliwo",
                rules=f"zasady v{RULES_VERSION}"),
 }
 
@@ -110,19 +109,36 @@ def licence(lang):
            text(20.5, 10.1, "SERVICE", 3.4, "#ffffff", ORBITRON, 500),
            text(4.5, 19.8, t["title"], 6.6, weight=600),
            text(4.5, 23.7, t["scope"], 3.1),
-           text(W - 4.5, 19.8, "S₡", 6.6, weight=600, anchor="end"),       # Solar Credits
-           text(W - 4.5, 23.7, t["fares"], 3.1, anchor="end"),
-           fares(26.3), text(4.5, 80.5, t["loss"], 2.45, weight=500),
+           fares(3, 26.3, 60.7, 57.7, t["fares"]),
+           tanks(65.2, 26.3, 19.8, 57.7, t["fuel"]),
            FRAME]
     return "".join(el)
 
 
-def fares(top):
+def panel(x, y, w, h, heading):
+    return (f'<rect x="{fmt(x)}" y="{fmt(y)}" width="{w}" height="{h}" rx="1.5" fill="{NAVY}"/>'
+            + text(x + 1.8, y + 4.3, heading, 3.4, "#ffffff", weight=600))
+
+
+DIE, SLOT = 16, 16.7                    # a d6 of 16 mm and its slot
+
+
+def tanks(left, top, width, height, heading):
+    """The fuel gauge: slots for three d6, a tank each; without a die it reads 0."""
+    out, x, gap = [panel(left, top, width, height, heading)], left + (width - SLOT) / 2, 0.5
+    for i in range(3):
+        y = top + height - 1 - (3 - i) * SLOT - (2 - i) * gap
+        out.append(f'<rect x="{fmt(x)}" y="{fmt(y)}" width="{SLOT}" height="{SLOT}" rx="1.8" fill="{PALE}"/>')
+        out.append(text(x + SLOT / 2, y + SLOT / 2 + 3.15, "0", 9, "#7070c0", weight=600, anchor="middle"))
+    return "".join(out)
+
+
+def fares(left, top, width, height, heading):
     """The nine fares on a panel of space, linked in the order of raising:
     down each column, then to the top of the next one."""
-    scale, dx, dy, height = 1.15, 27, 16.5, 50.6
-    x0, y0 = W / 2 - dx, top + height / 2 - dy
-    out = [f'<rect x="3" y="{fmt(top)}" width="{W - 6}" height="{height}" rx="1.5" fill="{NAVY}"/>']
+    scale, dx, dy = 1.12, 20.6, 16.4
+    x0, y0 = left + width / 2 - dx, top + height - 3.2 - 7 - 2 * dy
+    out = [panel(left, top, width, height, f"{heading} S₡")]           # S₡: Solar Credits
 
     def reach(level):                       # outer radius of a drawn piece
         return scale * (4.65 if level < 3 else 6.25)
@@ -150,7 +166,7 @@ def fares(top):
 # Earth at 1 o'clock to belt field 11/5. Hexes are in axial coordinates, the Sun
 # at (0, 0); own moves are solid, the drift with ring 3 is dotted.
 RING_FILL = {0: "#6060ff", 1: "#3030ff", 2: "#0000ff", 3: "#000080"}
-SUN_AT, HEX = (63.0, 62.0), 6.4
+SUN_AT, HEX = (63.0, 65.0), 6.6
 EARTH, MOVES, DRIFT, TARGET = (2, -2), [((2, -2), (2, -3)), ((1, -3), (1, -4)), ((1, -4), (1, -5))], \
     ((2, -3), (1, -3)), (1, -5)
 
@@ -186,15 +202,15 @@ def title_card(lang):
     el.append(f'<circle cx="{fmt(x)}" cy="{fmt(y)}" r="2.6" fill="#ffffff"/><circle cx="{fmt(x)}" cy="{fmt(y)}" r="2" fill="#3a78c8"/>')
     x, y = at(TARGET)
     el.append(piece(x, y, 4, 0.75))
-    el += [f'<rect y="75" width="{W}" height="{H - 75}" fill="{NAVY}"/></g>',
+    el += [f'<rect y="{H - 8}" width="{W}" height="8" fill="{NAVY}"/></g>',
            logo(5, 20, 20, "#ffffff", ORANGE),
            text(5, 28.5, "SOLAR", 5.4, "#ffffff", ORBITRON, 500),
            text(5, 34.8, "SHUTTLE", 5.4, "#ffffff", ORBITRON, 500),
            text(5, 41.1, "SERVICE", 5.4, "#ffffff", ORBITRON, 500),
-           f'<rect x="5" y="45.8" width="26" height="26" rx="1" fill="{PALE}"/>',
-           qr_path(t["url"], 7.3, 48.1, 21.4, NAVY),
-           text(5, 80.1, REPO.removeprefix("https://"), 2.6, "#ffffff"),
-           text(W - 5, 80.1, t["rules"], 2.6, "#a0a0ff", anchor="end"),
+           f'<rect x="5" y="48.5" width="26" height="26" rx="1" fill="{PALE}"/>',
+           qr_path(t["url"], 7.3, 50.8, 21.4, NAVY),
+           text(5, H - 3, REPO.removeprefix("https://"), 2.6, "#ffffff"),
+           text(W - 5, H - 3, t["rules"], 2.6, "#a0a0ff", anchor="end"),
            FRAME]
     return "".join(el)
 

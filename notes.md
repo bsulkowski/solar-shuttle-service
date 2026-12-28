@@ -100,8 +100,8 @@ The current version of the rules is a draft for the first playtests: without ran
 ### Tracking
 
 - Fuel and earnings: suitable tokens or a track on the board.
-- S³ tracks cannot be on the board – Hayabusa is a board for various games. A player mat under consideration: a standard playing card (63 × 88 mm) with room for three fuel d6 and a speed marker (0–2) – the "fuel ≥ speed" regulation can then be checked at a glance.
-- Fuel: the sum of three d6 – the contents of 3 propellant tanks; this matches well the ship models from the Hayabusa board, which have threefold symmetry. "0" in a tank: the die is removed from the mat/card.
+- S³ tracks cannot be on the board – Hayabusa is a board for various games. The player mat is the licence card ([sheet for printing](cards/cards.pdf), 95 × 94 mm): a summary of the fares and room for three fuel d6 of 16 mm. The card reminds of the basic rules, not of the exceptions, and is meant to encourage, not to scare.
+- Fuel: the sum of three d6 – the contents of 3 propellant tanks; this matches well the ship models from the Hayabusa board, which have threefold symmetry. "0" in a tank: removing the die from the card uncovers a printed zero.
 - Settling earnings needs small denominations anyway, because the differences between consecutive levels are small (10, 13, 16, 20, 25) – one has to be able to count to the unit. Denominations: 1, 5, 20, 100; number of tokens: 25 × 1, 20 × 5, 25 × 20, 20 × 100. With strict exchanging, e.g. 4 × 5 = 20 ones would be enough (all in use only when each of 5 players has a remainder of 4), but players are not forced to exchange to the optimal breakdown whenever possible – on average players need about 2 × 5 = 10 ones. Estimated earnings: about 200–250 credits per player in 30 rounds, the whole pool with 5 players about 1000–1500 (to be checked in playtests).
 
 ### Random events
