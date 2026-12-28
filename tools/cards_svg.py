@@ -39,12 +39,11 @@ PIECES = ["#ffffff", "#ffe14a", "#ff9a1f"]
 RED, PURPLE = "#ff3b30", "#b45cff"
 FARES = [10, 13, 16, 20, 25, 32, 40, 50, 64]    # higher ones do not happen in practice
 
-REPO = "https://github.com/bsulkowski/solar-shuttle-service"
 TEXT = {
-    "en": dict(url=REPO, title="Carrier licence", scope="for servicing outposts in the asteroid belt", fares="Fares", fuel="Fuel",
+    "en": dict(url="bsulkowski.pl/s3", title="Carrier licence", scope="for servicing outposts in the asteroid belt", fares="Fares in S₡", fuel="Fuel",
                rules=f"rules v{RULES_VERSION}"),
-    "pl": dict(url=REPO + "/blob/master/README_pl.md", title="Licencja przewoźnika",
-               scope="na obsługę placówek w pasie planetoid", fares="Stawki", fuel="Paliwo",
+    "pl": dict(url="bsulkowski.pl/s3-pl", title="Licencja przewoźnika",
+               scope="na obsługę placówek w pasie planetoid", fares="Stawki w S₡", fuel="Paliwo",
                rules=f"zasady v{RULES_VERSION}"),
 }
 
@@ -138,7 +137,7 @@ def fares(left, top, width, height, heading):
     down each column, then to the top of the next one."""
     scale, dx, dy = 1.12, 20.6, 16.4
     x0, y0 = left + width / 2 - dx, top + height - 3.2 - 7 - 2 * dy
-    out = [panel(left, top, width, height, f"{heading} S₡")]           # S₡: Solar Credits
+    out = [panel(left, top, width, height, heading)]
 
     def reach(level):                       # outer radius of a drawn piece
         return scale * (4.65 if level < 3 else 6.25)
@@ -208,8 +207,8 @@ def title_card(lang):
            text(5, 34.8, "SHUTTLE", 5.4, "#ffffff", ORBITRON, 500),
            text(5, 41.1, "SERVICE", 5.4, "#ffffff", ORBITRON, 500),
            f'<rect x="5" y="48.5" width="26" height="26" rx="1" fill="{PALE}"/>',
-           qr_path(t["url"], 7.3, 50.8, 21.4, NAVY),
-           text(5, H - 3, REPO.removeprefix("https://"), 2.6, "#ffffff"),
+           qr_path("https://" + t["url"], 7.3, 50.8, 21.4, NAVY),
+           text(5, H - 3, t["url"], 3.4, "#ffffff", weight=500),
            text(W - 5, H - 3, t["rules"], 2.6, "#a0a0ff", anchor="end"),
            FRAME]
     return "".join(el)

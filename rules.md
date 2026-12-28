@@ -72,7 +72,7 @@ Examples: a hop of 1 hex (+1, move, −1) costs 2; accelerating from a standstil
 - At the Earth's station you refuel to full (18), free of charge.
 - In the asteroid belt (rings 4–6): emergency refuelling, 1 unit per full turn of stopover, up to 18.
 - On the inner rings (2 and 3, outside the Earth's hex): a shuttle that stops – at any moment of its turn, on a touch-and-go stop too, or standing still from its start – with less than 4 units of fuel immediately receives a free emergency fuel delivery from the Earth – topped up to 4.
-- After an emergency delivery, the player hands in their outpost service licence card (and keeps the fuel dice in front of them): until they dock at the Earth's station and get the card back, they cannot service outposts – docking at an outpost gives them nothing, and the outpost stays on the board.
+- After an emergency delivery, the player hands in their outpost service licence card (the die with the fuel stays with them): until they dock at the Earth's station and get the card back, they cannot service outposts – docking at an outpost gives them nothing, and the outpost stays on the board.
 
 ## Outposts and payments
 

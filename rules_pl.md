@@ -72,7 +72,7 @@ Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoj
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
 - W pasie planetoid (pierścienie 4–6): awaryjne tankowanie, 1 jednostka za pełną turę postoju, najwyżej do 18.
 - Na wewnętrznych pierścieniach (2 i 3, poza polem Ziemi): prom, który zatrzyma się – w dowolnej chwili tury, także w przelocie albo stojąc już na jej początku – mając mniej niż 4 jednostki paliwa, dostaje od razu bezpłatną awaryjną dostawę paliwa z Ziemi – uzupełnienie do 4.
-- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek (kości paliwa kładzie przed sobą): dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie może obsługiwać placówek – dokowanie przy placówce nic mu nie daje, a placówka zostaje na planszy.
+- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek (kość z paliwem zostaje przy nim): dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie może obsługiwać placówek – dokowanie przy placówce nic mu nie daje, a placówka zostaje na planszy.
 
 ## Placówki i wypłaty
 
