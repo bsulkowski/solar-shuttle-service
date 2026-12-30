@@ -19,7 +19,7 @@ Gra jest dla 2–5 graczy. Całą partię, z opisem ciekawszych sytuacji, pokazu
 - żeton Mistrza Sfer,
 - kość k12 – licznik okrążeń Ziemi,
 - karta licencji przewoźnika na obsługę placówek dla każdego gracza – ze skrótem stawek i miejscem na trzy kości paliwa ([arkusz do druku](cards/cards_pl.pdf), razem z kartą tytułową gry),
-- żetony solarnych kredytów: 25 × 1, 20 × 5, 25 × 20 i 20 × 100.
+- żetony solarnych kredytów: 25 × 1 (miedziane), 20 × 5 (srebrne), 25 × 20 (złote) i 20 × 100 (jasnoniebieskie).
 
 ## Przygotowanie
 

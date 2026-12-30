@@ -19,7 +19,7 @@ The game is for 2–5 players. A whole game, with the more interesting situation
 - the Master of the Spheres token,
 - a d12 – the Earth orbit counter,
 - a carrier licence card for servicing outposts for each player – with a summary of the fares and room for the three fuel dice ([sheet for printing](cards/cards.pdf), together with the title card of the game),
-- Solar Credit tokens: 25 × 1, 20 × 5, 25 × 20 and 20 × 100.
+- Solar Credit tokens: 25 × 1 (copper), 20 × 5 (silver), 25 × 20 (gold) and 20 × 100 (light blue).
 
 ## Setup
 
