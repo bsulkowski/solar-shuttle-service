@@ -82,7 +82,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
   - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji i na karcie licencji jako tabela 3 × 4:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji jako tabela 3 × 4, a na karcie licencji – tylko do 64, bo wyższe w praktyce się nie zdarzają – jako kolorowe koła z pierścieniami, połączone strzałkami w kolejności podbijania. Tabela:
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|
@@ -106,8 +106,8 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
-- Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Rozważana planszetka gracza: standardowa karta do gry (63 × 88 mm) z miejscem na trzy k6 paliwa i znacznikiem prędkości (0–5) – przepis „paliwo ≥ prędkość” sprawdza się wtedy jednym spojrzeniem.
-- Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty.
+- Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Planszetką gracza jest karta licencji ([arkusz do druku](cards/cards_pl.pdf), 95 × 94 mm): skrót stawek i miejsce na trzy k6 paliwa o boku 16 mm. Karta przypomina o podstawowych regułach, nie o wyjątkach, i ma zachęcać, a nie straszyć.
+- Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z karty odsłania wydrukowane zero.
 - Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Nominały: 1, 5, 20, 100; liczba żetonów: 25 × 1, 20 × 5, 25 × 20, 20 × 100. Przy ścisłej wymianie wystarczyłoby np. 4 × 5 = 20 jedynek (wszystkie zajęte dopiero, gdy każdy z 5 graczy ma resztę 4), ale nie zmuszamy graczy do wymiany do optymalnego rozkładu zawsze, gdy się da – średnio gracze potrzebują ok. 2 × 5 = 10 jedynek. Szacunek zarobku: ok. 200–250 kredytów na gracza w 30 rundach, cała pula przy 5 graczach ok. 1000–1500 (do sprawdzenia na testach).
 
 ### Zdarzenia losowe

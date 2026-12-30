@@ -18,13 +18,13 @@ The game is for 2–5 players. A whole game, with the more interesting situation
 - a d12 and a d8 – for drawing outposts,
 - the Master of the Spheres token,
 - a d12 – the Earth orbit counter,
-- an outpost service licence card for each player – with the fare table,
+- a carrier licence card for servicing outposts for each player – with a summary of the fares and room for the three fuel dice ([sheet for printing](cards/cards.pdf), together with the title card of the game),
 - Solar Credit tokens: 25 × 1, 20 × 5, 25 × 20 and 20 × 100.
 
 ## Setup
 
 1. Place the Earth and Mars at 1 o'clock. Place the orbit counter – a d12 – showing 1 on the picture of the Earth by the station space.
-2. Each player places their shuttle on the Earth's station space, sets three d6 to 6 – full tanks, 18 units of fuel – and takes a licence card.
+2. Each player places their shuttle on the Earth's station space, takes a licence card and puts three d6 set to 6 on it – full tanks, 18 units of fuel.
 3. The Master of the Spheres token goes to the player who is first to point correctly in the direction of north. A compass decides; if nobody points exactly, the closest one wins.
 4. The players take turns drawing outposts in the asteroid belt – the Master of the Spheres starts, then the other players to the left; each draws all their 6 at once: two white (fare 10), two yellow (13) and two orange (16). The hex is drawn with the d12 and d8, as described by the [board](https://github.com/bsulkowski/hayabusa/blob/main/docs/board.md#random-placement-of-objects): the d12 is the sector, the d8 the hex within the sector; a 4 in an odd sector means rolling both dice again. If the result is a hex that already has an outpost, roll again as well.
 5. Each player starts with no credits. Credits are not spent on anything – they only track earnings. Tokens may be exchanged at the bank at any time for other denominations of the same total.
@@ -81,7 +81,7 @@ There is no speed limit, but the board is small: in practice, flying faster than
 - At the Earth's station you refuel to full (18), free of charge.
 - In the asteroid belt (rings 4–6): emergency refuelling, 1 unit per full turn of stopover, up to 18.
 - On the inner rings (2 and 3, outside the Earth's hex): a shuttle that stops – at any moment of its turn, on a touch-and-go stop too, or standing still from its start – with less than 4 units of fuel immediately receives a free emergency fuel delivery from the Earth – topped up to 4.
-- After an emergency delivery, the player hands in their outpost service licence card: until they dock at the Earth's station and get the card back, they cannot service outposts – docking at an outpost gives them nothing, and the outpost stays on the board.
+- After an emergency delivery, the player hands in their outpost service licence card (the die with the fuel stays with them): until they dock at the Earth's station and get the card back, they cannot service outposts – docking at an outpost gives them nothing, and the outpost stays on the board.
 
 ## Outposts and payments
 
@@ -90,7 +90,7 @@ There is no speed limit, but the board is small: in practice, flying faster than
 
 ## Fares
 
-An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The same table is on the licence card.
+An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The fares up to 64, in the order of raising, are on the licence card too.
 
 | Piece | no ring | red ring | purple ring | both rings |
 |-------|---------|----------|-------------|------------|

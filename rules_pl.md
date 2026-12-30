@@ -18,13 +18,13 @@ Gra jest dla 2–5 graczy. Całą partię, z opisem ciekawszych sytuacji, pokazu
 - kości k12 i k8 – do losowania placówek,
 - żeton Mistrza Sfer,
 - kość k12 – licznik okrążeń Ziemi,
-- karta licencji na obsługę placówek dla każdego gracza – z tabelą stawek,
+- karta licencji przewoźnika na obsługę placówek dla każdego gracza – ze skrótem stawek i miejscem na trzy kości paliwa ([arkusz do druku](cards/cards_pl.pdf), razem z kartą tytułową gry),
 - żetony solarnych kredytów: 25 × 1, 20 × 5, 25 × 20 i 20 × 100.
 
 ## Przygotowanie
 
 1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k12 – stawia się na 1 na obrazku Ziemi przy polu stacji.
-2. Każdy gracz stawia swój prom na polu stacji Ziemi, ustawia trzy k6 na 6 – pełne zbiorniki, 18 jednostek paliwa – i bierze kartę licencji.
+2. Każdy gracz stawia swój prom na polu stacji Ziemi, bierze kartę licencji i kładzie na niej trzy k6 ustawione na 6 – pełne zbiorniki, 18 jednostek paliwa.
 3. Żeton Mistrza Sfer dostaje gracz, który jako pierwszy prawidłowo wskaże, w którym kierunku jest północ. Rozstrzyga kompas; jeśli nikt nie wskaże dokładnie, wygrywa ten, kto był najbliżej.
 4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy losuje od razu wszystkie swoje 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
 5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków. Żetony można w każdej chwili wymieniać w banku na inne nominały o tej samej sumie.
@@ -81,7 +81,7 @@ Limitu prędkości nie ma, ale plansza jest mała: w praktyce szybciej niż 3 le
 - Na stacji Ziemi tankuje się do pełna (18), za darmo.
 - W pasie planetoid (pierścienie 4–6): awaryjne tankowanie, 1 jednostka za pełną turę postoju, najwyżej do 18.
 - Na wewnętrznych pierścieniach (2 i 3, poza polem Ziemi): prom, który zatrzyma się – w dowolnej chwili tury, także w przelocie albo stojąc już na jej początku – mając mniej niż 4 jednostki paliwa, dostaje od razu bezpłatną awaryjną dostawę paliwa z Ziemi – uzupełnienie do 4.
-- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek: dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie może obsługiwać placówek – dokowanie przy placówce nic mu nie daje, a placówka zostaje na planszy.
+- Po awaryjnej dostawie gracz oddaje kartę licencji na obsługę placówek (kość z paliwem zostaje przy nim): dopóki nie zadokuje na stacji Ziemi i nie odzyska karty, nie może obsługiwać placówek – dokowanie przy placówce nic mu nie daje, a placówka zostaje na planszy.
 
 ## Placówki i wypłaty
 
@@ -90,7 +90,7 @@ Limitu prędkości nie ma, ale plansza jest mała: w praktyce szybciej niż 3 le
 
 ## Stawki
 
-Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Ta sama tabela jest na karcie licencji.
+Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Stawki do 64, w kolejności podbijania, są też na karcie licencji.
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|
