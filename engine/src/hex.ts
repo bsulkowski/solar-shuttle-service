@@ -100,9 +100,41 @@ export function earthHex(hour: number): Hex {
   return h;
 }
 
-/** Hexes a move by v from p passes: the end, and for speed 2 the hex or pair of hexes between. */
+const betweenCache = new Map<number, Hex[]>();
+
+/**
+ * Hexes other than the ends on the straight line of a move by v from (0, 0), both of a pair when it
+ * runs along the edge between them; for speeds above 2, outside the rules.
+ */
+function between(v: Hex): Hex[] {
+  const key = hexKey(v);
+  let out = betweenCache.get(key);
+  if (!out) {
+    const n = length(v);
+    out = [];
+    // Points off any corner of the grid, so a hex touched only at a corner does not count.
+    const samples = Array.from({ length: 40 * n }, (_, i) => (i + 0.4567) / (40 * n));
+    for (let q = -n; q <= n; q++) {
+      for (let r = -n; r <= n; r++) {
+        const h = { q, r };
+        if (equals(h, ZERO) || equals(h, v)) continue;
+        const inside = samples.some((t) => {
+          const [a, b] = [t * v.q - q, t * v.r - r];
+          const c = -a - b;
+          return Math.max(Math.abs(a - b), Math.abs(b - c), Math.abs(c - a)) <= 1 + 1e-9;
+        });
+        if (inside) out.push(h);
+      }
+    }
+    betweenCache.set(key, out);
+  }
+  return out;
+}
+
+/** Hexes a move by v from p passes: the end, and for speed 2 the hex or pair of hexes between (more for higher speeds). */
 export function crossed(p: Hex, v: Hex): Hex[] {
   const out = [add(p, v)];
+  if (length(v) > 2) for (const h of between(v)) out.push(add(p, h));
   if (length(v) === 2) {
     for (const d of Object.values(DIRS)) if (length({ q: v.q - d.q, r: v.r - d.r }) === 1) out.push(add(p, d));
   }

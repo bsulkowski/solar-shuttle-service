@@ -139,6 +139,24 @@ Na koniec partii na 36 / 48 / 60 rund:
 2. **Dłuższe partie nie wydłużają ogona, tylko trochę go skracają.** Najstarsza placówka w partii czeka średnio 26–27 rund po 36 rundach i 24–27 po 60. Część ogona w krótkiej partii to placówki z przygotowania, wylosowane wszystkie naraz.
 3. **Podbicia mają znaczenie także przy tym Nawigatorze.** Bez nich 24 rundy lub dłużej czeka 1,7–4,4 placówki na partię, a najstarsza czeka średnio 32–33 rundy po 36 rundach i 38–43 po 60. Dzięki podbiciom najstarsza placówka jest więc młodsza o 5–7 rund w partii na 36 rund i o 11–18 w partii na 60.
 
+## Loty bez limitu prędkości
+
+Poza zasadami: jak często gracze lataliby szybciej niż 2, gdyby limit znieść? Prom nadal musi umieć się w porę zatrzymać: na planszy, poza pierścieniem 1, z paliwem, które ma, choćby w kilku turach. Przy prędkościach do 2 to dokładnie obecna zasada. `npm run speed` (40 par partii na ustawienie, około 12 minut) rozgrywa te same ziarna z limitem i bez; na każdym miejscu Nawigator sprytny i czujny w kilku stylach: zawsze najszybciej albo z paliwem wycenionym w kredytach, z różną rezerwą na powrót. Wyniki w `results/speed.md`.
+
+| 4 graczy, styl | Ruchy z prędkością > 2, % | Na gracza w partii | Gracze, którzy użyli choć raz, % | Zysk bez limitu, kredyty |
+|---|---|---|---|---|
+| najszybciej, rezerwa 4 | 3,0 | 1,0 | 64 | 3,4 ± 3,3 |
+| najszybciej, rezerwa 6 | 3,9 | 1,3 | 76 | 4,3 ± 2,6 |
+| najszybciej, rezerwa 8 | 5,0 | 1,7 | 81 | −4,3 ± 3,0 |
+| paliwo po 0,5, rezerwa 4 | 1,9 | 0,6 | 48 | −3,4 ± 3,0 |
+| paliwo po 0,5, rezerwa 6 | 3,0 | 1,0 | 63 | −0,4 ± 2,8 |
+| paliwo po 1, rezerwa 4 | 1,2 | 0,4 | 29 | −2,0 ± 2,4 |
+
+1. **Rzadko: mniej więcej raz na gracza w partii.** To prawie zawsze prędkość 3. Plansza dopuszcza najwyżej 5.
+2. **Na krótkich trasach nie daje nic.** W pasie do 4 pól nie skraca żadnego lotu; od 5 pól skraca 52–77% tras, zwykle o rundę, za 1–2 jednostki paliwa więcej. Nawigator lata głównie blisko.
+3. **Głównie przez pierścienie wewnętrzne:** około 70–90% szybkich ruchów. Pod prąd idzie 15–34% wszystkich szybkich ruchów, z prądem 41–56%. Z ruchów pod prąd szybkich jest 3–11%, z ruchów w samym pasie około 1%.
+4. **Zarobków prawie nie zmienia.** Tylko przy 5 graczach zysk przekracza dwa błędy standardowe (7,4 ± 3,4).
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

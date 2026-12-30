@@ -139,6 +139,24 @@ At the end of a game of 36 / 48 / 60 rounds:
 2. **Longer games do not lengthen the tail, they shorten it a little.** The oldest outpost in a game has waited 26–27 rounds on average after 36 rounds and 24–27 after 60. Part of the tail in the short game are outposts from the setup, drawn all at once.
 3. **The raises matter with this Navigator too.** Without them 1.7–4.4 outposts per game wait 24 rounds or more, and the oldest one has waited 32–33 rounds on average after 36 rounds and 38–43 after 60. So the raises keep the oldest outpost 5–7 rounds younger in a game of 36 rounds, and 11–18 in one of 60.
 
+## Flying without the speed limit
+
+Outside the rules: how often would players fly faster than 2 if the limit were lifted? A shuttle must still be able to stop in time: on the board, off ring 1, with the fuel it has, over several turns if need be. At speeds up to 2 this is exactly the present rule. `npm run speed` (40 pairs of games per setting, about 12 minutes) plays the same seeds with the limit and without; the smart and aware Navigator at every seat, in several styles: always the fastest flight, or fuel at a price in credits, with different reserves for the way home. Results in `results/speed.md`.
+
+| 4 players, style | Moves faster than 2, % | Per captain and game | Captains who used it at least once, % | Gain without the limit, credits |
+|---|---|---|---|---|
+| fastest, reserve 4 | 3.0 | 1.0 | 64 | 3.4 ± 3.3 |
+| fastest, reserve 6 | 3.9 | 1.3 | 76 | 4.3 ± 2.6 |
+| fastest, reserve 8 | 5.0 | 1.7 | 81 | −4.3 ± 3.0 |
+| fuel at 0.5, reserve 4 | 1.9 | 0.6 | 48 | −3.4 ± 3.0 |
+| fuel at 0.5, reserve 6 | 3.0 | 1.0 | 63 | −0.4 ± 2.8 |
+| fuel at 1, reserve 4 | 1.2 | 0.4 | 29 | −2.0 ± 2.4 |
+
+1. **Rarely: about once per captain and game.** Almost always at speed 3. The board allows 5 at most.
+2. **It gives nothing on short flights.** Up to 4 hexes within the belt no flight gets shorter; from 5 hexes 52–77% of them do, usually by a round, for 1–2 units of fuel more. The Navigator mostly flies to near outposts.
+3. **Mostly across the inner rings:** about 70–90% of the fast moves. 15–34% of all fast moves go against the motion of the rings, 41–56% along it. Of the moves against it 3–11% are fast, of those within the belt about 1%.
+4. **Earnings hardly change.** Only with 5 players is the gain above two standard errors (7.4 ± 3.4).
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.

@@ -102,6 +102,7 @@ npm run example                 # zapis przykładowej rozgrywki w examples/
 npm run baselines
 npm run outposts
 npm run waiting                 # także: -- 40 --agents, -- 40 --lengths
+npm run speed                   # loty bez limitu prędkości; także: -- flights
 npm run economics -- 25 plain   # także: smart, duel; potem: tables
 ```
 

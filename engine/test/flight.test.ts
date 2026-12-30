@@ -4,8 +4,8 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { CHANGES, canStop, orbit, turns, type Change } from '../src/flight.ts';
-import { ZERO, beltField, beltHex, clock, earthHex, equals, hexName, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
+import { CHANGES, MAX_SPEED, canStop, orbit, setSpeedLimit, turns, type Change } from '../src/flight.ts';
+import { ZERO, beltField, beltHex, clock, crossed, earthHex, equals, hexName, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
 
 describe('board', () => {
   it('has rings of 6k hexes', () => {
@@ -164,5 +164,52 @@ describe('legal turns', () => {
       for (const t of ts) queue.push([orbit(t.to), t.v2, Math.max(fuel - t.cost, 2)]);
     }
     assert.ok(CHANGES.length === 7);
+  });
+});
+
+describe('without the speed limit (an experiment outside the rules)', () => {
+  const free = (run: () => void) => {
+    setSpeedLimit(8);
+    try {
+      run();
+    } finally {
+      setSpeedLimit(MAX_SPEED);
+    }
+  };
+  const board = [2, 3, 4, 5, 6].flatMap((k) => ringHexes(k));
+
+  it('a fast move passes every hex on its line, and both along an edge', () => {
+    const pass = (v: Hex) => crossed(ZERO, v).slice(1).map((h) => `${h.q},${h.r}`).sort();
+    assert.deepEqual(pass({ q: 3, r: 0 }), ['1,0', '2,0']);
+    assert.deepEqual(pass({ q: 2, r: 1 }), ['1,0', '1,1']);
+    assert.deepEqual(pass({ q: 2, r: 2 }), ['0,1', '1,0', '1,1', '1,2', '2,1']);
+  });
+
+  it('being able to stop means the same at speeds up to 2', () => {
+    const states = board.flatMap((h) => [...ringHexes(1), ...ringHexes(2)].flatMap((v) => [1, 2, 3, 4].map((fuel) => [h, v, fuel] as const)));
+    const ruled = states.map((s) => canStop(...s));
+    free(() => assert.deepEqual(states.map((s) => canStop(...s)), ruled));
+  });
+
+  it('no reachable state is a dead end, and the board allows speed 5 at most', () => {
+    free(() => {
+      const seen = new Set<string>();
+      const queue: [Hex, Hex, number][] = board.map((h) => [h, ZERO, 18]);
+      let top = 0;
+      while (queue.length) {
+        const [begin, v, fuel] = queue.pop()!;
+        const key = `${begin.q},${begin.r},${v.q},${v.r},${fuel}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const ts = turns(begin, v, fuel);
+        assert.ok(ts.length > 0, `no legal turn from ${hexName(begin)}`);
+        for (const t of ts) {
+          assert.ok(crossed(begin, t.v1).every((h) => ring(h) >= 2 && ring(h) <= 6));
+          top = Math.max(top, length(t.v1));
+          queue.push([orbit(t.to), t.v2, fuel - t.cost]);
+        }
+      }
+      assert.equal(top, 5);
+    });
   });
 });

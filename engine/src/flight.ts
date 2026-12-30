@@ -12,6 +12,25 @@ export const ORBIT: Readonly<Record<number, number>> = { 2: 2, 3: 1 };
 
 export const MAX_SPEED = 2;
 
+let limit = MAX_SPEED;
+
+/** The speed limit in force: MAX_SPEED by the rules. */
+export const speedLimit = () => limit;
+
+/**
+ * An experiment outside the rules: another speed limit, up to 8, for the whole process. A shuttle may
+ * then need several turns to stop, so "able to stop in its next turn" (#P6) becomes "able to stop in
+ * its next turns, by any flight within the rules, with the fuel it has".
+ */
+export function setSpeedLimit(max: number): void {
+  if (!Number.isInteger(max) || max < 1 || max > 8) throw new RangeError(`no speed limit ${max}`);
+  limit = max;
+  stopNeeds = undefined;
+  stopCache.clear();
+  secondCache.clear();
+  turnCache.clear();
+}
+
 /** A speed change: one hex in a direction, or none. */
 export type Change = Dir | null;
 
@@ -39,9 +58,9 @@ export function orbit(h: Hex): Hex {
   return out;
 }
 
-/** A move by v1 from begin: speed at most 2, ring 1 closed, and the board ends at ring 6 (#P5). */
+/** A move by v1 from begin: speed within the limit, ring 1 closed, and the board ends at ring 6 (#P5). */
 export function moveAllowed(begin: Hex, v1: Hex): boolean {
-  if (length(v1) > MAX_SPEED) return false;
+  if (length(v1) > limit) return false;
   return crossed(begin, v1).every((h) => ring(h) >= 2 && ring(h) <= RADIUS);
 }
 
@@ -71,18 +90,67 @@ export interface Turn {
 }
 
 // The fuel constraints cannot bind with 4 units or more (two changes of 1,
-// then a speed of at most 2), so the caches cap the fuel at 4.
-const capFuel = (fuel: number) => Math.min(fuel, 4);
-const memoKey = (h: Hex, v: Hex, fuel: number) => (hexKey(h) * 300 + hexKey(v)) * 5 + capFuel(fuel);
+// then a speed of at most 2), so the caches cap the fuel at 4. With another speed
+// limit they do not cap it below a full tank.
+const memoKey = (h: Hex, v: Hex, fuel: number) => (hexKey(h) * 300 + hexKey(v)) * 32 + Math.min(fuel, limit === MAX_SPEED ? 4 : 31);
 
 const stopCache = new Map<number, boolean>();
 
+let stopNeeds: Map<number, number> | undefined;
+
+/** With another speed limit: the least fuel to stop, in any number of turns, by position (after orbital movement) and velocity. */
+function needs(): Map<number, number> {
+  if (stopNeeds) return stopNeeds;
+  const hexes = (n: number, from = 0) => {
+    const out: Hex[] = [];
+    for (let q = -n; q <= n; q++) for (let r = -n; r <= n; r++) if (length({ q, r }) <= n && length({ q, r }) >= from) out.push({ q, r });
+    return out;
+  };
+  const vectors = hexes(limit);
+  const need = new Map<number, number>();
+  // One turn from every state: the costs and the states it leads to.
+  const states: { key: number; next: [number, number][] }[] = [];
+  for (const begin of hexes(RADIUS, 2)) {
+    for (const v of vectors) {
+      const key = hexKey(begin) * 300 + hexKey(v);
+      if (equals(v, ZERO)) {
+        need.set(key, 0);
+        continue;
+      }
+      const next: [number, number][] = [];
+      for (const c1 of CHANGES) {
+        const v1 = add(v, changeVector(c1));
+        if (!moveAllowed(begin, v1)) continue;
+        const at = hexKey(orbit(add(begin, v1))) * 300;
+        for (const c2 of CHANGES) {
+          const v2 = add(v1, changeVector(c2));
+          if (length(v2) <= limit) next.push([changeCost(c1) + changeCost(c2), at + hexKey(v2)]);
+        }
+      }
+      states.push({ key, next });
+    }
+  }
+  for (let changed = true; changed; ) {
+    changed = false;
+    for (const { key, next } of states) {
+      const least = Math.min(...next.map(([cost, to]) => cost + (need.get(to) ?? Infinity)));
+      if (least < (need.get(key) ?? Infinity)) {
+        need.set(key, least);
+        changed = true;
+      }
+    }
+  }
+  return (stopNeeds = need);
+}
+
 /**
  * Whether a shuttle at begin (after orbital movement) with velocity v and
- * this much fuel can come to a stop within its turn.
+ * this much fuel can come to a stop within its turn (with another speed limit: in any number of turns).
  */
 export function canStop(begin: Hex, v: Hex, fuel: number): boolean {
   if (equals(v, ZERO)) return true;
+  // The fuel to stop is never less than the speed, so it covers #P12 on the way as well.
+  if (limit !== MAX_SPEED) return (needs().get(hexKey(begin) * 300 + hexKey(v)) ?? Infinity) <= fuel;
   const key = memoKey(begin, v, fuel);
   let result = stopCache.get(key);
   if (result === undefined) {
@@ -120,7 +188,7 @@ export function secondChanges(at: Hex, v1: Hex, fuel: number): readonly SecondCh
       const v2 = add(v1, changeVector(change));
       const cost = changeCost(change);
       const left = fuel - cost;
-      if (length(v2) > MAX_SPEED || left < length(v2)) continue;
+      if (length(v2) > limit || left < length(v2)) continue;
       if (!canStop(next, v2, left)) continue;
       out.push({ change, v2, cost });
     }

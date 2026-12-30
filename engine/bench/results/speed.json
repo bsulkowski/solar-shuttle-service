@@ -1,0 +1,636 @@
+{
+  "games": 40,
+  "rows": [
+    {
+      "style": "fast4",
+      "players": 4,
+      "creditsHeld": 262.8,
+      "creditsFree": 266.1,
+      "gain": 3.4,
+      "gainSE": 3.3,
+      "returns": [
+        1.4,
+        1.6
+      ],
+      "deliveries": [
+        0.05,
+        0.09
+      ],
+      "bySpeed": [
+        86.6,
+        10.4,
+        3,
+        0,
+        0
+      ],
+      "fastPerCaptain": 0.99,
+      "captainsWithFast": 64,
+      "gamesWithFast": 100,
+      "zones": {
+        "belt": {
+          "moves": 65.1,
+          "fast": 1.4,
+          "ofFast": 31
+        },
+        "along": {
+          "moves": 17.6,
+          "fast": 8.7,
+          "ofFast": 51
+        },
+        "against": {
+          "moves": 12.2,
+          "fast": 4.2,
+          "ofFast": 17
+        },
+        "radial": {
+          "moves": 5.1,
+          "fast": 0.7,
+          "ofFast": 1
+        }
+      },
+      "where": {
+        "from the Earth": 57,
+        "between outposts": 38,
+        "to the Earth": 5,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "fast6",
+      "players": 4,
+      "creditsHeld": 270.6,
+      "creditsFree": 274.9,
+      "gain": 4.3,
+      "gainSE": 2.6,
+      "returns": [
+        1.8,
+        1.9
+      ],
+      "deliveries": [
+        0.06,
+        0.04
+      ],
+      "bySpeed": [
+        84.8,
+        11.3,
+        3.9,
+        0,
+        0
+      ],
+      "fastPerCaptain": 1.31,
+      "captainsWithFast": 76,
+      "gamesWithFast": 100,
+      "zones": {
+        "belt": {
+          "moves": 63.5,
+          "fast": 1.2,
+          "ofFast": 19
+        },
+        "along": {
+          "moves": 19.2,
+          "fast": 11.4,
+          "ofFast": 56
+        },
+        "against": {
+          "moves": 12.6,
+          "fast": 7.1,
+          "ofFast": 23
+        },
+        "radial": {
+          "moves": 4.7,
+          "fast": 1.6,
+          "ofFast": 2
+        }
+      },
+      "where": {
+        "from the Earth": 42,
+        "between outposts": 24,
+        "to the Earth": 34,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "fast8",
+      "players": 4,
+      "creditsHeld": 264.2,
+      "creditsFree": 259.9,
+      "gain": -4.3,
+      "gainSE": 3,
+      "returns": [
+        2.1,
+        2.2
+      ],
+      "deliveries": [
+        0.01,
+        0.04
+      ],
+      "bySpeed": [
+        82.3,
+        12.7,
+        5,
+        0,
+        0
+      ],
+      "fastPerCaptain": 1.68,
+      "captainsWithFast": 81,
+      "gamesWithFast": 100,
+      "zones": {
+        "belt": {
+          "moves": 59,
+          "fast": 0.9,
+          "ofFast": 11
+        },
+        "along": {
+          "moves": 20.8,
+          "fast": 12.4,
+          "ofFast": 52
+        },
+        "against": {
+          "moves": 14.2,
+          "fast": 11.1,
+          "ofFast": 32
+        },
+        "radial": {
+          "moves": 6,
+          "fast": 4.6,
+          "ofFast": 6
+        }
+      },
+      "where": {
+        "from the Earth": 31,
+        "between outposts": 19,
+        "to the Earth": 49,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "half4",
+      "players": 4,
+      "creditsHeld": 261.1,
+      "creditsFree": 257.7,
+      "gain": -3.4,
+      "gainSE": 3,
+      "returns": [
+        1.3,
+        1.4
+      ],
+      "deliveries": [
+        0.04,
+        0.06
+      ],
+      "bySpeed": [
+        88.6,
+        9.5,
+        1.9,
+        0,
+        0
+      ],
+      "fastPerCaptain": 0.63,
+      "captainsWithFast": 48,
+      "gamesWithFast": 88,
+      "zones": {
+        "belt": {
+          "moves": 65.5,
+          "fast": 1,
+          "ofFast": 34
+        },
+        "along": {
+          "moves": 18.5,
+          "fast": 5.3,
+          "ofFast": 51
+        },
+        "against": {
+          "moves": 11.1,
+          "fast": 2.6,
+          "ofFast": 15
+        },
+        "radial": {
+          "moves": 4.8,
+          "fast": 0,
+          "ofFast": 0
+        }
+      },
+      "where": {
+        "from the Earth": 57,
+        "between outposts": 43,
+        "to the Earth": 0,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "half6",
+      "players": 4,
+      "creditsHeld": 265.3,
+      "creditsFree": 264.8,
+      "gain": -0.4,
+      "gainSE": 2.8,
+      "returns": [
+        1.6,
+        1.7
+      ],
+      "deliveries": [
+        0.06,
+        0.03
+      ],
+      "bySpeed": [
+        86.3,
+        10.7,
+        3,
+        0,
+        0
+      ],
+      "fastPerCaptain": 1.03,
+      "captainsWithFast": 63,
+      "gamesWithFast": 98,
+      "zones": {
+        "belt": {
+          "moves": 64.5,
+          "fast": 1,
+          "ofFast": 20
+        },
+        "along": {
+          "moves": 17.9,
+          "fast": 7.6,
+          "ofFast": 45
+        },
+        "against": {
+          "moves": 12.5,
+          "fast": 8.2,
+          "ofFast": 34
+        },
+        "radial": {
+          "moves": 5.1,
+          "fast": 1.1,
+          "ofFast": 2
+        }
+      },
+      "where": {
+        "from the Earth": 41,
+        "between outposts": 23,
+        "to the Earth": 37,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "one4",
+      "players": 4,
+      "creditsHeld": 259.3,
+      "creditsFree": 257.3,
+      "gain": -2,
+      "gainSE": 2.4,
+      "returns": [
+        1.3,
+        1.3
+      ],
+      "deliveries": [
+        0.05,
+        0.06
+      ],
+      "bySpeed": [
+        90,
+        8.8,
+        1.2,
+        0,
+        0
+      ],
+      "fastPerCaptain": 0.4,
+      "captainsWithFast": 29,
+      "gamesWithFast": 75,
+      "zones": {
+        "belt": {
+          "moves": 65.6,
+          "fast": 0.6,
+          "ofFast": 31
+        },
+        "along": {
+          "moves": 18.1,
+          "fast": 2.7,
+          "ofFast": 41
+        },
+        "against": {
+          "moves": 10.7,
+          "fast": 3.2,
+          "ofFast": 28
+        },
+        "radial": {
+          "moves": 5.6,
+          "fast": 0,
+          "ofFast": 0
+        }
+      },
+      "where": {
+        "from the Earth": 52,
+        "between outposts": 47,
+        "to the Earth": 2,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "fast4",
+      "players": 2,
+      "creditsHeld": 235,
+      "creditsFree": 235,
+      "gain": 0.1,
+      "gainSE": 3.4,
+      "returns": [
+        1.2,
+        1.5
+      ],
+      "deliveries": [
+        0.06,
+        0.05
+      ],
+      "bySpeed": [
+        82.4,
+        13.9,
+        3.7,
+        0,
+        0
+      ],
+      "fastPerCaptain": 1.23,
+      "captainsWithFast": 69,
+      "gamesWithFast": 88,
+      "zones": {
+        "belt": {
+          "moves": 62,
+          "fast": 1.8,
+          "ofFast": 31
+        },
+        "along": {
+          "moves": 21.3,
+          "fast": 8.2,
+          "ofFast": 47
+        },
+        "against": {
+          "moves": 11.4,
+          "fast": 6.7,
+          "ofFast": 20
+        },
+        "radial": {
+          "moves": 5.3,
+          "fast": 1.4,
+          "ofFast": 2
+        }
+      },
+      "where": {
+        "from the Earth": 36,
+        "between outposts": 61,
+        "to the Earth": 3,
+        "no docking": 0
+      }
+    },
+    {
+      "style": "fast4",
+      "players": 3,
+      "creditsHeld": 251.1,
+      "creditsFree": 253.3,
+      "gain": 2.3,
+      "gainSE": 3.1,
+      "returns": [
+        1.3,
+        1.5
+      ],
+      "deliveries": [
+        0.08,
+        0.09
+      ],
+      "bySpeed": [
+        85.7,
+        11.3,
+        3,
+        0,
+        0
+      ],
+      "fastPerCaptain": 0.98,
+      "captainsWithFast": 62,
+      "gamesWithFast": 90,
+      "zones": {
+        "belt": {
+          "moves": 64.9,
+          "fast": 1.5,
+          "ofFast": 33
+        },
+        "along": {
+          "moves": 17.6,
+          "fast": 7,
+          "ofFast": 42
+        },
+        "against": {
+          "moves": 12.5,
+          "fast": 5.6,
+          "ofFast": 24
+        },
+        "radial": {
+          "moves": 4.9,
+          "fast": 0.5,
+          "ofFast": 1
+        }
+      },
+      "where": {
+        "from the Earth": 43,
+        "between outposts": 50,
+        "to the Earth": 6,
+        "no docking": 1
+      }
+    },
+    {
+      "style": "fast4",
+      "players": 5,
+      "creditsHeld": 267.5,
+      "creditsFree": 275,
+      "gain": 7.4,
+      "gainSE": 3.4,
+      "returns": [
+        1.4,
+        1.6
+      ],
+      "deliveries": [
+        0.05,
+        0.07
+      ],
+      "bySpeed": [
+        87.7,
+        10,
+        2.2,
+        0,
+        0
+      ],
+      "fastPerCaptain": 0.74,
+      "captainsWithFast": 53,
+      "gamesWithFast": 100,
+      "zones": {
+        "belt": {
+          "moves": 65,
+          "fast": 1,
+          "ofFast": 29
+        },
+        "along": {
+          "moves": 17.7,
+          "fast": 6.6,
+          "ofFast": 52
+        },
+        "against": {
+          "moves": 11.8,
+          "fast": 3.4,
+          "ofFast": 18
+        },
+        "radial": {
+          "moves": 5.5,
+          "fast": 0.3,
+          "ofFast": 1
+        }
+      },
+      "where": {
+        "from the Earth": 52,
+        "between outposts": 46,
+        "to the Earth": 2,
+        "no docking": 0
+      }
+    }
+  ],
+  "flights": [
+    {
+      "group": "Belt to belt, 1–4 hexes apart",
+      "routes": 2208,
+      "faster": 0,
+      "rounds": [
+        2.3,
+        2.3
+      ],
+      "fuel": [
+        2.9,
+        2.9
+      ]
+    },
+    {
+      "group": "Belt to belt, 5–8 hexes apart",
+      "routes": 2916,
+      "faster": 52,
+      "rounds": [
+        4.3,
+        3.8
+      ],
+      "fuel": [
+        4.4,
+        5.4
+      ]
+    },
+    {
+      "group": "Belt to belt, 9–12 hexes apart",
+      "routes": 2886,
+      "faster": 77,
+      "rounds": [
+        5.4,
+        4.6
+      ],
+      "fuel": [
+        5,
+        6.3
+      ]
+    },
+    {
+      "group": "From the Earth, against the orbits",
+      "routes": 34,
+      "faster": 32,
+      "rounds": [
+        4.3,
+        4
+      ],
+      "fuel": [
+        4.6,
+        5.3
+      ]
+    },
+    {
+      "group": "From the Earth, along the orbits",
+      "routes": 34,
+      "faster": 26,
+      "rounds": [
+        3.4,
+        3.1
+      ],
+      "fuel": [
+        3.4,
+        4.1
+      ]
+    },
+    {
+      "group": "From the Earth, opposite side",
+      "routes": 11,
+      "faster": 27,
+      "rounds": [
+        4.2,
+        3.9
+      ],
+      "fuel": [
+        4.1,
+        4.6
+      ]
+    },
+    {
+      "group": "From the Earth, same direction",
+      "routes": 11,
+      "faster": 0,
+      "rounds": [
+        2.7,
+        2.7
+      ],
+      "fuel": [
+        3.3,
+        3.3
+      ]
+    },
+    {
+      "group": "To the Earth, against the orbits",
+      "routes": 34,
+      "faster": 12,
+      "rounds": [
+        3,
+        2.9
+      ],
+      "fuel": [
+        3.4,
+        3.6
+      ]
+    },
+    {
+      "group": "To the Earth, along the orbits",
+      "routes": 34,
+      "faster": 26,
+      "rounds": [
+        4.4,
+        4.1
+      ],
+      "fuel": [
+        3.9,
+        4.8
+      ]
+    },
+    {
+      "group": "To the Earth, opposite side",
+      "routes": 11,
+      "faster": 27,
+      "rounds": [
+        3.9,
+        3.6
+      ],
+      "fuel": [
+        2.8,
+        3.7
+      ]
+    },
+    {
+      "group": "To the Earth, same direction",
+      "routes": 11,
+      "faster": 64,
+      "rounds": [
+        3.8,
+        3.2
+      ],
+      "fuel": [
+        4.5,
+        4.8
+      ]
+    }
+  ]
+}
