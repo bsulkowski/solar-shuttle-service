@@ -32,7 +32,7 @@ The current version of the rules is a draft for the first playtests: without ran
 - Additional flight regulations:
   - there must be at least as much fuel as the ship's speed – so that it can always stop,
   - the shuttle must be able to stop in time, without entering ring 1 or leaving the board.
-- No speed limit (unlike the board's reference model, which forbids speeds above 2):
+- No speed limit, as in the board's reference model (since version 1.0.2):
   - freedom of decision and minimalism: a restriction without a justification is redundant; fuel and braking keep the speed in check by themselves,
   - physics does not call for a limit either: the cost of flights at speeds 3–5 agrees with the board's model as well as at 1–2 (checked with its tools),
   - flying fast pays off from about 5 hexes: it usually saves a round for 1–2 units of fuel more,

@@ -43,7 +43,7 @@ A round corresponds to about 87 days. Every round, the first one included, start
 ## A player's turn
 
 1. **Orbital movement.** The shuttle moves together with the ring it is on; the speed marker moves with it. In the asteroid belt (rings 4–6) nothing moves. A shuttle on the Earth's station space moves together with the Earth; when leaving, at the start of its turn it returns to the Earth's hex instead of orbital movement.
-2. **Own movement** according to the board's reference model, but without its speed limit of 2:
+2. **Own movement** according to the board's reference model:
    - the shuttle has an own speed: as many hexes per round as it manages to accelerate to, in any direction,
    - during the turn the speed may be changed twice, each time by at most 1 hex in any direction: once before moving and once after moving,
    - each hex of speed change costs 1 unit of fuel; flying at a constant speed costs nothing,

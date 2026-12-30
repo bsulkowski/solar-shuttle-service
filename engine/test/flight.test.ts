@@ -115,6 +115,12 @@ describe('example routes (Hayabusa docs/routes.md)', () => {
     assert.equal(r.used, 3);
   });
 
+  it('belt 11/5 → Earth (11 h at the start) at speed 3', () => {
+    const r = replay(belt, [['SW', 'SE'], ['SE', 'NE'], ['NW', 'NW']]);
+    assert.ok(equals(r.pos, earthAt(11, r.rounds)));
+    assert.deepEqual([r.rounds, r.used], [3, 6]);
+  });
+
   it('within the belt: 11/5 → 9/2, 11/5 → 8/5 at speed 2, across to 5/2', () => {
     assert.equal(hexName(replay(belt, [['SW', null], [null, null], [null, null], [null, null], [null, 'NE']]).pos), 'belt 9/2');
     assert.equal(hexName(replay(belt, [['SW', null], ['SW', null], [null, null], ['NE', 'NE']]).pos), 'belt 8/5');

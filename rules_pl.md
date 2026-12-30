@@ -43,7 +43,7 @@ Runda odpowiada ok. 87 dniom. Każda runda, także pierwsza, zaczyna się od tur
 ## Tura gracza
 
 1. **Ruch po orbicie.** Prom przesuwa się razem z pierścieniem, na którym stoi; znacznik prędkości przesuwa się razem z nim. W pasie planetoid (pierścienie 4–6) nic się nie przesuwa. Prom na polu stacji Ziemi porusza się razem z Ziemią; odlatując, na początku tury wraca na pole Ziemi zamiast ruchu po orbicie.
-2. **Ruch własny** według modelu referencyjnego planszy, ale bez jego ograniczenia prędkości do 2:
+2. **Ruch własny** według modelu referencyjnego planszy:
    - prom ma prędkość własną: tyle pól na rundę, ile zdoła się rozpędzić, w dowolnym kierunku,
    - w turze prędkość można zmienić dwa razy, za każdym razem najwyżej o 1 pole w dowolnym kierunku: raz przed ruchem i raz po ruchu,
    - każde pole zmiany prędkości kosztuje 1 jednostkę paliwa; lot ze stałą prędkością nic nie kosztuje,

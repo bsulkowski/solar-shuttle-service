@@ -32,7 +32,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
   - prom musi umieć zatrzymać się w porę, nie wlatując na pierścień 1 ani poza planszę.
-- Bez limitu prędkości (inaczej niż w modelu referencyjnym planszy, który zakazuje prędkości ponad 2):
+- Bez limitu prędkości, jak w modelu referencyjnym planszy (od wersji 1.0.2):
   - swoboda decyzji i minimalizm: ograniczenie, które nie ma uzasadnienia, jest zbędne; paliwo i hamowanie same trzymają prędkość w ryzach,
   - fizyka też nie wymaga limitu: koszt lotów z prędkością 3–5 zgadza się z modelem planszy tak samo dobrze jak przy 1–2 (sprawdzone jej narzędziami),
   - szybki lot opłaca się od ok. 5 pól odległości: oszczędza zwykle rundę za 1–2 jednostki paliwa więcej,
