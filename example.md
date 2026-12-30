@@ -15,7 +15,7 @@ They sit in this order, to the left. Ada starts as the Master of the Spheres, ca
 | Captain | Style | Credits | Outposts | Dockings at the Earth |
 |---|---|---|---|---|
 | Ada | careful, returns to the Earth at a good moment | 243 | 14 | 2 |
-| Bruno | never returns, lives on emergency refuelling in the belt | 220 | 14 | 0 |
+| Bruno | never returns, lives on emergency refuelling in the belt | 214 | 13 | 0 |
 | Celina | flies far and fast for the highest fares | 285 | 12 | 1 |
 | Daniel | takes one more outpost even when it is time to return | 248 | 12 | 2 |
 
@@ -36,12 +36,12 @@ They sit in this order, to the left. Ada starts as the Master of the Spheres, ca
 ## The race for 4/8 (rounds 16–21)
 
 1. **Round 16.** Bruno services 3/8 for 25 but is left without fuel. Three hexes away is outpost 4/8. In round 17 its fare rises from 25 to 32, the highest on the board.
-2. **Rounds 17–18.** Bruno takes on emergency fuel, 1 unit per round. Celina leaves the Earth with full tanks, at speed 1 for now.
-3. **Round 19.** Bruno has 2 units by now. If he set out at once, he would reach 4/8 in round 21, and in that round he plays before Celina. But he prefers to collect a third, so as not to end up with empty tanks again. Right after him, Celina accelerates to 2.
-4. **Round 20.** Bruno sees that he will be late: he can be there in round 22 at the earliest. So he stops on the way at 4/6 and takes 20. Celina passes outposts 4/4 and 4/7 without stopping. Flying over an outpost gives nothing.
-5. **Round 21.** Celina slows down, brakes and services 4/8 for 32. In round 22 she adds the neighbouring 5/6, also for 32.
+2. **Rounds 17–18.** Bruno takes on emergency fuel, 1 unit per round. Celina leaves the Earth with full tanks and accelerates to speed 2.
+3. **Round 19.** Bruno has 2 units by now, exactly what the flight to 4/8 costs, and sets out at once. He will get there in round 21, and in that round he plays before Celina. If she flew at speed 2 at most, he would win. Right after him, Celina accelerates to 3, flies 3 hexes at once and starts braking after the move.
+4. **Round 20.** Bruno sees that Celina will be there in this very round. There is no point in flying on, so he brakes at 4/6 and takes 20. Celina slows down, brakes and services 4/8 for 32.
+5. **Rounds 21–22.** Celina stays where she is on emergency refuelling, because waiting pays: in round 22 the Earth arrives at 5 o'clock and the fare of the neighbouring 5/6 rises from 25 to 32. Then she collects it.
 
-Saving fuel cost Bruno one round, and that round cost him the best fare in the area.
+Speed 3 cost Celina 2 units of fuel more than the fastest flight at speed 2 and gave her one round. That round decided the race.
 
 ## Emergency refuelling in the belt
 
@@ -55,7 +55,6 @@ Refuelling requires a full turn of stopover. In round 15 Ada stands still at the
 2. **Rounds 28–30.** He sets off towards the Sun all the same, too early. He reaches ring 3 and brakes with 1 unit of fuel while the Earth is at 1 o'clock. On rings 2 and 3 there is no emergency refuelling but a delivery from the Earth: a top-up to 4, and the licence card is handed in.
 3. **Round 31.** Ring 3 would carry him further away, so Daniel returns to the belt and stops at 7/1. There is an outpost there, but without the card he cannot service it. The outpost stays on the board.
 4. **Rounds 32–33.** He flies to meet the Earth at 7 o'clock, docks, refuels to full and gets the card back.
-5. **Round 36.** Outpost 7/1 is serviced by Bruno, for 13 by now.
 
 Daniel could have avoided this: had he stopped in the belt in round 29, at 8/1, and used emergency refuelling, he would have reached the Earth in the same round 33, with his licence card.
 
@@ -64,5 +63,5 @@ Daniel could have avoided this: had he stopped in the belt in round 29, at 8/1, 
 - **A new outpost under the shuttle.** In round 3 Bruno services 11/3, and the dice point to the same hex. He services it again at the start of his turn in round 4, before leaving. In round 24 Ada draws an outpost exactly where Daniel is standing, and he makes use of it at once.
 - **Two outposts in one turn.** In that same turn in round 4, Bruno also hops to 10/7 and earns 26 in all.
 - **Waiting raises the price.** 4/8 starts with a fare of 16. Before Celina gets there, it is raised three times: 20, 25, 32.
-- **The last rounds.** Fuel for the way home is no longer needed. In round 34 Celina spends her last fuel on 8/7 for 32, and in round 36 Bruno does the same at 7/1.
+- **The last rounds.** Fuel for the way home is no longer needed. In round 34 Celina collects 1 more unit, and in round 35 she spends everything on 8/7 for 32.
 - **The end.** In round 36 the Earth returns to 1 o'clock for the sixth time and the counter shows 7. The players finish the round and compare their results.

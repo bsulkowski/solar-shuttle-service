@@ -31,6 +31,12 @@ The current version of the rules is a draft for the first playtests: without ran
 - The game tracks only propellant – the rest need not be a concern, because in practice the fuel limits force regular returns to the Earth.
 - Additional flight regulations:
   - there must be at least as much fuel as the ship's speed – so that it can always stop,
+  - the shuttle must be able to stop in time, without entering ring 1 or leaving the board.
+- No speed limit (unlike the board's reference model, which forbids speeds above 2):
+  - freedom of decision and minimalism: a restriction without a justification is redundant; fuel and braking keep the speed in check by themselves,
+  - physics does not call for a limit either: the cost of flights at speeds 3–5 agrees with the board's model as well as at 1–2 (checked with its tools),
+  - flying fast pays off from about 5 hexes: it usually saves a round for 1–2 units of fuel more,
+  - in the [simulation](engine/bench/README.md#flying-without-the-speed-limit) players fly faster than 2 about once per game, and earnings hardly change – such flights are rare but spectacular, and can decide a race for an attractive fare.
 - No ban on stopping without fuel on the inner rings (lifted: it could leave a shuttle that flew too close to the Sun with no legal move).
 - Emergency refuelling from the Earth: a shuttle that stops on an inner ring with less than 4 units of fuel receives fuel sent from the Earth (not from water mined from an asteroid) – topped up to 4:
   - help arrives at once – it is usually known a few turns in advance that the ship will get stuck, so the expedition with fuel is planned ahead,
@@ -100,7 +106,7 @@ The current version of the rules is a draft for the first playtests: without ran
 ### Tracking
 
 - Fuel and earnings: suitable tokens or a track on the board.
-- S³ tracks cannot be on the board – Hayabusa is a board for various games. A player mat under consideration: a standard playing card (63 × 88 mm) with room for three fuel d6 and a speed marker (0–2) – the "fuel ≥ speed" regulation can then be checked at a glance.
+- S³ tracks cannot be on the board – Hayabusa is a board for various games. A player mat under consideration: a standard playing card (63 × 88 mm) with room for three fuel d6 and a speed marker (0–5) – the "fuel ≥ speed" regulation can then be checked at a glance.
 - Fuel: the sum of three d6 – the contents of 3 propellant tanks; this matches well the ship models from the Hayabusa board, which have threefold symmetry. "0" in a tank: the die is removed from the mat/card.
 - Settling earnings needs small denominations anyway, because the differences between consecutive levels are small (10, 13, 16, 20, 25) – one has to be able to count to the unit. Denominations: 1, 5, 20, 100; number of tokens: 25 × 1, 20 × 5, 25 × 20, 20 × 100. With strict exchanging, e.g. 4 × 5 = 20 ones would be enough (all in use only when each of 5 players has a remainder of 4), but players are not forced to exchange to the optimal breakdown whenever possible – on average players need about 2 × 5 = 10 ones. Estimated earnings: about 200–250 credits per player in 30 rounds, the whole pool with 5 players about 1000–1500 (to be checked in playtests).
 

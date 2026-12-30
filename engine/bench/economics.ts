@@ -27,8 +27,11 @@ import { fileURLToPath } from 'node:url';
 import { SMART_NAVIGATOR, navigator } from '../src/agents/navigator.ts';
 import type { Agent } from '../src/decisions.ts';
 import { runGame } from '../src/engine.ts';
+import { setSpeedLimit } from '../src/flight.ts';
 import { hexKey } from '../src/hex.ts';
 import { createGame, type Variant } from '../src/state.ts';
+
+setSpeedLimit(2); // the rules of the time, up to version 0.6
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 

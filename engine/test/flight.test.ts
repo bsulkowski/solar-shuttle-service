@@ -4,7 +4,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { CHANGES, MAX_SPEED, canStop, orbit, setSpeedLimit, turns, type Change } from '../src/flight.ts';
+import { CHANGES, canStop, orbit, turns, type Change } from '../src/flight.ts';
 import { ZERO, beltField, beltHex, clock, crossed, earthHex, equals, hexName, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
 
 describe('board', () => {
@@ -126,12 +126,11 @@ describe('example routes (Hayabusa docs/routes.md)', () => {
 });
 
 describe('legal turns', () => {
-  it('keep fuel at least equal to speed, speed at most 2, and stay off ring 1 and the board edge', () => {
+  it('keep fuel at least equal to speed, and stay off ring 1 and the board edge', () => {
     for (let k = 2; k <= 6; k++) {
       for (const begin of ringHexes(k)) {
         for (const fuel of [0, 1, 2, 3, 4]) {
           for (const t of turns(begin, ZERO, fuel)) {
-            assert.ok(length(t.v1) <= 2 && length(t.v2) <= 2);
             assert.ok(fuel - t.cost >= length(t.v2));
             assert.ok(ring(t.to) >= 2 && ring(t.to) <= 6);
           }
@@ -148,35 +147,27 @@ describe('legal turns', () => {
     }
   });
 
-  it('never leave a shuttle unable to stop in its next turn', () => {
-    // From every reachable state a turn exists, starting from a standstill anywhere.
+  it('never leave a shuttle unable to stop, and the board allows speed 5 at most', () => {
+    // From every reachable state a turn exists, starting from a standstill anywhere with a full tank.
     const seen = new Set<string>();
     const queue: [Hex, Hex, number][] = [];
-    for (let k = 2; k <= 6; k++) for (const h of ringHexes(k)) queue.push([h, ZERO, 4]);
+    for (let k = 2; k <= 6; k++) for (const h of ringHexes(k)) queue.push([h, ZERO, 18]);
+    let top = 0;
     while (queue.length) {
       const [begin, v, fuel] = queue.pop()!;
       const key = `${begin.q},${begin.r},${v.q},${v.r},${fuel}`;
       if (seen.has(key)) continue;
       seen.add(key);
       const ts = turns(begin, v, fuel);
-      assert.ok(ts.length > 0, `no legal turn from ${hexName(begin)}`);
-      assert.ok(canStop(begin, v, fuel));
-      for (const t of ts) queue.push([orbit(t.to), t.v2, Math.max(fuel - t.cost, 2)]);
+      if (!ts.length || !canStop(begin, v, fuel)) assert.fail(`no legal turn from ${hexName(begin)}`);
+      for (const t of ts) {
+        if (!crossed(begin, t.v1).every((h) => ring(h) >= 2 && ring(h) <= 6)) assert.fail(`off limits from ${hexName(begin)}`);
+        top = Math.max(top, length(t.v1));
+        queue.push([orbit(t.to), t.v2, fuel - t.cost]);
+      }
     }
-    assert.ok(CHANGES.length === 7);
+    assert.equal(top, 5);
   });
-});
-
-describe('without the speed limit (an experiment outside the rules)', () => {
-  const free = (run: () => void) => {
-    setSpeedLimit(8);
-    try {
-      run();
-    } finally {
-      setSpeedLimit(MAX_SPEED);
-    }
-  };
-  const board = [2, 3, 4, 5, 6].flatMap((k) => ringHexes(k));
 
   it('a fast move passes every hex on its line, and both along an edge', () => {
     const pass = (v: Hex) => crossed(ZERO, v).slice(1).map((h) => `${h.q},${h.r}`).sort();
@@ -185,31 +176,21 @@ describe('without the speed limit (an experiment outside the rules)', () => {
     assert.deepEqual(pass({ q: 2, r: 2 }), ['0,1', '1,0', '1,1', '1,2', '2,1']);
   });
 
-  it('being able to stop means the same at speeds up to 2', () => {
-    const states = board.flatMap((h) => [...ringHexes(1), ...ringHexes(2)].flatMap((v) => [1, 2, 3, 4].map((fuel) => [h, v, fuel] as const)));
-    const ruled = states.map((s) => canStop(...s));
-    free(() => assert.deepEqual(states.map((s) => canStop(...s)), ruled));
+  it('stopping from speed 1 or 2 takes one turn, or cannot be done at all', () => {
+    const board = [2, 3, 4, 5, 6].flatMap((k) => ringHexes(k));
+    for (const begin of board) for (const v of [...ringHexes(1), ...ringHexes(2)]) for (const fuel of [1, 2, 3, 4]) {
+      assert.equal(canStop(begin, v, fuel), turns(begin, v, fuel).some((t) => equals(t.v2, ZERO)));
+    }
   });
 
-  it('no reachable state is a dead end, and the board allows speed 5 at most', () => {
-    free(() => {
-      const seen = new Set<string>();
-      const queue: [Hex, Hex, number][] = board.map((h) => [h, ZERO, 18]);
-      let top = 0;
-      while (queue.length) {
-        const [begin, v, fuel] = queue.pop()!;
-        const key = `${begin.q},${begin.r},${v.q},${v.r},${fuel}`;
-        if (seen.has(key)) continue;
-        seen.add(key);
-        const ts = turns(begin, v, fuel);
-        assert.ok(ts.length > 0, `no legal turn from ${hexName(begin)}`);
-        for (const t of ts) {
-          assert.ok(crossed(begin, t.v1).every((h) => ring(h) >= 2 && ring(h) <= 6));
-          top = Math.max(top, length(t.v1));
-          queue.push([orbit(t.to), t.v2, fuel - t.cost]);
-        }
-      }
-      assert.equal(top, 5);
-    });
+  it('braking within the belt takes 1, 2, 4 and 6 hexes from speed 2, 3, 4 and 5', () => {
+    // Each turn: one hex slower, the move, one hex slower again.
+    for (const [speed, way] of [[1, 0], [2, 1], [3, 2], [4, 4], [5, 6]]) {
+      // Straight towards the edge along ring 4's tangent: from the hex `way` short of ring 6 it works, one further it does not.
+      const at = (n: number) => ({ q: 6 - n, r: -6 }) as Hex;
+      const v = { q: speed, r: 0 };
+      assert.ok(canStop(at(way), v, speed), `speed ${speed}`);
+      if (way > 0) assert.ok(!canStop(at(way - 1), v, speed), `speed ${speed}, a hex too far`);
+    }
   });
 });

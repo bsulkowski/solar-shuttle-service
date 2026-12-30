@@ -40,16 +40,17 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 - **Where:** A player's turn, point 2. The rules close ring 1 and say nothing of the outer edge.
 - **Readings:** (a) a move may not pass beyond ring 6; (b) a shuttle may leave the board.
 - **Adopted:** (a).
+- **Flying over:** every hex on the straight line of the move counts, and both when it runs along the edge between two hexes. This goes for the closed ring 1 too.
 - **Why:** the board ends there, and the board's own route search (`routes.py`) does the same. Leaving the belt outwards gains nothing.
 - **Code:** `flight.ts` `moveAllowed`.
 
 ### P6. No flying into a dead end
 
 - **Where:** Flight regulations ("at least as much fuel as the shuttle's speed – so that it can always stop").
-- **Problem:** fuel alone does not guarantee a stop. A shuttle at speed 2 heading for ring 1 or the edge of the board may have no legal turn left: braking takes two changes, and the move between them would cross the closed ring.
-- **Readings:** (a) a second change is allowed only if the shuttle can still stop in its next turn; (b) any change within the fuel rule is allowed, and the rules need a penalty for a shuttle with no legal turn.
+- **Problem:** fuel alone does not guarantee a stop. A shuttle heading for ring 1 or the edge of the board may have no legal turn left: braking takes at least two changes, and the move between them would cross the closed ring.
+- **Readings:** (a) a second change is allowed only if the shuttle can still stop, in its next turn or over several turns; (b) any change within the fuel rule is allowed, and the rules need a penalty for a shuttle with no legal turn.
 - **Adopted:** (a).
-- **Why:** it keeps the game going without a new rule, and it is what a careful captain does anyway. It rarely bites: every example route of the board is allowed, and from every reachable position a legal turn exists (tested).
+- **Why:** it keeps the game going without a new rule, and it is what a careful captain does anyway. It rarely bites: every example route of the board is allowed, and from every reachable position a legal turn exists (tested). Up to version 0.6 there was a speed limit of 2 and one turn was enough; at speeds up to 2 both versions mean the same (tested too).
 - **Code:** `flight.ts` `secondChanges`, `canStop`.
 
 ### P12. When the fuel rule is checked

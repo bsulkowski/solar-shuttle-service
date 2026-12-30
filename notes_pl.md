@@ -31,6 +31,12 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 - Gra śledzi tylko materiał pędny – resztą nie trzeba się przejmować, bo w praktyce ograniczenia paliwa wymuszają regularne powroty na Ziemię.
 - Dodatkowe przepisy lotów:
   - paliwa musi być co najmniej tyle, ile wynosi prędkość statku – tak, żeby zawsze mógł się zatrzymać,
+  - prom musi umieć zatrzymać się w porę, nie wlatując na pierścień 1 ani poza planszę.
+- Bez limitu prędkości (inaczej niż w modelu referencyjnym planszy, który zakazuje prędkości ponad 2):
+  - swoboda decyzji i minimalizm: ograniczenie, które nie ma uzasadnienia, jest zbędne; paliwo i hamowanie same trzymają prędkość w ryzach,
+  - fizyka też nie wymaga limitu: koszt lotów z prędkością 3–5 zgadza się z modelem planszy tak samo dobrze jak przy 1–2 (sprawdzone jej narzędziami),
+  - szybki lot opłaca się od ok. 5 pól odległości: oszczędza zwykle rundę za 1–2 jednostki paliwa więcej,
+  - w [symulacji](engine/bench/README_pl.md#loty-bez-limitu-prędkości) gracze latają szybciej niż 2 mniej więcej raz na partię, a zarobki prawie się nie zmieniają – przeloty są rzadkie, ale efektowne, i mogą rozstrzygnąć wyścig po atrakcyjną stawkę.
 - Bez zakazu zatrzymywania się bez paliwa na wewnętrznych pierścieniach (zdjęty: mógł zostawić prom, który doleciał za blisko Słońca, bez żadnego dozwolonego ruchu).
 - Awaryjne tankowanie z Ziemi: prom, który zatrzyma się na wewnętrznym pierścieniu, mając mniej niż 4 jednostki paliwa, dostaje paliwo przysłane z Ziemi (nie z wydobycia wody z planetoidy) – uzupełnienie do 4:
   - pomoc nadchodzi od razu – zwykle już parę tur wcześniej wiadomo, że statek utknie, więc ekspedycję z paliwem planuje się z wyprzedzeniem,
@@ -100,7 +106,7 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 ### Śledzenie
 
 - Paliwo i zarobki: odpowiednie żetony albo ścieżka na planszy.
-- Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Rozważana planszetka gracza: standardowa karta do gry (63 × 88 mm) z miejscem na trzy k6 paliwa i znacznikiem prędkości (0–2) – przepis „paliwo ≥ prędkość” sprawdza się wtedy jednym spojrzeniem.
+- Ścieżki S³ nie mogą być na planszy – Hayabusa jest planszą dla różnych gier. Rozważana planszetka gracza: standardowa karta do gry (63 × 88 mm) z miejscem na trzy k6 paliwa i znacznikiem prędkości (0–5) – przepis „paliwo ≥ prędkość” sprawdza się wtedy jednym spojrzeniem.
 - Paliwo: suma wartości z trzech k6 – zawartość 3 zbiorników z paliwem (materiałem pędnym); dobrze koresponduje z modelami statków z planszy Hayabusa, które mają potrójną symetrię. „0” w zbiorniku: zdjęcie danej kostki z planszetki/karty.
 - Rozliczanie dochodów i tak wymaga małych nominałów, bo różnice między kolejnymi stopniami są małe (10, 13, 16, 20, 25) – trzeba móc liczyć co do jednego. Nominały: 1, 5, 20, 100; liczba żetonów: 25 × 1, 20 × 5, 25 × 20, 20 × 100. Przy ścisłej wymianie wystarczyłoby np. 4 × 5 = 20 jedynek (wszystkie zajęte dopiero, gdy każdy z 5 graczy ma resztę 4), ale nie zmuszamy graczy do wymiany do optymalnego rozkładu zawsze, gdy się da – średnio gracze potrzebują ok. 2 × 5 = 10 jedynek. Szacunek zarobku: ok. 200–250 kredytów na gracza w 30 rundach, cała pula przy 5 graczach ok. 1000–1500 (do sprawdzenia na testach).
 

@@ -1,8 +1,8 @@
-// How often would players fly faster than 2 without the speed limit? An
-// experiment outside the rules: the smart and aware Navigator at every seat,
-// once with the limit and once without, on the same seeds. Without the limit a
+// How often do players fly faster than 2 without a speed limit? Up to version
+// 0.6 the rules had a limit of 2; this comparison led to dropping it. The smart and aware Navigator at every seat,
+// once with that limit and once without, on the same seeds. Without the limit a
 // shuttle must still be able to stop in time: on the board, off the closed
-// ring 1, with the fuel it has (setSpeedLimit in src/flight.ts).
+// ring 1, with the fuel it has.
 //
 //   npm run speed            # 40 games per setting, about 12 minutes
 //   npm run speed -- 20      # fewer games
@@ -20,12 +20,14 @@ import { fileURLToPath } from 'node:url';
 
 import { AWARE_NAVIGATOR, SMART_NAVIGATOR, navigator, type NavigatorOptions } from '../src/agents/navigator.ts';
 import { runGame } from '../src/engine.ts';
-import { MAX_SPEED, orbit, setSpeedLimit, turns } from '../src/flight.ts';
+import { NO_SPEED_LIMIT, orbit, setSpeedLimit, turns } from '../src/flight.ts';
 import { ZERO, add, alongRing, clock, crossed, earthHex, hexKey, length, ring, ringHexes, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
-const FREE = 8; // more than any flight on the board can use
+/** The limit of the rules up to version 0.6. */
+const MAX_SPEED = 2;
+const FREE = NO_SPEED_LIMIT;
 const CHUNK = 2;
 
 const STYLES: Record<string, { label: string; options: NavigatorOptions }> = {

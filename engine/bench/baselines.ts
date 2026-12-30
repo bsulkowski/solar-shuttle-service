@@ -16,10 +16,13 @@ import { navigator } from '../src/agents/navigator.ts';
 import { randomAgent } from '../src/agents/random.ts';
 import type { Agent } from '../src/decisions.ts';
 import { runGame } from '../src/engine.ts';
+import { setSpeedLimit } from '../src/flight.ts';
 import { FARES } from '../src/fares.ts';
 import { createGame } from '../src/state.ts';
 
 const games = Number(process.argv[2] ?? 100);
+setSpeedLimit(2); // the rules of the time, up to version 0.6
+
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 
 const AGENTS: Record<string, (seed: number) => Agent> = {

@@ -9,7 +9,7 @@ npm run baselines          # 100 games per setting, about 6 minutes
 npm run baselines -- 20    # fewer games
 ```
 
-**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#an-economics-experiment-not-kept) covers an experiment that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine.
+**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#an-economics-experiment-not-kept) covers an experiment that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine. All studies except [flying without the speed limit](#flying-without-the-speed-limit) were measured with the speed limit of 2 that was in force up to v0.6; their scripts set it themselves.
 
 ## Setup
 
@@ -141,7 +141,7 @@ At the end of a game of 36 / 48 / 60 rounds:
 
 ## Flying without the speed limit
 
-Outside the rules: how often would players fly faster than 2 if the limit were lifted? A shuttle must still be able to stop in time: on the board, off ring 1, with the fuel it has, over several turns if need be. At speeds up to 2 this is exactly the present rule. `npm run speed` (40 pairs of games per setting, about 12 minutes) plays the same seeds with the limit and without; the smart and aware Navigator at every seat, in several styles: always the fastest flight, or fuel at a price in credits, with different reserves for the way home. Results in `results/speed.md`.
+Up to v0.6 the rules forbade speeds above 2. How often do players fly faster when there is no limit? A shuttle must still be able to stop in time: on the board, off ring 1, with the fuel it has, over several turns if need be. At speeds up to 2 this is exactly the same as before. After this study the limit was dropped. `npm run speed` (40 pairs of games per setting, about 12 minutes) plays the same seeds with the limit and without; the smart and aware Navigator at every seat, in several styles: always the fastest flight, or fuel at a price in credits, with different reserves for the way home. Results in `results/speed.md`.
 
 | 4 players, style | Moves faster than 2, % | Per captain and game | Captains who used it at least once, % | Gain without the limit, credits |
 |---|---|---|---|---|

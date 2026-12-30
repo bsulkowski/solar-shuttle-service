@@ -16,10 +16,13 @@ import { fileURLToPath } from 'node:url';
 
 import { navigator } from '../src/agents/navigator.ts';
 import { runGame } from '../src/engine.ts';
+import { setSpeedLimit } from '../src/flight.ts';
 import { hexKey } from '../src/hex.ts';
 import { createGame, type Variant } from '../src/state.ts';
 
 const games = Number(process.argv[2] ?? 50);
+setSpeedLimit(2); // the rules of the time, up to version 0.6
+
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 
 const VARIANTS: Record<string, { label: string; variant: Partial<Variant> }> = {

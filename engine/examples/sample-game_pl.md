@@ -210,7 +210,7 @@ Ziemia na godzinie 1, licznik okrążeń: 4. Podbite: 1/7 → 13, 1/2 → 13.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Celina | 3@3 | – | 4/1 | – | ↘ | 17 | 85 |  |
+| Celina | 3@3 | ↙ | 4/2 | – | ↙↘ | 16 | 85 |  |
 | Daniel | 2@1 | – | 2@1 | ↙ | ↙ | 17 | 101 | na stacji |
 | Ada | 2@1 | → | 2@1 | ↙ | ↙ | 17 | 66 | na stacji Ziemi, zbiorniki pełne |
 | Bruno | 3/8 | – | 3/8 | – | 0 | 2 | 129 | awaryjne tankowanie, +1 |
@@ -223,8 +223,8 @@ Ziemia na godzinie 11, licznik okrążeń: 4. Podbite: 11/1 → 16, 12/6 → 13.
 |---|---|---|---|---|---|---|---|---|
 | Daniel | 2@11 | ↙ | 2@9 | → | ↙↘ | 15 | 101 |  |
 | Ada | 2@11 | – | 2@10 | → | ↘ | 16 | 66 |  |
-| Bruno | 3/8 | – | 3/8 | – | 0 | 3 | 129 | awaryjne tankowanie, +1 |
-| Celina | 4/1 | ↙ | 4/4 | – | ↙↘ | 16 | 85 |  |
+| Bruno | 3/8 | ↙ | 4/6 | – | ↙ | 1 | 129 |  |
+| Celina | 4/2 | ↙ | 5/3 | ↗ | ↙↘ | 14 | 85 |  |
 
 ## Runda 20
 
@@ -233,8 +233,8 @@ Ziemia na godzinie 9, licznik okrążeń: 4. Podbite: 9/2 → 16, 10/2 → 16.
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Ada | 2@8 | ↘ | 3@6,4 | – | ↘↘ | 15 | 66 |  |
-| Bruno | 3/8 | ↙ | 4/6 | ↗ | 0 | 1 | 149 | **obsługa 4/6 za 20**; nowa placówka na 12/3 |
-| Celina | 4/4 | – | 4/7 | – | ↙↘ | 16 | 85 |  |
+| Bruno | 4/6 | ↗ | 4/6 | – | 0 | 0 | 149 | **obsługa 4/6 za 20**; nowa placówka na 12/3 |
+| Celina | 5/3 | ↗ | 4/8 | ↖ | 0 | 12 | 117 | **obsługa 4/8 za 32**; nowa placówka na 2/7 |
 | Daniel | 2@7 | → | 6/2 | – | ↘↘ | 14 | 101 |  |
 
 ## Runda 21
@@ -243,8 +243,8 @@ Ziemia na godzinie 7, licznik okrążeń: 4. Podbite: 8/3 → 25, 7/6 → 25, 8/
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Bruno | 4/6 | – | 4/6 | – | 0 | 2 | 149 | awaryjne tankowanie, +1 |
-| Celina | 4/7 | ↖ | 4/8 | ↗ | 0 | 14 | 117 | **obsługa 4/8 za 32**; nowa placówka na 2/7 |
+| Bruno | 4/6 | – | 4/6 | – | 0 | 1 | 149 | awaryjne tankowanie, +1 |
+| Celina | 4/8 | – | 4/8 | – | 0 | 13 | 117 | awaryjne tankowanie, +1 |
 | Daniel | 6/2 | ↖ | 6/3 | ↖ | 0 | 12 | 121 | **obsługa 6/3 za 20**; nowa placówka na 6/1 |
 | Ada | 3@5,6 | ↖ | 6/1 | ↖ | 0 | 13 | 76 | **obsługa 6/1 za 10**; nowa placówka na 1/8 |
 
@@ -254,21 +254,21 @@ Ziemia na godzinie 5, licznik okrążeń: 4. Podbite: 6/6 → 25, 5/6 → 32, 5/
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Celina | 4/8 | ← | 5/6 | → | 0 | 12 | 149 | **obsługa 5/6 za 32**; nowa placówka na 3/2 |
+| Celina | 4/8 | ← | 5/6 | → | 0 | 11 | 149 | **obsługa 5/6 za 32**; nowa placówka na 3/2 |
 | Daniel | 6/3 | ← | 6/4 | – | ← | 11 | 121 |  |
 | Ada | 6/1 | → | 5/2 | ← | 0 | 11 | 96 | **obsługa 5/2 za 20**; nowa placówka na 12/2 |
-| Bruno | 4/6 | ← | 4/5 | → | 0 | 0 | 165 | **obsługa 4/5 za 16**; nowa placówka na 6/4 |
+| Bruno | 4/6 | – | 4/6 | – | 0 | 2 | 149 | awaryjne tankowanie, +1 |
 
 ## Runda 23
 
-Ziemia na godzinie 3, licznik okrążeń: 4. Podbite: 4/4 → 16, 4/7 → 16, 3/2 → 13.
+Ziemia na godzinie 3, licznik okrążeń: 4. Podbite: 4/5 → 20, 4/4 → 16, 4/7 → 16, 3/2 → 13.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Daniel | 6/4 | ↘ | 6/6 | ↗ | 0 | 9 | 146 | **obsługa 6/6 za 25**; nowa placówka na 8/2 |
 | Ada | 5/2 | ↗ | 5/1 | ↙ | 0 | 9 | 128 | **obsługa 5/1 za 32**; nowa placówka na 4/1 |
-| Bruno | 4/5 | – | 4/5 | – | 0 | 1 | 165 | awaryjne tankowanie, +1 |
-| Celina | 5/6 | – | 5/6 | ↖ | ↖ | 11 | 149 |  |
+| Bruno | 4/6 | ← | 4/5 | → | 0 | 0 | 169 | **obsługa 4/5 za 20**; nowa placówka na 6/4 |
+| Celina | 5/6 | – | 5/6 | ↖ | ↖ | 10 | 149 |  |
 
 ## Runda 24
 
@@ -277,8 +277,8 @@ Ziemia na godzinie 1, licznik okrążeń: 5. Podbite: 1/7 → 16, 1/2 → 16, 2/
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Ada | 5/1 | → | 4/4 | ← | 0 | 7 | 144 | **obsługa 4/4 za 16**; nowa placówka na 6/6 |
-| Bruno | 4/5 | – | 4/5 | – | 0 | 2 | 165 | awaryjne tankowanie, +1 |
-| Celina | 5/6 | ← | 6/3 | – | ↖← | 10 | 149 |  |
+| Bruno | 4/5 | – | 4/5 | – | 0 | 1 | 169 | awaryjne tankowanie, +1 |
+| Celina | 5/6 | ← | 6/3 | – | ↖← | 9 | 149 |  |
 | Daniel | 6/6 | ↖ | 6/5 | – | ↖ | 8 | 156 | **obsługa 6/6 za 10**; nowa placówka na 11/7 |
 
 ## Runda 25
@@ -287,8 +287,8 @@ Ziemia na godzinie 11, licznik okrążeń: 5. Podbite: 11/1 → 20, 12/6 → 16,
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Bruno | 4/5 | ↘ | 4/7 | ↖ | 0 | 0 | 181 | **obsługa 4/7 za 16**; nowa placówka na 3/3 |
-| Celina | 6/3 | – | 7/1 | – | ↖← | 10 | 149 |  |
+| Bruno | 4/5 | – | 4/5 | – | 0 | 2 | 169 | awaryjne tankowanie, +1 |
+| Celina | 6/3 | – | 7/1 | – | ↖← | 9 | 149 |  |
 | Daniel | 6/5 | – | 7/2 | ↘ | 0 | 7 | 176 | **obsługa 7/2 za 20**; nowa placówka na 6/3 |
 | Ada | 4/4 | ↗ | 4/3 | – | ↗ | 6 | 144 |  |
 
@@ -298,10 +298,10 @@ Ziemia na godzinie 9, licznik okrążeń: 5. Podbite: 9/2 → 20, 10/2 → 20.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Celina | 7/1 | – | 8/1 | – | ↖← | 10 | 149 |  |
+| Celina | 7/1 | – | 8/1 | – | ↖← | 9 | 149 |  |
 | Daniel | 7/2 | ↙ | 7/3 | ↗ | 0 | 5 | 196 | **obsługa 7/3 za 20**; nowa placówka na 12/8 |
 | Ada | 4/3 | ← | 4/1 | ↘ | 0 | 4 | 154 | **obsługa 4/1 za 10**; nowa placówka na 1/3 |
-| Bruno | 4/7 | – | 4/7 | – | 0 | 1 | 181 | awaryjne tankowanie, +1 |
+| Bruno | 4/5 | ↘ | 4/7 | ↖ | 0 | 0 | 185 | **obsługa 4/7 za 16**; nowa placówka na 3/3 |
 
 ## Runda 27
 
@@ -311,8 +311,8 @@ Ziemia na godzinie 7, licznik okrążeń: 5. Podbite: 8/3 → 32, 7/6 → 32, 8/
 |---|---|---|---|---|---|---|---|---|
 | Daniel | 7/3 | ← | 7/6 | → | 0 | 3 | 228 | **obsługa 7/6 za 32**; nowa placówka na 10/1 |
 | Ada | 4/1 | – | 4/1 | – | 0 | 5 | 154 | awaryjne tankowanie, +1 |
-| Bruno | 4/7 | – | 4/7 | – | 0 | 2 | 181 | awaryjne tankowanie, +1 |
-| Celina | 8/1 | ↘ | 8/3 | → | 0 | 8 | 181 | **obsługa 8/3 za 32**; nowa placówka na 1/5 |
+| Bruno | 4/7 | – | 4/7 | – | 0 | 1 | 185 | awaryjne tankowanie, +1 |
+| Celina | 8/1 | ↘ | 8/3 | → | 0 | 7 | 181 | **obsługa 8/3 za 32**; nowa placówka na 1/5 |
 
 ## Runda 28
 
@@ -321,8 +321,8 @@ Ziemia na godzinie 5, licznik okrążeń: 5. Podbite: 6/4 → 13, 6/3 → 13.
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Ada | 4/1 | ← | 3@3,6 | – | ← | 4 | 154 |  |
-| Bruno | 4/7 | ← | 5/3 | – | ← | 1 | 181 |  |
-| Celina | 8/3 | → | 8/1 | ← | 0 | 6 | 201 | **obsługa 8/1 za 20**; nowa placówka na 11/2 |
+| Bruno | 4/7 | – | 4/7 | – | 0 | 2 | 185 | awaryjne tankowanie, +1 |
+| Celina | 8/3 | → | 8/1 | ← | 0 | 5 | 201 | **obsługa 8/1 za 20**; nowa placówka na 7/1 |
 | Daniel | 7/6 | ↗ | 7/5 | – | ↗ | 2 | 228 |  |
 
 ## Runda 29
@@ -331,8 +331,8 @@ Ziemia na godzinie 3, licznik okrążeń: 5. Podbite: 3/2 → 16, 3/3 → 13.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Bruno | 5/3 | – | 5/5 | – | ← | 1 | 181 |  |
-| Celina | 8/1 | ↖ | 8/2 | – | ↖ | 5 | 201 |  |
+| Bruno | 4/7 | ← | 5/3 | – | ← | 1 | 185 |  |
+| Celina | 8/1 | ↖ | 8/2 | – | ↖ | 4 | 201 |  |
 | Daniel | 7/5 | – | 8/1 | – | ↗ | 2 | 228 |  |
 | Ada | 3@3 | – | 2@3 | → | 0 | 18 | 154 | na stacji Ziemi, zbiorniki pełne |
 
@@ -342,21 +342,21 @@ Ziemia na godzinie 1, licznik okrążeń: 6. Podbite: 1/7 → 20, 1/2 → 20, 2/
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Celina | 8/2 | – | 9/1 | – | ↖ | 5 | 201 |  |
+| Celina | 8/2 | – | 9/1 | – | ↖ | 4 | 201 |  |
 | Daniel ✗ | 8/1 | – | 3@7,6 | ↙ | 0 | 4 | 228 | awaryjna dostawa do 4, karta licencji oddana |
 | Ada | 2@1 | → | 3@1,6 | – | → | 17 | 154 | na stacji |
-| Bruno | 5/5 | – | 6/3 | → | 0 | 0 | 194 | **obsługa 6/3 za 13**; nowa placówka na 7/1 |
+| Bruno | 5/3 | – | 5/5 | – | ← | 1 | 185 |  |
 
 ## Runda 31
 
-Ziemia na godzinie 11, licznik okrążeń: 6. Podbite: 11/1 → 25, 12/6 → 20, 12/3 → 16, 12/2 → 16, 11/7 → 16, 12/8 → 13, 11/2 → 13.
+Ziemia na godzinie 11, licznik okrążeń: 6. Podbite: 11/1 → 25, 12/6 → 20, 12/3 → 16, 12/2 → 16, 11/7 → 16, 12/8 → 13.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Daniel ✗ | 3@7 | ↘ | 7/1 | ↖ | 0 | 2 | 228 | dokuje przy 7/1 bez karty licencji: bez obsługi |
 | Ada | 3@1 | ↖ | 1/2 | ↙ | 0 | 15 | 174 | **obsługa 1/2 za 20**; nowa placówka na 7/2 |
-| Bruno | 6/3 | – | 6/3 | – | 0 | 1 | 194 | awaryjne tankowanie, +1 |
-| Celina | 9/1 | – | 9/2 | ↘ | 0 | 4 | 221 | **obsługa 9/2 za 20**; nowa placówka na 2/1 |
+| Bruno | 5/5 | – | 6/3 | → | 0 | 0 | 198 | **obsługa 6/3 za 13**; nowa placówka na 11/2 |
+| Celina | 9/1 | – | 9/2 | ↘ | 0 | 3 | 221 | **obsługa 9/2 za 20**; nowa placówka na 2/1 |
 
 ## Runda 32
 
@@ -365,8 +365,8 @@ Ziemia na godzinie 9, licznik okrążeń: 6. Podbite: 10/2 → 25, 10/1 → 13.
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Ada | 1/2 | → | 1/5 | ← | 0 | 13 | 187 | **obsługa 1/5 za 13**; nowa placówka na 8/4 |
-| Bruno | 6/3 | – | 6/3 | – | 0 | 2 | 194 | awaryjne tankowanie, +1 |
-| Celina | 9/2 | ← | 9/3 | – | ← | 3 | 221 |  |
+| Bruno | 6/3 | – | 6/3 | – | 0 | 1 | 198 | awaryjne tankowanie, +1 |
+| Celina | 9/2 | ← | 9/3 | – | ← | 2 | 221 |  |
 | Daniel ✗ | 7/1 | ↖ | 3@7 | – | ↖ | 1 | 228 | dokuje przy 7/1 bez karty licencji: bez obsługi |
 
 ## Runda 33
@@ -375,21 +375,21 @@ Ziemia na godzinie 7, licznik okrążeń: 6. Podbite: 8/8 → 32, 8/7 → 32, 7/
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Bruno | 6/3 | ← | 6/4 | → | 0 | 0 | 207 | **obsługa 6/4 za 13**; nowa placówka na 2/8 |
-| Celina | 9/3 | – | 8/8 | → | 0 | 2 | 253 | **obsługa 8/8 za 32**; nowa placówka na 9/6 |
+| Bruno | 6/3 | – | 6/3 | – | 0 | 2 | 198 | awaryjne tankowanie, +1 |
+| Celina | 9/3 | – | 8/8 | → | 0 | 1 | 253 | **obsługa 8/8 za 32**; nowa placówka na 9/6 |
 | Daniel | 3@6,4 | – | 2@7 | ↘ | 0 | 18 | 228 | na stacji Ziemi, zbiorniki pełne, karta licencji wraca |
 | Ada | 1/5 | → | 1/7 | ← | 0 | 11 | 207 | **obsługa 1/7 za 20**; nowa placówka na 2/2 |
 
 ## Runda 34
 
-Ziemia na godzinie 5, licznik okrążeń: 6. Podbite: brak placówek do podbicia.
+Ziemia na godzinie 5, licznik okrążeń: 6. Podbite: 6/4 → 16.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
-| Celina | 8/8 | ↘ | 8/7 | ↖ | 0 | 0 | 285 | **obsługa 8/7 za 32**; nowa placówka na 1/6 |
+| Celina | 8/8 | – | 8/8 | – | 0 | 2 | 253 | awaryjne tankowanie, +1 |
 | Daniel | 2@5 | – | 2@5 | – | 0 | 18 | 228 | na stacji |
 | Ada | 1/7 | ↘ | 1/8 | ↖ | 0 | 9 | 223 | **obsługa 1/8 za 16**; nowa placówka na 6/8 |
-| Bruno | 6/4 | – | 6/4 | – | 0 | 1 | 207 | awaryjne tankowanie, +1 |
+| Bruno | 6/3 | ← | 6/4 | → | 0 | 0 | 214 | **obsługa 6/4 za 16**; nowa placówka na 2/8 |
 
 ## Runda 35
 
@@ -399,18 +399,18 @@ Ziemia na godzinie 3, licznik okrążeń: 6. Podbite: 3/2 → 20, 3/3 → 16.
 |---|---|---|---|---|---|---|---|---|
 | Daniel | 2@3 | ↘ | 3@3,6 | – | ↘ | 17 | 228 | na stacji |
 | Ada | 1/8 | ↘ | 2/6 | – | ↘ | 8 | 223 |  |
-| Bruno | 6/4 | – | 6/4 | – | 0 | 2 | 207 | awaryjne tankowanie, +1 |
-| Celina | 8/7 | – | 8/7 | – | 0 | 1 | 285 | awaryjne tankowanie, +1 |
+| Bruno | 6/4 | – | 6/4 | – | 0 | 1 | 214 | awaryjne tankowanie, +1 |
+| Celina | 8/8 | ↘ | 8/7 | ↖ | 0 | 0 | 285 | **obsługa 8/7 za 32**; nowa placówka na 1/6 |
 
 ## Runda 36
 
-Ziemia na godzinie 1, licznik okrążeń: 7. Podbite: 2/7 → 20, 1/3 → 16, 2/1 → 13, 2/8 → 13, 2/2 → 13, 1/6 → 13.
+Ziemia na godzinie 1, licznik okrążeń: 7. Podbite: 2/7 → 20, 1/3 → 16, 2/1 → 13, 2/2 → 13, 2/8 → 13, 1/6 → 13.
 
 | Kapitan | Początek | Przed | Ruch na | Po | Prędkość | Paliwo | Kredyty | Co się dzieje |
 |---|---|---|---|---|---|---|---|---|
 | Ada | 2/6 | – | 2/7 | ↖ | 0 | 7 | 243 | **obsługa 2/7 za 20**; nowa placówka na 8/3 |
-| Bruno | 6/4 | ↖ | 7/1 | ↘ | 0 | 0 | 220 | **obsługa 7/1 za 13**; nowa placówka na 7/1 |
-| Celina | 8/7 | – | 8/7 | – | 0 | 2 | 285 | awaryjne tankowanie, +1 |
+| Bruno | 6/4 | – | 6/4 | – | 0 | 2 | 214 | awaryjne tankowanie, +1 |
+| Celina | 8/7 | – | 8/7 | – | 0 | 1 | 285 | awaryjne tankowanie, +1 |
 | Daniel | 3@3 | ↗ | 3/2 | ← | 0 | 15 | 248 | **obsługa 3/2 za 20**; nowa placówka na 7/5 |
 
 ## Wynik końcowy
@@ -418,6 +418,6 @@ Ziemia na godzinie 1, licznik okrążeń: 7. Podbite: 2/7 → 20, 1/3 → 16, 2/
 | Kapitan | Kredyty | Obsłużone placówki | Dokowania na Ziemi | Awaryjne tankowanie, rundy | Awaryjne dostawy |
 |---|---|---|---|---|---|
 | Ada | 243 | 14 | 2 | 2 | 0 |
-| Bruno | 220 | 14 | 0 | 12 | 0 |
-| Celina | 285 | 12 | 1 | 2 | 0 |
+| Bruno | 214 | 13 | 0 | 12 | 0 |
+| Celina | 285 | 12 | 1 | 3 | 0 |
 | Daniel | 248 | 12 | 2 | 1 | 1 |

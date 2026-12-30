@@ -9,7 +9,7 @@ The "Heading", "Description" and "Effect" columns contain what the player will r
 | Heading | Description | Effect | Design notes |
 |---------|-------------|--------|--------------|
 | Navigator slip-up | | In the next turn, the speed may change by only 1 hex and only after moving. | A softened version of the idea "a navigator abusing narcotics – wrong course". Delayed effect – needs a marker. At speed 2 the ship overshoots the target by one hex. |
-| Daredevil pilot | | In one half of the turn, the speed may change by 2 hexes (fuel paid as usual, speed limit unchanged). | |
+| Daredevil pilot | | In one half of the turn, the speed may change by 2 hexes (fuel paid as usual, the shuttle must still be able to stop in time). | |
 | Fuel leak | In a hurry, a technician failed to tighten a valve during a routine tank check, because he wanted to make it to the mandatory recurring meeting on corporate values. Truth be told, he would easily have made it, but earlier he got absorbed in a message from his family that had just arrived for his birthday. | −1 fuel (not below the minimum set by the flight regulations). | That the leak does not go below the minimum is justified by "the mechanic noticed in time". No official heading yet. |
 | "Borrowed" fuel | The crew helped themselves to some fuel from the outpost. They sincerely intend to give it back next time they are at this outpost – that this will hardly happen in their lifetime bothers no one. | +1 fuel. | After being serviced, the outpost disappears from the board, so the mechanics confirm the joke. |
 | Water surplus at the outpost | | A turn docked gives +2 fuel instead of +1. | |

@@ -85,7 +85,8 @@ function beltTrades(from: Hex): ReadonlyMap<number, Leg[]> {
  * hex without leaving the belt, with at most 4 fuel, and the fuel that takes.
  */
 export function beltLegs(from: Hex): ReadonlyMap<number, Leg> {
-  const cached = legCache.get(hexKey(from));
+  const cacheKey = hexKey(from) * 10 + speedLimit();
+  const cached = legCache.get(cacheKey);
   if (cached) return cached;
   const legs = new Map<number, Leg>();
   const budget = 4;
@@ -109,7 +110,7 @@ export function beltLegs(from: Hex): ReadonlyMap<number, Leg> {
     }
     layer = [...next.values()];
   }
-  legCache.set(hexKey(from), legs);
+  legCache.set(cacheKey, legs);
   return legs;
 }
 

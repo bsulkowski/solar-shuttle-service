@@ -22,9 +22,14 @@ function place(h: Hex, lang: Lang = 'en'): string {
 /** A velocity as one arrow per hex of speed, or 0. */
 function speed(v: Hex): string {
   const names = Object.keys(DIRS) as Dir[];
-  for (const a of names) if (DIRS[a].q === v.q && DIRS[a].r === v.r) return ARROWS[a];
-  for (const a of names) for (const b of names) if (DIRS[a].q + DIRS[b].q === v.q && DIRS[a].r + DIRS[b].r === v.r && length(v) === 2) return ARROWS[a] + ARROWS[b];
-  return '0';
+  let out = '';
+  // One arrow for each hex: the first direction that brings the rest closer to 0.
+  for (let left = v; length(left) > 0; ) {
+    const d = names.find((n) => length({ q: left.q - DIRS[n].q, r: left.r - DIRS[n].r }) < length(left))!;
+    left = { q: left.q - DIRS[d].q, r: left.r - DIRS[d].r };
+    out += ARROWS[d];
+  }
+  return out || '0';
 }
 
 const TEXT = {

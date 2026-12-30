@@ -10,6 +10,7 @@ Work in progress – see the [rules draft](rules.md), the [design notes](notes.m
 
 | Version | Date | Changes |
 |---|---|---|
+| 0.7 | 2026-12-30 | No speed limit: a shuttle only has to be able to stop in time<br>Example game, with a race decided by speed 3<br>Engine: a study of flights without the speed limit |
 | 0.6 | 2026-12-27 | A game of 36 rounds for every number of players, with longer ones to choose: 48 or 60<br>Fares of 80–125 marked with both rings<br>Fewer components: 25 pieces of each colour, 20 red and 10 purple rings<br>Engine: the aware Navigator, a study of how long outposts wait |
 | 0.5 | 2026-12-27 | Rules draft for the first playtests (without random events)<br>30-round game measured in Earth orbits<br>Emergency fuel delivery from Earth<br>Licence cards<br>All documents in English and Polish<br>Rules engine; rules clarified with it |
 | 0.4.1 | 2026-12-23 | Repository opened to the public<br>Design notes split into mechanics, game world and random events<br>Life on board the shuttle |

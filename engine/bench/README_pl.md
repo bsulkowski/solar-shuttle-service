@@ -9,7 +9,7 @@ npm run baselines          # 100 partii na ustawienie, około 6 minut
 npm run baselines -- 20    # mniej partii
 ```
 
-**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#eksperyment-z-ekonomią-nieprzyjęty) dotyczy eksperymentu, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika.
+**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#eksperyment-z-ekonomią-nieprzyjęty) dotyczy eksperymentu, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika. Wszystkie badania poza [lotami bez limitu prędkości](#loty-bez-limitu-prędkości) zmierzono z limitem prędkości 2, który obowiązywał do v0.6; ich skrypty same go ustawiają.
 
 ## Ustawienia
 
@@ -141,7 +141,7 @@ Na koniec partii na 36 / 48 / 60 rund:
 
 ## Loty bez limitu prędkości
 
-Poza zasadami: jak często gracze lataliby szybciej niż 2, gdyby limit znieść? Prom nadal musi umieć się w porę zatrzymać: na planszy, poza pierścieniem 1, z paliwem, które ma, choćby w kilku turach. Przy prędkościach do 2 to dokładnie obecna zasada. `npm run speed` (40 par partii na ustawienie, około 12 minut) rozgrywa te same ziarna z limitem i bez; na każdym miejscu Nawigator sprytny i czujny w kilku stylach: zawsze najszybciej albo z paliwem wycenionym w kredytach, z różną rezerwą na powrót. Wyniki w `results/speed.md`.
+Do v0.6 zasady zakazywały prędkości ponad 2. Jak często gracze latają szybciej, gdy limitu nie ma? Prom nadal musi umieć zatrzymać się w porę: na planszy, poza pierścieniem 1, z paliwem, które ma, choćby w kilku turach. Przy prędkościach do 2 to dokładnie to samo, co wcześniej. Po tym badaniu limit został zniesiony. `npm run speed` (40 par partii na ustawienie, około 12 minut) rozgrywa te same ziarna z limitem i bez; na każdym miejscu Nawigator sprytny i czujny w kilku stylach: zawsze najszybciej albo z paliwem wycenionym w kredytach, z różną rezerwą na powrót. Wyniki w `results/speed.md`.
 
 | 4 graczy, styl | Ruchy z prędkością > 2, % | Na gracza w partii | Gracze, którzy użyli choć raz, % | Zysk bez limitu, kredyty |
 |---|---|---|---|---|

@@ -43,21 +43,30 @@ Runda odpowiada ok. 87 dniom. Każda runda, także pierwsza, zaczyna się od tur
 ## Tura gracza
 
 1. **Ruch po orbicie.** Prom przesuwa się razem z pierścieniem, na którym stoi; znacznik prędkości przesuwa się razem z nim. W pasie planetoid (pierścienie 4–6) nic się nie przesuwa. Prom na polu stacji Ziemi porusza się razem z Ziemią; odlatując, na początku tury wraca na pole Ziemi zamiast ruchu po orbicie.
-2. **Ruch własny** według modelu referencyjnego planszy:
-   - prom ma prędkość własną 0–2 pola na rundę w dowolnym kierunku,
+2. **Ruch własny** według modelu referencyjnego planszy, ale bez jego ograniczenia prędkości do 2:
+   - prom ma prędkość własną: tyle pól na rundę, ile zdoła się rozpędzić, w dowolnym kierunku,
    - w turze prędkość można zmienić dwa razy, za każdym razem najwyżej o 1 pole w dowolnym kierunku: raz przed ruchem i raz po ruchu,
    - każde pole zmiany prędkości kosztuje 1 jednostkę paliwa; lot ze stałą prędkością nic nie kosztuje,
    - między zmianami prom przesuwa się o swoją prędkość,
    - drugą zmianę wybiera się już po skutkach ruchu i dokowania, np. widząc nowo wylosowaną placówkę,
-   - prędkość ponad 2 jest zakazana, pierścień 1 jest zamknięty, a ruch nie może wyjść poza pierścień 6 – krawędź planszy,
+   - prom leci w linii prostej; pierścień 1 jest zamknięty, także dla przelotu, a ruch nie może wyjść poza pierścień 6 – krawędź planszy (gdy linia biegnie wzdłuż krawędzi między dwoma polami, liczą się oba),
    - na jednym polu może stać kilka promów; promy się nie blokują.
 
-Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoju do prędkości 2 kosztuje 2; hamowanie z prędkości 2 do postoju po jednym polu kosztuje 2. Więcej przykładów: [przykładowe trasy](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes_pl.md).
+Przykłady: przeskok o 1 pole (+1, ruch, −1) kosztuje 2; rozpędzanie z postoju do prędkości 2 kosztuje 2; hamowanie z prędkości 2 do postoju po jednym polu kosztuje 2; rozpędzenie się do 3 i wyhamowanie kosztuje 6. Więcej przykładów: [przykładowe trasy](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes_pl.md).
 
 ### Przepisy lotów
 
 - Po każdej zmianie prędkości, także w środku tury, paliwa musi być co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać.
-- Nie wolno wlecieć w ślepy zaułek: drugą zmianę prędkości można wybrać tylko taką, żeby prom mógł się jeszcze zatrzymać w następnej turze. Samo paliwo tego nie gwarantuje – prom z prędkością 2 lecący na pierścień 1 albo na krawędź planszy może nie zdążyć wyhamować, bo między dwiema zmianami musi się przesunąć.
+- Prom musi umieć zatrzymać się w porę. Drugą zmianę prędkości można wybrać tylko taką, po której zdoła jeszcze wyhamować – w następnej turze albo w kilku kolejnych – nie wlatując na pierścień 1 ani poza planszę. Samo paliwo tego nie gwarantuje, bo między dwiema zmianami prom musi się przesunąć.
+
+W ciągu tury prom może zwolnić najwyżej o 2, więc im szybciej leci, tym więcej miejsca potrzebuje. W pasie, hamując na wprost:
+
+| Prędkość na początku tury | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Droga do zatrzymania, pola | 0 | 1 | 2 | 4 | 6 |
+| Paliwo | 1 | 2 | 3 | 4 | 5 |
+
+Limitu prędkości nie ma, ale plansza jest mała: w praktyce szybciej niż 3 leci się wyjątkowo, a szybciej niż 5 się nie da.
 
 ### Dokowanie
 

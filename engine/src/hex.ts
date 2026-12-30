@@ -104,7 +104,7 @@ const betweenCache = new Map<number, Hex[]>();
 
 /**
  * Hexes other than the ends on the straight line of a move by v from (0, 0), both of a pair when it
- * runs along the edge between them; for speeds above 2, outside the rules.
+ * runs along the edge between them.
  */
 function between(v: Hex): Hex[] {
   const key = hexKey(v);

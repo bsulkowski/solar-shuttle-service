@@ -15,7 +15,7 @@ Siedzą w tej kolejności, w lewo. Ada zaczyna jako Mistrz Sfer, wykonuje pierws
 | Kapitan | Styl | Kredyty | Placówki | Dokowania na Ziemi |
 |---|---|---|---|---|
 | Ada | ostrożna, wraca na Ziemię w dobrym momencie | 243 | 14 | 2 |
-| Bruno | nigdy nie wraca, żyje z awaryjnego tankowania w pasie | 220 | 14 | 0 |
+| Bruno | nigdy nie wraca, żyje z awaryjnego tankowania w pasie | 214 | 13 | 0 |
 | Celina | leci daleko i szybko po najwyższe stawki | 285 | 12 | 1 |
 | Daniel | bierze jeszcze jedną placówkę, nawet gdy pora wracać | 248 | 12 | 2 |
 
@@ -36,12 +36,12 @@ Siedzą w tej kolejności, w lewo. Ada zaczyna jako Mistrz Sfer, wykonuje pierws
 ## Wyścig o 4/8 (rundy 16–21)
 
 1. **Runda 16.** Bruno obsługuje 3/8 za 25, ale zostaje bez paliwa. Trzy pola dalej jest placówka 4/8. W rundzie 17 jej stawka rośnie z 25 do 32, najwyższej na planszy.
-2. **Rundy 17–18.** Bruno tankuje awaryjnie po 1 jednostce na rundę. Celina odlatuje z Ziemi z pełnymi zbiornikami, na razie z prędkością 1.
-3. **Runda 19.** Bruno ma już 2 jednostki. Gdyby wyruszył teraz, dotarłby do 4/8 w rundzie 21, a w tej rundzie gra przed Celiną. Woli jednak zebrać trzecią, żeby nie zostać znów z pustymi zbiornikami. Zaraz po nim Celina przyspiesza do 2.
-4. **Runda 20.** Bruno widzi, że się spóźni: najwcześniej będzie tam w rundzie 22. Staje więc po drodze przy 4/6 i bierze 20. Celina mija placówki 4/4 i 4/7 bez zatrzymania. Przelot nad placówką nic nie daje.
-5. **Runda 21.** Celina zwalnia, hamuje i obsługuje 4/8 za 32. W rundzie 22 dokłada sąsiednią 5/6, też za 32.
+2. **Rundy 17–18.** Bruno tankuje awaryjnie po 1 jednostce na rundę. Celina odlatuje z Ziemi z pełnymi zbiornikami i rozpędza się do prędkości 2.
+3. **Runda 19.** Bruno ma już 2 jednostki, dokładnie tyle, ile kosztuje lot do 4/8, i rusza od razu. Dotrze tam w rundzie 21, a w tej rundzie gra przed Celiną. Gdyby leciała ona najwyżej z prędkością 2, wygrałby. Zaraz po nim Celina przyspiesza do 3, przelatuje 3 pola naraz i po ruchu zaczyna hamować.
+4. **Runda 20.** Bruno widzi, że Celina będzie na miejscu jeszcze w tej rundzie. Nie ma już po co lecieć dalej, więc hamuje przy 4/6 i bierze 20. Celina zwalnia, hamuje i obsługuje 4/8 za 32.
+5. **Rundy 21–22.** Celina zostaje na miejscu i tankuje awaryjnie, bo opłaca się poczekać: w rundzie 22 Ziemia staje na godzinie 5 i stawka sąsiedniej 5/6 rośnie z 25 do 32. Wtedy Celina ją zgarnia.
 
-Oszczędzanie paliwa kosztowało Brunona jedną rundę, a ta runda – najlepszą stawkę w okolicy.
+Prędkość 3 kosztowała Celinę 2 jednostki paliwa więcej niż najszybszy lot z prędkością 2 i dała jej jedną rundę. Ta runda rozstrzygnęła wyścig.
 
 ## Awaryjne tankowanie w pasie
 
@@ -55,7 +55,6 @@ Tankowanie wymaga pełnej tury postoju. W rundzie 15 Ada stoi na początku tury,
 2. **Rundy 28–30.** Mimo to rusza w stronę Słońca, za wcześnie. Dolatuje na pierścień 3 i hamuje z 1 jednostką paliwa, gdy Ziemia jest na godzinie 1. Na pierścieniach 2 i 3 nie ma awaryjnego tankowania, jest dostawa z Ziemi: uzupełnienie do 4 i oddanie karty licencji.
 3. **Runda 31.** Pierścień 3 uniósłby go dalej, więc Daniel wraca do pasa i staje na 7/1. Jest tam placówka, ale bez karty nie może jej obsłużyć. Placówka zostaje na planszy.
 4. **Rundy 32–33.** Leci na spotkanie Ziemi na godzinie 7, dokuje, tankuje do pełna i odzyskuje kartę.
-5. **Runda 36.** Placówkę 7/1 obsługuje Bruno, już za 13.
 
 Daniel mógł tego uniknąć: gdyby w rundzie 29 zatrzymał się w pasie, na 8/1, i tankował awaryjnie, dotarłby na Ziemię w tej samej rundzie 33, z kartą licencji.
 
@@ -64,5 +63,5 @@ Daniel mógł tego uniknąć: gdyby w rundzie 29 zatrzymał się w pasie, na 8/1
 - **Nowa placówka pod promem.** W rundzie 3 Bruno obsługuje 11/3, a kości wskazują to samo pole. Obsługuje je znowu na początku tury 4, przed odlotem. W rundzie 24 Ada losuje placówkę dokładnie tam, gdzie stoi Daniel, a on od razu z tego korzysta.
 - **Dwie placówki w jednej turze.** W tej samej turze 4 Bruno przeskakuje jeszcze na 10/7 i zarabia razem 26.
 - **Czekanie podnosi stawkę.** 4/8 zaczyna ze stawką 16. Zanim dotrze tam Celina, jest podbita trzy razy: 20, 25, 32.
-- **Ostatnie rundy.** Zapas na powrót nie jest już potrzebny. W rundzie 34 Celina wydaje ostatnie paliwo na 8/7 za 32, a w rundzie 36 Bruno robi to samo przy 7/1.
+- **Ostatnie rundy.** Zapas na powrót nie jest już potrzebny. W rundzie 34 Celina zbiera jeszcze 1 jednostkę, a w rundzie 35 wydaje wszystko na 8/7 za 32.
 - **Koniec.** W rundzie 36 Ziemia szósty raz wraca na godzinę 1 i licznik pokazuje 7. Gracze kończą tę rundę i porównują wyniki.

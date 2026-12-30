@@ -9,7 +9,7 @@ Kolumny „Nagłówek”, „Opis” i „Efekt” zawierają to, co przeczyta g
 | Nagłówek | Opis | Efekt | Uwagi projektowe |
 |----------|------|-------|------------------|
 | Nawalił nawigator | | W najbliższej turze zmiana prędkości tylko o 1 pole i tylko po ruchu. | Złagodzona wersja pomysłu „nawigator nadużywający środków odurzających – błędny kurs”. Efekt odroczony – wymaga znacznika. Przy prędkości 2 statek minie cel o pole. |
-| Brawurowy pilot | | W jednej połowie tury zmiana prędkości o 2 pola (paliwo płatne normalnie, limit prędkości bez zmian). | |
+| Brawurowy pilot | | W jednej połowie tury zmiana prędkości o 2 pola (paliwo płatne normalnie, prom nadal musi umieć zatrzymać się w porę). | |
 | Wyciek paliwa | Technik w pośpiechu nie dokręcił zaworu w czasie rutynowej kontroli zbiorników, bo chciał zdążyć na obowiązkowe cykliczne spotkanie na temat wartości korporacji. Inna sprawa, że spokojnie by się wyrobił, ale zasłuchał się wcześniej w wiadomość od bliskich, którą właśnie otrzymał z okazji swoich urodzin. | −1 paliwa (nie poniżej minimum z przepisów lotów). | To, że wyciek nie schodzi poniżej minimum, uzasadnia „mechanik w porę zauważył”. Brak urzędowego nagłówka. |
 | „Pożyczone” paliwo | Załoga podkradła paliwo z placówki. Ma szczere intencje oddać przy następnej okazji, jak będą w tej placówce – to, że raczej nie nastąpi to za ich życia, nikomu nie zaprząta głowy. | +1 paliwa. | Placówka po obsłużeniu znika z planszy, więc mechanika potwierdza żart. |
 | Nadwyżka wody w placówce | | Tura dokowania daje +2 paliwa zamiast +1. | |

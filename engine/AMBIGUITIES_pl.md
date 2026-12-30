@@ -40,16 +40,17 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 - **Gdzie:** Tura gracza, punkt 2. Zasady zamykają pierścień 1, a o zewnętrznej krawędzi milczą.
 - **Interpretacje:** (a) ruch nie może wyjść poza pierścień 6; (b) prom może opuścić planszę.
 - **Przyjęto:** (a).
+- **Przelot:** liczy się każde pole na prostej linii ruchu, a gdy biegnie ona wzdłuż krawędzi między dwoma polami – oba. Dotyczy to też zamkniętego pierścienia 1.
 - **Dlaczego:** tam kończy się plansza, a jej własne wyszukiwanie tras (`routes.py`) robi to samo. Wylot z pasa na zewnątrz nic nie daje.
 - **Kod:** `flight.ts` `moveAllowed`.
 
 ### P6. Bez wlatywania w ślepy zaułek
 
 - **Gdzie:** Przepisy lotów („co najmniej tyle, ile wynosi prędkość promu – tak, żeby zawsze mógł się zatrzymać”).
-- **Problem:** samo paliwo nie gwarantuje zatrzymania. Prom z prędkością 2 lecący na pierścień 1 albo na krawędź planszy może nie mieć już żadnej dozwolonej tury: hamowanie wymaga dwóch zmian, a ruch między nimi przeciąłby zamknięty pierścień.
-- **Interpretacje:** (a) druga zmiana jest dozwolona tylko wtedy, gdy prom zdoła się jeszcze zatrzymać w następnej turze; (b) dozwolona jest każda zmiana w granicach paliwa, a zasady potrzebują kary dla promu bez dozwolonej tury.
+- **Problem:** samo paliwo nie gwarantuje zatrzymania. Prom lecący na pierścień 1 albo na krawędź planszy może nie mieć już żadnej dozwolonej tury: hamowanie wymaga co najmniej dwóch zmian, a ruch między nimi przeciąłby zamknięty pierścień.
+- **Interpretacje:** (a) druga zmiana jest dozwolona tylko wtedy, gdy prom zdoła się jeszcze zatrzymać, w następnej turze albo w kilku kolejnych; (b) dozwolona jest każda zmiana w granicach paliwa, a zasady potrzebują kary dla promu bez dozwolonej tury.
 - **Przyjęto:** (a).
-- **Dlaczego:** gra toczy się dalej bez nowej zasady, a ostrożny kapitan i tak tak robi. Rzadko ma znaczenie: wszystkie przykładowe trasy planszy są dozwolone, a z każdej osiągalnej pozycji istnieje dozwolona tura (sprawdzone testem).
+- **Dlaczego:** gra toczy się dalej bez nowej zasady, a ostrożny kapitan i tak tak robi. Rzadko ma znaczenie: wszystkie przykładowe trasy planszy są dozwolone, a z każdej osiągalnej pozycji istnieje dozwolona tura (sprawdzone testem). Do wersji 0.6 obowiązywał limit prędkości 2 i wystarczała jedna tura; przy prędkościach do 2 obie wersje znaczą to samo (też sprawdzone).
 - **Kod:** `flight.ts` `secondChanges`, `canStop`.
 
 ### P12. Kiedy sprawdzana jest zasada paliwa

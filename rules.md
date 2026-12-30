@@ -43,21 +43,30 @@ A round corresponds to about 87 days. Every round, the first one included, start
 ## A player's turn
 
 1. **Orbital movement.** The shuttle moves together with the ring it is on; the speed marker moves with it. In the asteroid belt (rings 4–6) nothing moves. A shuttle on the Earth's station space moves together with the Earth; when leaving, at the start of its turn it returns to the Earth's hex instead of orbital movement.
-2. **Own movement** according to the board's reference model:
-   - the shuttle has an own speed of 0–2 hexes per round in any direction,
+2. **Own movement** according to the board's reference model, but without its speed limit of 2:
+   - the shuttle has an own speed: as many hexes per round as it manages to accelerate to, in any direction,
    - during the turn the speed may be changed twice, each time by at most 1 hex in any direction: once before moving and once after moving,
    - each hex of speed change costs 1 unit of fuel; flying at a constant speed costs nothing,
    - between the changes the shuttle moves by its speed,
    - the second change is chosen after the effects of the move and of docking, e.g. seeing a newly drawn outpost,
-   - a speed above 2 is forbidden, ring 1 is closed, and a move may not go beyond ring 6 – the edge of the board,
+   - the shuttle flies in a straight line; ring 1 is closed, to flying over it too, and a move may not go beyond ring 6 – the edge of the board (when the line runs along the edge between two hexes, both count),
    - several shuttles may stand on one hex; shuttles do not block one another.
 
-Examples: a hop of 1 hex (+1, move, −1) costs 2; accelerating from a standstill to speed 2 costs 2; braking from speed 2 to a stop after one hex costs 2. More examples: [example routes](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes.md).
+Examples: a hop of 1 hex (+1, move, −1) costs 2; accelerating from a standstill to speed 2 costs 2; braking from speed 2 to a stop after one hex costs 2; accelerating to 3 and braking to a stop costs 6. More examples: [example routes](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes.md).
 
 ### Flight regulations
 
 - After every speed change, in the middle of the turn too, there must be at least as much fuel as the shuttle's speed – so that it can always stop.
-- No flying into a dead end: the second speed change may only be one after which the shuttle can still stop in its next turn. Fuel alone does not guarantee this – a shuttle at speed 2 heading for ring 1 or the edge of the board may be unable to brake in time, as it has to move between its two changes.
+- The shuttle must be able to stop in time. The second speed change may only be one after which it can still brake – in its next turn or over several turns – without entering ring 1 or leaving the board. Fuel alone does not guarantee this, as the shuttle has to move between its two changes.
+
+In one turn the shuttle can slow down by 2 at most, so the faster it flies, the more room it needs. In the belt, braking straight ahead:
+
+| Speed at the start of the turn | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Distance to a stop, hexes | 0 | 1 | 2 | 4 | 6 |
+| Fuel | 1 | 2 | 3 | 4 | 5 |
+
+There is no speed limit, but the board is small: in practice, flying faster than 3 is exceptional, and faster than 5 impossible.
 
 ### Docking
 

@@ -6552,25 +6552,25 @@
       "r": 0,
       "name": "3@3"
      },
-     "before": null,
+     "before": "SW",
      "to": {
-      "q": 3,
-      "r": 1,
-      "name": "4/1"
+      "q": 2,
+      "r": 2,
+      "name": "4/2"
      },
      "after": null,
      "events": [],
      "shuttle": {
       "at": {
-       "q": 3,
-       "r": 1,
-       "name": "4/1"
+       "q": 2,
+       "r": 2,
+       "name": "4/2"
       },
       "v": {
-       "q": 0,
-       "r": 1
+       "q": -1,
+       "r": 2
       },
-      "fuel": 17,
+      "fuel": 16,
       "credits": 85,
       "licence": true,
       "atStation": false
@@ -6962,32 +6962,25 @@
       "r": 3,
       "name": "3/8"
      },
-     "before": null,
+     "before": "SW",
      "to": {
-      "q": 3,
-      "r": 3,
-      "name": "3/8"
+      "q": 2,
+      "r": 4,
+      "name": "4/6"
      },
      "after": null,
-     "events": [
-      {
-       "type": "emergency-refuel",
-       "player": 1,
-       "fuel": 3,
-       "when": "end"
-      }
-     ],
+     "events": [],
      "shuttle": {
       "at": {
-       "q": 3,
-       "r": 3,
-       "name": "3/8"
+       "q": 2,
+       "r": 4,
+       "name": "4/6"
       },
       "v": {
-       "q": 0,
-       "r": 0
+       "q": -1,
+       "r": 1
       },
-      "fuel": 3,
+      "fuel": 1,
       "credits": 129,
       "licence": true,
       "atStation": false
@@ -6996,29 +6989,29 @@
     {
      "player": 2,
      "begin": {
-      "q": 3,
-      "r": 1,
-      "name": "4/1"
+      "q": 2,
+      "r": 2,
+      "name": "4/2"
      },
      "before": "SW",
      "to": {
-      "q": 2,
-      "r": 3,
-      "name": "4/4"
+      "q": 0,
+      "r": 5,
+      "name": "5/3"
      },
-     "after": null,
+     "after": "NE",
      "events": [],
      "shuttle": {
       "at": {
-       "q": 2,
-       "r": 3,
-       "name": "4/4"
+       "q": 0,
+       "r": 5,
+       "name": "5/3"
       },
       "v": {
        "q": -1,
        "r": 2
       },
-      "fuel": 16,
+      "fuel": 14,
       "credits": 85,
       "licence": true,
       "atStation": false
@@ -7259,17 +7252,17 @@
     {
      "player": 1,
      "begin": {
-      "q": 3,
-      "r": 3,
-      "name": "3/8"
+      "q": 2,
+      "r": 4,
+      "name": "4/6"
      },
-     "before": "SW",
+     "before": "NE",
      "to": {
       "q": 2,
       "r": 4,
       "name": "4/6"
      },
-     "after": "NE",
+     "after": null,
      "events": [
       {
        "type": "service",
@@ -7281,7 +7274,7 @@
        },
        "level": 3,
        "fare": 20,
-       "when": "end"
+       "when": "between"
       },
       {
        "type": "outpost",
@@ -7291,7 +7284,7 @@
         "name": "12/3"
        },
        "level": 0,
-       "when": "end"
+       "when": "between"
       }
      ],
      "shuttle": {
@@ -7304,7 +7297,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
+      "fuel": 0,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -7313,30 +7306,53 @@
     {
      "player": 2,
      "begin": {
-      "q": 2,
-      "r": 3,
-      "name": "4/4"
-     },
-     "before": null,
-     "to": {
-      "q": 1,
+      "q": 0,
       "r": 5,
-      "name": "4/7"
+      "name": "5/3"
      },
-     "after": null,
-     "events": [],
+     "before": "NE",
+     "to": {
+      "q": 0,
+      "r": 6,
+      "name": "4/8"
+     },
+     "after": "NW",
+     "events": [
+      {
+       "type": "service",
+       "player": 2,
+       "hex": {
+        "q": 0,
+        "r": 6,
+        "name": "4/8"
+       },
+       "level": 5,
+       "fare": 32,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": 6,
+        "r": -1,
+        "name": "2/7"
+       },
+       "level": 0,
+       "when": "end"
+      }
+     ],
      "shuttle": {
       "at": {
-       "q": 1,
-       "r": 5,
-       "name": "4/7"
+       "q": 0,
+       "r": 6,
+       "name": "4/8"
       },
       "v": {
-       "q": -1,
-       "r": 2
+       "q": 0,
+       "r": 0
       },
-      "fuel": 16,
-      "credits": 85,
+      "fuel": 12,
+      "credits": 117,
       "licence": true,
       "atStation": false
      }
@@ -7408,13 +7424,6 @@
      "name": "8/3",
      "level": 3,
      "fare": 20
-    },
-    {
-     "q": 0,
-     "r": 6,
-     "name": "4/8",
-     "level": 5,
-     "fare": 32
     },
     {
      "q": -6,
@@ -7541,6 +7550,13 @@
      "name": "12/3",
      "level": 0,
      "fare": 10
+    },
+    {
+     "q": 6,
+     "r": -1,
+     "name": "2/7",
+     "level": 0,
+     "fare": 10
     }
    ]
   },
@@ -7627,7 +7643,7 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -7641,7 +7657,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
+      "fuel": 1,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -7650,38 +7666,22 @@
     {
      "player": 2,
      "begin": {
-      "q": 1,
-      "r": 5,
-      "name": "4/7"
+      "q": 0,
+      "r": 6,
+      "name": "4/8"
      },
-     "before": "NW",
+     "before": null,
      "to": {
       "q": 0,
       "r": 6,
       "name": "4/8"
      },
-     "after": "NE",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 2,
-       "hex": {
-        "q": 0,
-        "r": 6,
-        "name": "4/8"
-       },
-       "level": 5,
-       "fare": 32,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": 6,
-        "r": -1,
-        "name": "2/7"
-       },
-       "level": 0,
+       "fuel": 13,
        "when": "end"
       }
      ],
@@ -7695,7 +7695,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 14,
+      "fuel": 13,
       "credits": 117,
       "licence": true,
       "atStation": false
@@ -8070,7 +8070,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 12,
+      "fuel": 11,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -8168,49 +8168,33 @@
       "r": 4,
       "name": "4/6"
      },
-     "before": "W",
+     "before": null,
      "to": {
-      "q": 1,
+      "q": 2,
       "r": 4,
-      "name": "4/5"
+      "name": "4/6"
      },
-     "after": "E",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 1,
-       "hex": {
-        "q": 1,
-        "r": 4,
-        "name": "4/5"
-       },
-       "level": 2,
-       "fare": 16,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": -3,
-        "r": 5,
-        "name": "6/4"
-       },
-       "level": 0,
+       "fuel": 2,
        "when": "end"
       }
      ],
      "shuttle": {
       "at": {
-       "q": 1,
+       "q": 2,
        "r": 4,
-       "name": "4/5"
+       "name": "4/6"
       },
       "v": {
        "q": 0,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 165,
+      "fuel": 2,
+      "credits": 149,
       "licence": true,
       "atStation": false
      }
@@ -8258,6 +8242,13 @@
      "name": "7/3",
      "level": 3,
      "fare": 20
+    },
+    {
+     "q": 1,
+     "r": 4,
+     "name": "4/5",
+     "level": 2,
+     "fare": 16
     },
     {
      "q": -4,
@@ -8377,13 +8368,6 @@
      "name": "12/2",
      "level": 0,
      "fare": 10
-    },
-    {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 0,
-     "fare": 10
     }
    ]
   },
@@ -8402,6 +8386,12 @@
    },
    "first": 3,
    "raised": [
+    {
+     "q": 1,
+     "r": 4,
+     "name": "4/5",
+     "fare": 20
+    },
     {
      "q": 2,
      "r": 3,
@@ -8533,22 +8523,38 @@
     {
      "player": 1,
      "begin": {
-      "q": 1,
+      "q": 2,
       "r": 4,
-      "name": "4/5"
+      "name": "4/6"
      },
-     "before": null,
+     "before": "W",
      "to": {
       "q": 1,
       "r": 4,
       "name": "4/5"
      },
-     "after": null,
+     "after": "E",
      "events": [
       {
-       "type": "emergency-refuel",
+       "type": "service",
        "player": 1,
-       "fuel": 1,
+       "hex": {
+        "q": 1,
+        "r": 4,
+        "name": "4/5"
+       },
+       "level": 3,
+       "fare": 20,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": -3,
+        "r": 5,
+        "name": "6/4"
+       },
+       "level": 0,
        "when": "end"
       }
      ],
@@ -8562,8 +8568,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
-      "credits": 165,
+      "fuel": 0,
+      "credits": 169,
       "licence": true,
       "atStation": false
      }
@@ -8593,7 +8599,7 @@
        "q": 0,
        "r": -1
       },
-      "fuel": 11,
+      "fuel": 10,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -8749,13 +8755,6 @@
      "fare": 10
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 0,
-     "fare": 10
-    },
-    {
      "q": -4,
      "r": 2,
      "name": "8/2",
@@ -8766,6 +8765,13 @@
      "q": 3,
      "r": 1,
      "name": "4/1",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 0,
      "fare": 10
     }
@@ -8884,7 +8890,7 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -8898,8 +8904,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
-      "credits": 165,
+      "fuel": 1,
+      "credits": 169,
       "licence": true,
       "atStation": false
      }
@@ -8929,7 +8935,7 @@
        "q": -1,
        "r": -1
       },
-      "fuel": 10,
+      "fuel": 9,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -9132,13 +9138,6 @@
      "fare": 10
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 0,
-     "fare": 10
-    },
-    {
      "q": -4,
      "r": 2,
      "name": "8/2",
@@ -9149,6 +9148,13 @@
      "q": 3,
      "r": 1,
      "name": "4/1",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 0,
      "fare": 10
     },
@@ -9215,49 +9221,33 @@
       "r": 4,
       "name": "4/5"
      },
-     "before": "SE",
+     "before": null,
      "to": {
       "q": 1,
-      "r": 5,
-      "name": "4/7"
+      "r": 4,
+      "name": "4/5"
      },
-     "after": "NW",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 1,
-       "hex": {
-        "q": 1,
-        "r": 5,
-        "name": "4/7"
-       },
-       "level": 2,
-       "fare": 16,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": 5,
-        "r": 0,
-        "name": "3/3"
-       },
-       "level": 0,
+       "fuel": 2,
        "when": "end"
       }
      ],
      "shuttle": {
       "at": {
        "q": 1,
-       "r": 5,
-       "name": "4/7"
+       "r": 4,
+       "name": "4/5"
       },
       "v": {
        "q": 0,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 181,
+      "fuel": 2,
+      "credits": 169,
       "licence": true,
       "atStation": false
      }
@@ -9287,7 +9277,7 @@
        "q": -1,
        "r": -1
       },
-      "fuel": 10,
+      "fuel": 9,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -9465,6 +9455,13 @@
      "fare": 16
     },
     {
+     "q": 1,
+     "r": 5,
+     "name": "4/7",
+     "level": 2,
+     "fare": 16
+    },
+    {
      "q": -6,
      "r": 4,
      "name": "7/7",
@@ -9507,13 +9504,6 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 0,
-     "fare": 10
-    },
-    {
      "q": -4,
      "r": 2,
      "name": "8/2",
@@ -9528,18 +9518,18 @@
      "fare": 10
     },
     {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": 2,
      "r": -6,
      "name": "11/7",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -2,
@@ -9604,7 +9594,7 @@
        "q": -1,
        "r": -1
       },
-      "fuel": 10,
+      "fuel": 9,
       "credits": 149,
       "licence": true,
       "atStation": false
@@ -9722,21 +9712,37 @@
      "player": 1,
      "begin": {
       "q": 1,
-      "r": 5,
-      "name": "4/7"
+      "r": 4,
+      "name": "4/5"
      },
-     "before": null,
+     "before": "SE",
      "to": {
       "q": 1,
       "r": 5,
       "name": "4/7"
      },
-     "after": null,
+     "after": "NW",
      "events": [
       {
-       "type": "emergency-refuel",
+       "type": "service",
        "player": 1,
-       "fuel": 1,
+       "hex": {
+        "q": 1,
+        "r": 5,
+        "name": "4/7"
+       },
+       "level": 2,
+       "fare": 16,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": 5,
+        "r": 0,
+        "name": "3/3"
+       },
+       "level": 0,
        "when": "end"
       }
      ],
@@ -9750,8 +9756,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
-      "credits": 181,
+      "fuel": 0,
+      "credits": 185,
       "licence": true,
       "atStation": false
      }
@@ -9878,16 +9884,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
+     "q": -4,
+     "r": 2,
+     "name": "8/2",
      "level": 0,
      "fare": 10
     },
     {
-     "q": -4,
-     "r": 2,
-     "name": "8/2",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 0,
      "fare": 10
     },
@@ -9897,13 +9903,6 @@
      "name": "11/7",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -2,
@@ -9923,6 +9922,13 @@
      "q": 5,
      "r": -5,
      "name": "1/3",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 0,
      "fare": 10
     }
@@ -10097,7 +10103,7 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -10111,8 +10117,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
-      "credits": 181,
+      "fuel": 1,
+      "credits": 185,
       "licence": true,
       "atStation": false
      }
@@ -10165,7 +10171,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 8,
+      "fuel": 7,
       "credits": 181,
       "licence": true,
       "atStation": false
@@ -10279,13 +10285,6 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 0,
-     "fare": 10
-    },
-    {
      "q": -4,
      "r": 2,
      "name": "8/2",
@@ -10293,18 +10292,18 @@
      "fare": 13
     },
     {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": 2,
      "r": -6,
      "name": "11/7",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -2,
@@ -10324,6 +10323,13 @@
      "q": 5,
      "r": -5,
      "name": "1/3",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 0,
      "fare": 10
     },
@@ -10410,26 +10416,33 @@
       "r": 5,
       "name": "4/7"
      },
-     "before": "W",
+     "before": null,
      "to": {
-      "q": 0,
+      "q": 1,
       "r": 5,
-      "name": "5/3"
+      "name": "4/7"
      },
      "after": null,
-     "events": [],
+     "events": [
+      {
+       "type": "emergency-refuel",
+       "player": 1,
+       "fuel": 2,
+       "when": "end"
+      }
+     ],
      "shuttle": {
       "at": {
-       "q": 0,
+       "q": 1,
        "r": 5,
-       "name": "5/3"
+       "name": "4/7"
       },
       "v": {
-       "q": -1,
+       "q": 0,
        "r": 0
       },
-      "fuel": 1,
-      "credits": 181,
+      "fuel": 2,
+      "credits": 185,
       "licence": true,
       "atStation": false
      }
@@ -10464,9 +10477,9 @@
       {
        "type": "outpost",
        "hex": {
-        "q": 0,
-        "r": -4,
-        "name": "11/2"
+        "q": -3,
+        "r": 4,
+        "name": "7/1"
        },
        "level": 0,
        "when": "end"
@@ -10482,7 +10495,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 6,
+      "fuel": 5,
       "credits": 201,
       "licence": true,
       "atStation": false
@@ -10620,16 +10633,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
+     "q": -4,
+     "r": 2,
+     "name": "8/2",
      "level": 1,
      "fare": 13
     },
     {
-     "q": -4,
-     "r": 2,
-     "name": "8/2",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 1,
      "fare": 13
     },
@@ -10639,13 +10652,6 @@
      "name": "11/7",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -2,
@@ -10669,6 +10675,13 @@
      "fare": 10
     },
     {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": -3,
      "r": -1,
      "name": "10/1",
@@ -10683,9 +10696,9 @@
      "fare": 10
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": 4,
+     "name": "7/1",
      "level": 0,
      "fare": 10
     }
@@ -10723,30 +10736,30 @@
     {
      "player": 1,
      "begin": {
+      "q": 1,
+      "r": 5,
+      "name": "4/7"
+     },
+     "before": "W",
+     "to": {
       "q": 0,
       "r": 5,
       "name": "5/3"
-     },
-     "before": null,
-     "to": {
-      "q": -1,
-      "r": 5,
-      "name": "5/5"
      },
      "after": null,
      "events": [],
      "shuttle": {
       "at": {
-       "q": -1,
+       "q": 0,
        "r": 5,
-       "name": "5/5"
+       "name": "5/3"
       },
       "v": {
        "q": -1,
        "r": 0
       },
       "fuel": 1,
-      "credits": 181,
+      "credits": 185,
       "licence": true,
       "atStation": false
      }
@@ -10776,7 +10789,7 @@
        "q": 0,
        "r": -1
       },
-      "fuel": 5,
+      "fuel": 4,
       "credits": 201,
       "licence": true,
       "atStation": false
@@ -10953,13 +10966,6 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
-     "level": 1,
-     "fare": 13
-    },
-    {
      "q": -4,
      "r": 2,
      "name": "8/2",
@@ -10967,16 +10973,16 @@
      "fare": 13
     },
     {
-     "q": 2,
-     "r": -6,
-     "name": "11/7",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 1,
      "fare": 13
     },
     {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
+     "q": 2,
+     "r": -6,
+     "name": "11/7",
      "level": 1,
      "fare": 13
     },
@@ -11002,6 +11008,13 @@
      "fare": 10
     },
     {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
+     "level": 1,
+     "fare": 13
+    },
+    {
      "q": -3,
      "r": -1,
      "name": "10/1",
@@ -11016,9 +11029,9 @@
      "fare": 10
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": 4,
+     "name": "7/1",
      "level": 0,
      "fare": 10
     }
@@ -11102,7 +11115,7 @@
        "q": 0,
        "r": -1
       },
-      "fuel": 5,
+      "fuel": 4,
       "credits": 201,
       "licence": true,
       "atStation": false
@@ -11188,53 +11201,30 @@
     {
      "player": 1,
      "begin": {
+      "q": 0,
+      "r": 5,
+      "name": "5/3"
+     },
+     "before": null,
+     "to": {
       "q": -1,
       "r": 5,
       "name": "5/5"
      },
-     "before": null,
-     "to": {
-      "q": -2,
-      "r": 5,
-      "name": "6/3"
-     },
-     "after": "E",
-     "events": [
-      {
-       "type": "service",
-       "player": 1,
-       "hex": {
-        "q": -2,
-        "r": 5,
-        "name": "6/3"
-       },
-       "level": 1,
-       "fare": 13,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": -3,
-        "r": 4,
-        "name": "7/1"
-       },
-       "level": 0,
-       "when": "end"
-      }
-     ],
+     "after": null,
+     "events": [],
      "shuttle": {
       "at": {
-       "q": -2,
+       "q": -1,
        "r": 5,
-       "name": "6/3"
+       "name": "5/5"
       },
       "v": {
-       "q": 0,
+       "q": -1,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 194,
+      "fuel": 1,
+      "credits": 185,
       "licence": true,
       "atStation": false
      }
@@ -11340,16 +11330,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
+     "q": -4,
+     "r": 2,
+     "name": "8/2",
      "level": 1,
      "fare": 13
     },
     {
-     "q": -4,
-     "r": 2,
-     "name": "8/2",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 1,
      "fare": 13
     },
@@ -11361,9 +11351,9 @@
      "fare": 13
     },
     {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
+     "q": -2,
+     "r": 5,
+     "name": "6/3",
      "level": 1,
      "fare": 13
     },
@@ -11382,6 +11372,13 @@
      "fare": 13
     },
     {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
+     "level": 1,
+     "fare": 13
+    },
+    {
      "q": -3,
      "r": -1,
      "name": "10/1",
@@ -11394,13 +11391,6 @@
      "name": "1/5",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -3,
@@ -11460,12 +11450,6 @@
      "q": 6,
      "r": -6,
      "name": "12/8",
-     "fare": 13
-    },
-    {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
      "fare": 13
     }
    ],
@@ -11569,9 +11553,9 @@
     {
      "player": 1,
      "begin": {
-      "q": -2,
+      "q": -1,
       "r": 5,
-      "name": "6/3"
+      "name": "5/5"
      },
      "before": null,
      "to": {
@@ -11579,12 +11563,28 @@
       "r": 5,
       "name": "6/3"
      },
-     "after": null,
+     "after": "E",
      "events": [
       {
-       "type": "emergency-refuel",
+       "type": "service",
        "player": 1,
-       "fuel": 1,
+       "hex": {
+        "q": -2,
+        "r": 5,
+        "name": "6/3"
+       },
+       "level": 1,
+       "fare": 13,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": 0,
+        "r": -4,
+        "name": "11/2"
+       },
+       "level": 0,
        "when": "end"
       }
      ],
@@ -11598,8 +11598,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
-      "credits": 194,
+      "fuel": 0,
+      "credits": 198,
       "licence": true,
       "atStation": false
      }
@@ -11652,7 +11652,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 4,
+      "fuel": 3,
       "credits": 221,
       "licence": true,
       "atStation": false
@@ -11745,16 +11745,16 @@
      "fare": 16
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
+     "q": -4,
+     "r": 2,
+     "name": "8/2",
      "level": 1,
      "fare": 13
     },
     {
-     "q": -4,
-     "r": 2,
-     "name": "8/2",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 1,
      "fare": 13
     },
@@ -11764,13 +11764,6 @@
      "name": "11/7",
      "level": 2,
      "fare": 16
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 1,
-     "fare": 13
     },
     {
      "q": 6,
@@ -11783,6 +11776,13 @@
      "q": 5,
      "r": -5,
      "name": "1/3",
+     "level": 1,
+     "fare": 13
+    },
+    {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 1,
      "fare": 13
     },
@@ -11801,13 +11801,6 @@
      "fare": 13
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
-     "level": 1,
-     "fare": 13
-    },
-    {
      "q": -3,
      "r": 4,
      "name": "7/1",
@@ -11818,6 +11811,13 @@
      "q": -4,
      "r": 4,
      "name": "7/2",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
      "level": 0,
      "fare": 10
     },
@@ -11931,7 +11931,7 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -11945,8 +11945,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
-      "credits": 194,
+      "fuel": 1,
+      "credits": 198,
       "licence": true,
       "atStation": false
      }
@@ -11976,7 +11976,7 @@
        "q": -1,
        "r": 0
       },
-      "fuel": 3,
+      "fuel": 2,
       "credits": 221,
       "licence": true,
       "atStation": false
@@ -12111,16 +12111,16 @@
      "fare": 16
     },
     {
-     "q": -3,
-     "r": 5,
-     "name": "6/4",
+     "q": -4,
+     "r": 2,
+     "name": "8/2",
      "level": 1,
      "fare": 13
     },
     {
-     "q": -4,
-     "r": 2,
-     "name": "8/2",
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
      "level": 1,
      "fare": 13
     },
@@ -12130,13 +12130,6 @@
      "name": "11/7",
      "level": 2,
      "fare": 16
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 1,
-     "fare": 13
     },
     {
      "q": 6,
@@ -12153,16 +12146,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": -1,
-     "name": "10/1",
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 1,
      "fare": 13
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": -1,
+     "name": "10/1",
      "level": 1,
      "fare": 13
     },
@@ -12177,6 +12170,13 @@
      "q": -4,
      "r": 4,
      "name": "7/2",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
      "level": 0,
      "fare": 10
     },
@@ -12262,49 +12262,33 @@
       "r": 5,
       "name": "6/3"
      },
-     "before": "W",
+     "before": null,
      "to": {
-      "q": -3,
+      "q": -2,
       "r": 5,
-      "name": "6/4"
+      "name": "6/3"
      },
-     "after": "E",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 1,
-       "hex": {
-        "q": -3,
-        "r": 5,
-        "name": "6/4"
-       },
-       "level": 1,
-       "fare": 13,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": 6,
-        "r": 0,
-        "name": "2/8"
-       },
-       "level": 0,
+       "fuel": 2,
        "when": "end"
       }
      ],
      "shuttle": {
       "at": {
-       "q": -3,
+       "q": -2,
        "r": 5,
-       "name": "6/4"
+       "name": "6/3"
       },
       "v": {
        "q": 0,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 207,
+      "fuel": 2,
+      "credits": 198,
       "licence": true,
       "atStation": false
      }
@@ -12357,7 +12341,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
+      "fuel": 1,
       "credits": 253,
       "licence": true,
       "atStation": false
@@ -12536,18 +12520,18 @@
      "fare": 16
     },
     {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
+     "level": 1,
+     "fare": 13
+    },
+    {
      "q": 2,
      "r": -6,
      "name": "11/7",
      "level": 2,
      "fare": 16
-    },
-    {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 1,
-     "fare": 13
     },
     {
      "q": 6,
@@ -12564,16 +12548,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": -1,
-     "name": "10/1",
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 1,
      "fare": 13
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": -1,
+     "name": "10/1",
      "level": 1,
      "fare": 13
     },
@@ -12592,6 +12576,13 @@
      "fare": 13
     },
     {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": 4,
      "r": -3,
      "name": "2/1",
@@ -12604,13 +12595,6 @@
      "name": "8/4",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 6,
-     "r": 0,
-     "name": "2/8",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -5,
@@ -12642,7 +12626,14 @@
     "name": "3@2.4"
    },
    "first": 2,
-   "raised": [],
+   "raised": [
+    {
+     "q": -3,
+     "r": 5,
+     "name": "6/4",
+     "fare": 16
+    }
+   ],
    "turns": [
     {
      "player": 2,
@@ -12651,49 +12642,33 @@
       "r": 0,
       "name": "8/8"
      },
-     "before": "SE",
+     "before": null,
      "to": {
       "q": -6,
-      "r": 1,
-      "name": "8/7"
+      "r": 0,
+      "name": "8/8"
      },
-     "after": "NW",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 2,
-       "hex": {
-        "q": -6,
-        "r": 1,
-        "name": "8/7"
-       },
-       "level": 5,
-       "fare": 32,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": 6,
-        "r": -5,
-        "name": "1/6"
-       },
-       "level": 0,
+       "fuel": 2,
        "when": "end"
       }
      ],
      "shuttle": {
       "at": {
        "q": -6,
-       "r": 1,
-       "name": "8/7"
+       "r": 0,
+       "name": "8/8"
       },
       "v": {
        "q": 0,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 285,
+      "fuel": 2,
+      "credits": 253,
       "licence": true,
       "atStation": false
      }
@@ -12794,22 +12769,38 @@
     {
      "player": 1,
      "begin": {
-      "q": -3,
+      "q": -2,
       "r": 5,
-      "name": "6/4"
+      "name": "6/3"
      },
-     "before": null,
+     "before": "W",
      "to": {
       "q": -3,
       "r": 5,
       "name": "6/4"
      },
-     "after": null,
+     "after": "E",
      "events": [
       {
-       "type": "emergency-refuel",
+       "type": "service",
        "player": 1,
-       "fuel": 1,
+       "hex": {
+        "q": -3,
+        "r": 5,
+        "name": "6/4"
+       },
+       "level": 2,
+       "fare": 16,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": 6,
+        "r": 0,
+        "name": "2/8"
+       },
+       "level": 0,
        "when": "end"
       }
      ],
@@ -12823,14 +12814,21 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
-      "credits": 207,
+      "fuel": 0,
+      "credits": 214,
       "licence": true,
       "atStation": false
      }
     }
    ],
    "outposts": [
+    {
+     "q": -6,
+     "r": 1,
+     "name": "8/7",
+     "level": 5,
+     "fare": 32
+    },
     {
      "q": -1,
      "r": -3,
@@ -12902,13 +12900,6 @@
      "fare": 16
     },
     {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 1,
-     "fare": 13
-    },
-    {
      "q": 6,
      "r": -6,
      "name": "12/8",
@@ -12923,16 +12914,16 @@
      "fare": 13
     },
     {
-     "q": -3,
-     "r": -1,
-     "name": "10/1",
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
      "level": 1,
      "fare": 13
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": -1,
+     "name": "10/1",
      "level": 1,
      "fare": 13
     },
@@ -12951,6 +12942,13 @@
      "fare": 13
     },
     {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": 4,
      "r": -3,
      "name": "2/1",
@@ -12963,13 +12961,6 @@
      "name": "8/4",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 6,
-     "r": 0,
-     "name": "2/8",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -5,
@@ -12986,16 +12977,16 @@
      "fare": 10
     },
     {
-     "q": 6,
-     "r": -5,
-     "name": "1/6",
+     "q": -6,
+     "r": 6,
+     "name": "6/8",
      "level": 0,
      "fare": 10
     },
     {
-     "q": -6,
-     "r": 6,
-     "name": "6/8",
+     "q": 6,
+     "r": 0,
+     "name": "2/8",
      "level": 0,
      "fare": 10
     }
@@ -13118,7 +13109,7 @@
       {
        "type": "emergency-refuel",
        "player": 1,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -13132,8 +13123,8 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
-      "credits": 207,
+      "fuel": 1,
+      "credits": 214,
       "licence": true,
       "atStation": false
      }
@@ -13142,21 +13133,37 @@
      "player": 2,
      "begin": {
       "q": -6,
-      "r": 1,
-      "name": "8/7"
+      "r": 0,
+      "name": "8/8"
      },
-     "before": null,
+     "before": "SE",
      "to": {
       "q": -6,
       "r": 1,
       "name": "8/7"
      },
-     "after": null,
+     "after": "NW",
      "events": [
       {
-       "type": "emergency-refuel",
+       "type": "service",
        "player": 2,
-       "fuel": 1,
+       "hex": {
+        "q": -6,
+        "r": 1,
+        "name": "8/7"
+       },
+       "level": 5,
+       "fare": 32,
+       "when": "end"
+      },
+      {
+       "type": "outpost",
+       "hex": {
+        "q": 6,
+        "r": -5,
+        "name": "1/6"
+       },
+       "level": 0,
        "when": "end"
       }
      ],
@@ -13170,7 +13177,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 1,
+      "fuel": 0,
       "credits": 285,
       "licence": true,
       "atStation": false
@@ -13249,13 +13256,6 @@
      "fare": 16
     },
     {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 2,
-     "fare": 16
-    },
-    {
      "q": 6,
      "r": -6,
      "name": "12/8",
@@ -13270,16 +13270,16 @@
      "fare": 13
     },
     {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
+     "level": 2,
+     "fare": 16
+    },
+    {
      "q": -3,
      "r": -1,
      "name": "10/1",
-     "level": 1,
-     "fare": 13
-    },
-    {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
      "level": 1,
      "fare": 13
     },
@@ -13298,6 +13298,13 @@
      "fare": 13
     },
     {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
+     "level": 0,
+     "fare": 10
+    },
+    {
      "q": 4,
      "r": -3,
      "name": "2/1",
@@ -13310,13 +13317,6 @@
      "name": "8/4",
      "level": 1,
      "fare": 13
-    },
-    {
-     "q": 6,
-     "r": 0,
-     "name": "2/8",
-     "level": 0,
-     "fare": 10
     },
     {
      "q": -5,
@@ -13333,16 +13333,23 @@
      "fare": 10
     },
     {
-     "q": 6,
-     "r": -5,
-     "name": "1/6",
+     "q": -6,
+     "r": 6,
+     "name": "6/8",
      "level": 0,
      "fare": 10
     },
     {
-     "q": -6,
-     "r": 6,
-     "name": "6/8",
+     "q": 6,
+     "r": 0,
+     "name": "2/8",
+     "level": 0,
+     "fare": 10
+    },
+    {
+     "q": 6,
+     "r": -5,
+     "name": "1/6",
      "level": 0,
      "fare": 10
     }
@@ -13382,15 +13389,15 @@
      "fare": 13
     },
     {
-     "q": 6,
-     "r": 0,
-     "name": "2/8",
-     "fare": 13
-    },
-    {
      "q": 4,
      "r": -2,
      "name": "2/2",
+     "fare": 13
+    },
+    {
+     "q": 6,
+     "r": 0,
+     "name": "2/8",
      "fare": 13
     },
     {
@@ -13462,49 +13469,33 @@
       "r": 5,
       "name": "6/4"
      },
-     "before": "NW",
+     "before": null,
      "to": {
       "q": -3,
-      "r": 4,
-      "name": "7/1"
+      "r": 5,
+      "name": "6/4"
      },
-     "after": "SE",
+     "after": null,
      "events": [
       {
-       "type": "service",
+       "type": "emergency-refuel",
        "player": 1,
-       "hex": {
-        "q": -3,
-        "r": 4,
-        "name": "7/1"
-       },
-       "level": 1,
-       "fare": 13,
-       "when": "end"
-      },
-      {
-       "type": "outpost",
-       "hex": {
-        "q": -3,
-        "r": 4,
-        "name": "7/1"
-       },
-       "level": 0,
+       "fuel": 2,
        "when": "end"
       }
      ],
      "shuttle": {
       "at": {
        "q": -3,
-       "r": 4,
-       "name": "7/1"
+       "r": 5,
+       "name": "6/4"
       },
       "v": {
        "q": 0,
        "r": 0
       },
-      "fuel": 0,
-      "credits": 220,
+      "fuel": 2,
+      "credits": 214,
       "licence": true,
       "atStation": false
      }
@@ -13527,7 +13518,7 @@
       {
        "type": "emergency-refuel",
        "player": 2,
-       "fuel": 2,
+       "fuel": 1,
        "when": "end"
       }
      ],
@@ -13541,7 +13532,7 @@
        "q": 0,
        "r": 0
       },
-      "fuel": 2,
+      "fuel": 1,
       "credits": 285,
       "licence": true,
       "atStation": false
@@ -13660,13 +13651,6 @@
      "fare": 16
     },
     {
-     "q": 5,
-     "r": 0,
-     "name": "3/3",
-     "level": 2,
-     "fare": 16
-    },
-    {
      "q": 6,
      "r": -6,
      "name": "12/8",
@@ -13681,6 +13665,13 @@
      "fare": 16
     },
     {
+     "q": 5,
+     "r": 0,
+     "name": "3/3",
+     "level": 2,
+     "fare": 16
+    },
+    {
      "q": -3,
      "r": -1,
      "name": "10/1",
@@ -13688,9 +13679,9 @@
      "fare": 13
     },
     {
-     "q": 0,
-     "r": -4,
-     "name": "11/2",
+     "q": -3,
+     "r": 4,
+     "name": "7/1",
      "level": 1,
      "fare": 13
     },
@@ -13700,6 +13691,13 @@
      "name": "7/2",
      "level": 1,
      "fare": 13
+    },
+    {
+     "q": 0,
+     "r": -4,
+     "name": "11/2",
+     "level": 0,
+     "fare": 10
     },
     {
      "q": 4,
@@ -13712,13 +13710,6 @@
      "q": -5,
      "r": 2,
      "name": "8/4",
-     "level": 1,
-     "fare": 13
-    },
-    {
-     "q": 6,
-     "r": 0,
-     "name": "2/8",
      "level": 1,
      "fare": 13
     },
@@ -13737,13 +13728,6 @@
      "fare": 13
     },
     {
-     "q": 6,
-     "r": -5,
-     "name": "1/6",
-     "level": 1,
-     "fare": 13
-    },
-    {
      "q": -6,
      "r": 6,
      "name": "6/8",
@@ -13751,16 +13735,23 @@
      "fare": 10
     },
     {
+     "q": 6,
+     "r": 0,
+     "name": "2/8",
+     "level": 1,
+     "fare": 13
+    },
+    {
+     "q": 6,
+     "r": -5,
+     "name": "1/6",
+     "level": 1,
+     "fare": 13
+    },
+    {
      "q": -5,
      "r": 3,
      "name": "8/3",
-     "level": 0,
-     "fare": 10
-    },
-    {
-     "q": -3,
-     "r": 4,
-     "name": "7/1",
      "level": 0,
      "fare": 10
     },
