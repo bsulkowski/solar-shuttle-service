@@ -21,7 +21,7 @@ import subprocess
 
 import segno
 
-RULES_VERSION = "0.6"
+RULES_VERSION = "0.7"
 
 # --- sheet (millimetres) -----------------------------------------------------
 PAGE_W, PAGE_H = 210, 297
