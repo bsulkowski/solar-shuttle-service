@@ -98,8 +98,8 @@ Conclusions from the discussion (an analysis, not a final decision on the name):
 - The moment of the fare raise is tied to the Earth's position – symbolically setting the Earth and its motion as the centre that gives the rhythm to the rest of humanity.
 
 - How to explain fare raises without disarming the idealised tone of the rulebook (to be tried):
-  - rules without a motive – the dry part of the rulebook gives only the mechanics (the Earth at h o'clock → sectors h and h+1 go up a level),
-  - presentation with a noble motive – the rising fare is not compensation for the outpost being "not on the way", but recognition of its perseverance and a promise that no outpost will be forgotten; when the Earth passes closest to a sector, it "turns towards its pioneers" (with a real basis in opposition – the shortest communication),
+  - rules without a motive – the dry part of the rulebook gives only the mechanics (the Earth at h o'clock → sectors h and h+1 and the two opposite go up a level),
+  - presentation with a noble motive – the rising fare is not compensation for the outpost being "not on the way", but recognition of its perseverance and a promise that no outpost will be forgotten; when the Earth passes closest to a sector, it "turns towards its pioneers" (with a real basis in opposition – the shortest communication); at the same moment it "remembers those hidden behind the Sun" – the sectors on the opposite side (conjunction – the hardest communication),
   - the truth in the events – that the fare rises regardless of whether it makes sense at the moment, and that captains count mainly their earnings, comes out only in the event descriptions (e.g. the fare rises for an outpost where a mutiny is under way),
   - vocabulary – "incentive", "profitability", "route optimisation" belong to the truth, not to the ideal; in the idealised part the corporation does not pay for service, it "rewards duty".
 

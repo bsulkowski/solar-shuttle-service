@@ -64,25 +64,26 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 ### Placówki i zarobki
 
 - Gracze zarabiają solarne kredyty za obsługę placówek w pasie planetoid. Ładunek statku nie jest śledzony.
-- Na początku gry losuje się placówki do odwiedzenia (6 × liczba graczy) i oznacza je pionkami na planszy. Po obsłużeniu placówki losuje się kolejną, tak żeby liczba placówek była stała przez całą grę.
+- Na początku gry losuje się placówki do odwiedzenia (4 × liczba graczy) i oznacza je pionkami na planszy. Po obsłużeniu placówki losuje się kolejną, tak żeby liczba placówek była stała przez całą grę.
 - Każda placówka ma stawkę, wypłacaną graczowi, który ją odwiedzi.
 - Przy dokowaniu do placówki najpierw zdarzenie losowe, dopiero potem obsługa placówki: zdarzenie może wpłynąć na wysokość wypłaty, a w skrajnym wypadku do obsługi nie dojdzie (zmiana lokalizacji, kolejka do śluzy itd.).
 - Losowanie nowej placówki na pole z już istniejącą placówką: rzut się powtarza.
 - Gra nie śledzi, kiedy statek wróci z placówki na Ziemię – przy ograniczonym paliwie wiadomo, że prędzej czy później to nastąpi.
-- Założenie: awaryjne tankowanie i krążenie po bliskim obszarze pasa mają być mało opłacalne. Taka eksploatacja szybko wyczerpie wysokie stawki, a te rosną wszędzie poza nim. Placówek jest dużo, ale niewiele z nich to „rodzynki” z wysoką stawką.
+- Założenie: awaryjne tankowanie i krążenie po bliskim obszarze pasa mają być mało opłacalne. Taka eksploatacja szybko wyczerpie wysokie stawki, a te rosną wszędzie poza nim. Niewiele placówek to „rodzynki” z wysoką stawką.
+- Dlaczego 4 na gracza, a nie 6: w testowych rozgrywkach większość czasu zajmowały bardzo krótkie loty do sąsiednich placówek. Przy rzadszych placówkach i szybszych podbiciach średni lot w pasie wydłuża się z 2 do 3 pól, a stawki od 32 wzwyż to co trzecia obsługa, a nie co siedemnasta ([silnik](engine/bench/README_pl.md#mniej-placówek-na-planszy), symulacje dla 4 graczy).
 
 ### Stawki
 
 - Stawki idą według [HSN](https://github.com/bsulkowski/human-scale-numbers), od 10 w górę (12,5 zaokrąglone do 13).
-- Placówki z początku gry: po 1/3 ze stawkami 10, 13 i 16.
+- Placówki z początku gry: połowa ze stawką 10, po 1/4 ze stawkami 13 i 16.
 - Placówki losowane w trakcie gry dostają najniższą stawkę, 10.
-- Wzrost stawek: co rundę placówki w 2 sektorach najbliższych Ziemi dostają 1 poziom HSN (Ziemia na godzinie 1 → sektory 1 i 2).
+- Wzrost stawek: co rundę placówki w 2 sektorach najbliższych Ziemi i w 2 sektorach po przeciwnej stronie dostają 1 poziom HSN (Ziemia na godzinie 1 → sektory 1, 2, 7 i 8).
 - W dłuższym czasie daje to:
-  - co 6 rund – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
-  - co ok. 4 lata czasu w grze (18 rund) – podwojenie stawek.
+  - co 3 rundy – wszystkie placówki o 1 poziom (z dokładnością do tych, które pojawiły się w trakcie),
+  - co ok. 2 lata czasu w grze (9 rund) – podwojenie stawek.
 - Cel: pojedyncza zapomniana placówka na „końcu” pasa planetoid w końcu staje się względnie kusząca do odwiedzenia.
 - Lore podbijania stawek i sposób tłumaczenia go w instrukcji: [world_pl.md](world_pl.md#podbijanie-stawek).
-- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji jako tabela 3 × 4, a na karcie licencji – tylko do 64, bo wyższe w praktyce się nie zdarzają – jako kolorowe koła z pierścieniami, połączone strzałkami w kolejności podbijania. Tabela:
+- Stawki dokładnie według HSN – mnożnik pierścienia (×2, ×4, ×8) to tylko przybliżenie. Oznacza się je kolorem pionka i pierścieniem; w instrukcji jako tabela 3 × 4, a na karcie licencji jako kolorowe koła z pierścieniami, połączone strzałkami w kolejności podbijania. Tabela:
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|
@@ -90,18 +91,18 @@ Obecna wersja instrukcji to szkic do pierwszych testów: bez zdarzeń losowych i
 | żółty | 13 | 25 | 50 | 100 |
 | pomarańczowy | 16 | 32 | 64 | 125 |
 
-- W 36 rundach każda placówka podbija się najwyżej 6 razy, więc najwyższa możliwa stawka to 64 (pomarańczowy z fioletowym pierścieniem) – dokładnie tyle, ile mieści się na jednym pierścieniu. Dłuższe gry teoretycznie sięgają wyżej (100 w 48 rundach, 160 w 60), ale placówki czekające tak długo prawie się nie zdarzają; na wszelki wypadek oznacza się je oboma pierścieniami naraz, bez nowych elementów.
-- Liczba elementów: po 25 pionków każdego koloru, 20 czerwonych i 10 fioletowych pierścieni (liczby według HSN). W symulacjach silnika przy 5 graczach (30 placówek, 36 i 60 rund) gracze planujący trasy mieli naraz na planszy najwyżej 23 pionki jednego koloru, 18 czerwonych i 4 fioletowe pierścienie; reszta to zapas dla początkujących. Po 30 pierścieni każdego koloru potrzebowałaby dopiero gra losowa, w której prawie nikt nie obsługuje placówek; na taki wypadek wystarczy zastępczy znacznik.
-- Tempo podbić zostaje: 2 sektory na rundę pod Ziemią. Szybsze podbicia mało zmieniają w tym, jak długo czekają placówki ([silnik](engine/bench/README_pl.md#czekanie-w-dłuższych-partiach)), a zasada z Ziemią jest czytelna dla graczy.
+- W 30 rundach placówka może być podbita najwyżej 10 razy, więc teoretycznie stawka sięga 160. W symulacjach silnika najwyższa stawka na planszy to zwykle 50–80. 100 i 125 zdarzają się rzadko, a 160 pojawiło się raz, w grze na 48 rund. Karta i tabela kończą się więc na 125. Stawki 80–125 oznacza się oboma pierścieniami naraz, bez nowych elementów.
+- Liczba elementów: po 25 pionków każdego koloru, 20 czerwonych i 10 fioletowych pierścieni (liczby według HSN). W symulacjach silnika (2–5 graczy, 30 i 48 rund) gracze planujący trasy mieli naraz na planszy najwyżej 14 pionków jednego koloru, 15 czerwonych i 7 fioletowych pierścieni; reszta to zapas dla początkujących. Gdyby i to nie wystarczyło, wystarczy zastępczy znacznik.
+- Tempo podbić: 2 sektory przy Ziemi i 2 po przeciwnej stronie, czyli dwa razy szybciej niż do wersji 0.7. Zasada nadal opiera się na samej pozycji Ziemi, więc jest czytelna dla graczy, a dalekie placówki szybciej stają się warte lotu.
 
 ### Długość gry
 
-- 36 rund – 6 okrążeń Ziemi, przy każdej liczbie graczy; do wyboru dłuższa gra: 48 albo 60 rund, z podanym szacunkowym czasem gry. Ewentualne poprawki do balansu po testowych rozgrywkach.
-- Dlaczego 36: gracze mają zdążyć zobaczyć, jak presja ekonomiczna działa na cały system. Według [silnika](engine/bench/README_pl.md#czekanie-w-dłuższych-partiach) ogon czekających placówek ustala się po ok. 30 rundach; w krótszej grze efektu nie widać w pełni.
-- Najdłużej czekające placówki, ok. 25–30 rund, to 6–7 lat czasu gry – zgodnie z korporacyjnym podejściem: w końcu zostaną obsłużone.
+- 30 rund – 5 okrążeń Ziemi, przy każdej liczbie graczy; do wyboru dłuższa gra: 36 albo 48 rund, z podanym szacunkowym czasem gry. Ewentualne poprawki do balansu po testowych rozgrywkach.
+- Dlaczego 30: gracze mają zdążyć zobaczyć, jak presja ekonomiczna działa na cały system, i choć raz wrócić na Ziemię po paliwo. Według [silnika](engine/bench/README_pl.md#krótsza-gra) przy szybszych podbiciach czas czekania placówek ustala się już po ok. 24 rundach, ale w grze na 24 rundy co piąty–co czwarty kapitan nie wraca ani razu. W 30 rundach wraca prawie każdy.
+- Do wersji 0.7 gra trwała 36 rund, z 6 placówkami na gracza i podbiciami tylko przy Ziemi. Rozgrywki ciągnęły się długo.
 - Odrzucone: liczba rund odwrotnie proporcjonalna do liczby graczy (60, 42, 30, 24 rundy przy 2–5 graczach) – wyrównywała pulę kredytów, ale przy 5 graczach gra była za krótka na ten efekt.
-- Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 36 rundach każdy gracz wraca na Ziemię raz–dwa razy. Czas gry: ok. 45 s na turę gracza i 30 s na turę neutralną, czyli runda trwa ok. 2 min przy 2 graczach, 3,5 min przy 4 i ponad 4 min przy 5 (do sprawdzenia na testach).
-- Licznik okrążeń: kość k12 stawiana na obrazku Ziemi (k6 nie wystarcza, bo w ostatniej rundzie licznik pokazuje 7, 9 albo 11); przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
+- Szacunki: jeden wypad z Ziemi do pasa i z powrotem to ok. 15–25 rund, więc w 30 rundach każdy gracz wraca na Ziemię zwykle raz, a w 48 – dwa razy. Czas gry: ok. 45 s na turę gracza i 30 s na turę neutralną, czyli runda trwa ok. 2 min przy 2 graczach, 3,5 min przy 4 i ponad 4 min przy 5 (do sprawdzenia na testach).
+- Licznik okrążeń: kość k12 stawiana na obrazku Ziemi (k6 nie wystarcza, bo w ostatniej rundzie licznik może pokazywać 7 albo 9); przekręca ją Mistrz Sfer, gdy Ziemia wraca na godzinę 1.
 
 ### Śledzenie
 

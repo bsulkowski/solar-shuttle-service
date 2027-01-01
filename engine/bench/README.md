@@ -9,7 +9,7 @@ npm run baselines          # 100 games per setting, about 6 minutes
 npm run baselines -- 20    # fewer games
 ```
 
-**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#an-economics-experiment-not-kept) covers an experiment that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now have 36 rounds for every number of players, or 48 or 60 by agreement; this is also the default of the engine. All studies except [flying without the speed limit](#flying-without-the-speed-limit) were measured with the speed limit of 2 that was in force up to v0.6; their scripts set it themselves.
+**Which rules:** the baselines and the outposts at the end are measured on v0.5, with 30 rounds for every number of players; their scripts set this length themselves. The [last section](#an-economics-experiment-not-kept) covers an experiment that was not kept, where the length depends on the number of players (60, 42, 30, 24 rounds). The rules now (v0.8) have 30 rounds for every number of players, or 36 or 48 by agreement, 4 outposts per player and raises on both sides; this is also the default of the engine. **"The rules" in the tables below are those up to v0.7**: 6 outposts per player and raises only by the Earth; the scripts set them themselves (`rules07.ts`). The sections on [faster raises](#4-outposts-per-player-and-raises-twice-as-often) and [a shorter game](#a-shorter-game) are the reasons for the change to v0.8. All studies except [flying without the speed limit](#flying-without-the-speed-limit) were measured with the speed limit of 2 that was in force up to v0.6; their scripts set it themselves.
 
 ## Setup
 
@@ -188,7 +188,7 @@ The flights are the same for every number of players, but the waiting is not: th
 
 ### 4 outposts per player and raises twice as often
 
-A raise covers 2 sectors by the Earth and 2 on the opposite side, so every outpost is raised every 3 rounds instead of every 6. `npm run raises` (24 games per setting, about 4 minutes; [full tables](results/raises.md)). In the cells: the rules (6 per player) / 4 per player / 4 per player and faster raises.
+This configuration entered the rules in v0.8. A raise covers 2 sectors by the Earth and 2 on the opposite side, so every outpost is raised every 3 rounds instead of every 6. `npm run raises` (24 games per setting, about 4 minutes; [full tables](results/raises.md)). In the cells: the rules (6 per player) / 4 per player / 4 per player and faster raises.
 
 | Players | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ The outposts standing on the board after 36 rounds, by how long they have waited
 
 ### A shorter game
 
-Could a game in this configuration be shorter than 36 rounds? `npm run lengths` (24 games per setting, about 4 minutes; [full tables](results/lengths.md)).
+Could a game in this configuration be shorter than 36 rounds? It can: in v0.8 it has 30 rounds. `npm run lengths` (24 games per setting, about 4 minutes; [full tables](results/lengths.md)).
 
 ![Histograms of the waiting time after 18, 24, 30 and 36 rounds for 2–5 players, 4 outposts per player and faster raises](results/lengths.svg)
 

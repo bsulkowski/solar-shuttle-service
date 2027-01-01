@@ -21,7 +21,7 @@ import subprocess
 
 import segno
 
-RULES_VERSION = "0.7"
+RULES_VERSION = "0.8"
 
 # --- sheet (millimetres) -----------------------------------------------------
 PAGE_W, PAGE_H = 210, 297
@@ -37,7 +37,7 @@ EXO, ORBITRON = "'Exo 2', sans-serif", "Orbitron, sans-serif"
 # Outposts as in the interactive example game (bsulkowski.pl/solar-shuttle-service/example)
 PIECES = ["#ffffff", "#ffe14a", "#ff9a1f"]
 RED, PURPLE = "#ff3b30", "#b45cff"
-FARES = [10, 13, 16, 20, 25, 32, 40, 50, 64]    # higher ones do not happen in practice
+FARES = [10, 13, 16, 20, 25, 32, 40, 50, 64, 80, 100, 125]  # higher ones hardly ever happen
 
 TEXT = {
     "en": dict(url="bsulkowski.pl/s3", title="Carrier licence", scope="for servicing outposts in the asteroid belt", fares="Fares in S₡", fuel="Fuel",
@@ -71,11 +71,12 @@ def hexagon(cx, cy, s, attrs):
 
 
 def piece(cx, cy, level, scale, fare=True):
-    """An outpost with the piece colour and the ring of its fare level."""
-    out = [f'<circle r="5.5" fill="none" stroke="{(RED, PURPLE)[level // 3 - 1]}" stroke-width="1.5"/>'] if level > 2 else []
+    """An outpost with the piece colour and the ring of its fare level, or both rings."""
+    rings = [(), ((5.5, RED),), ((5.5, PURPLE),), ((5.5, RED), (7.2, PURPLE))][level // 3]
+    out = [f'<circle r="{r}" fill="none" stroke="{colour}" stroke-width="1.5"/>' for r, colour in rings]
     out.append(f'<circle r="4.4" fill="{PIECES[level % 3]}" stroke="#000020" stroke-width="0.5"/>')
     if fare:
-        out.append(text(0, 1.55, FARES[level], 4.4, "#101030", weight=700, anchor="middle"))
+        out.append(text(0, 1.55 if FARES[level] < 100 else 1.4, FARES[level], 4.4 if FARES[level] < 100 else 3.9, "#101030", weight=700, anchor="middle"))
     return f'<g transform="translate({fmt(cx)} {fmt(cy)}) scale({scale})">{"".join(out)}</g>'
 
 
@@ -133,30 +134,34 @@ def tanks(left, top, width, height, heading):
 
 
 def fares(left, top, width, height, heading):
-    """The nine fares on a panel of space, linked in the order of raising:
+    """The twelve fares on a panel of space, linked in the order of raising:
     down each column, then to the top of the next one."""
-    scale, dx, dy = 1.12, 20.6, 16.4
-    x0, y0 = left + width / 2 - dx, top + height - 3.2 - 7 - 2 * dy
+    scale, dy, side = 0.86, 16.6, 2.2
+    y0 = top + height - 9.3 - 2 * dy
     out = [panel(left, top, width, height, heading)]
 
     def reach(level):                       # outer radius of a drawn piece
-        return scale * (4.65 if level < 3 else 6.25)
+        return scale * (4.65, 6.25, 6.25, 7.95)[level // 3]
+    # columns with equal gaps between the drawn pieces
+    radii = [reach(3 * c) for c in range(4)]
+    gap = (width - 2 * side - 2 * sum(radii)) / 3
+    xs = [left + side + 2 * sum(radii[:c]) + radii[c] + c * gap for c in range(4)]
     line = 'fill="none" stroke="#a0a0ff" stroke-width="0.35" stroke-linejoin="round"'
-    for level in range(8):
+    for level in range(len(FARES) - 1):
         c, r = divmod(level, 3)
-        x, y = x0 + c * dx, y0 + r * dy
+        x, y = xs[c], y0 + r * dy
         if r < 2:                           # an arrowhead in the middle of the gap below
             m = y + dy / 2
             out.append(f'<path d="M{fmt(x - 1.2)},{fmt(m - 0.5)}h2.4l-1.2,1.2z" fill="#a0a0ff"/>')
         else:                               # up between the columns
-            a, b = x + reach(level) + 0.6, x + dx - reach(level + 1) - 0.6
+            a, b = x + reach(level) + 0.6, xs[c + 1] - reach(level + 1) - 0.6
             m, y1, k = (a + b) / 2, y0, 1
             out.append(f'<path d="M{fmt(a)},{fmt(y)}H{fmt(m - k)}Q{fmt(m)},{fmt(y)} {fmt(m)},{fmt(y - k)}'
                        f'V{fmt(y1 + k)}Q{fmt(m)},{fmt(y1)} {fmt(m + k)},{fmt(y1)}H{fmt(b - 0.9)}" {line}/>'
                        f'<path d="M{fmt(b - 1.1)},{fmt(y1 - 1.2)}v2.4l1.1,-1.2z" fill="#a0a0ff"/>')
-    for level in range(9):
+    for level in range(len(FARES)):
         c, r = divmod(level, 3)
-        out.append(piece(x0 + c * dx, y0 + r * dy, level, scale))
+        out.append(piece(xs[c], y0 + r * dy, level, scale))
     return "".join(out)
 
 

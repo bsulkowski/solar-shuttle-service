@@ -98,8 +98,8 @@ Wnioski z dyskusji (analiza, nie ostateczna decyzja co do nazwy):
 - Moment podbicia stawki jest skorelowany z pozycją Ziemi – symbolicznie ustawia Ziemię i jej ruch jako centrum, które nadaje rytm całej reszcie ludzkości.
 
 - Jak tłumaczyć podbijanie stawek, żeby nie rozbroić wyidealizowanego tonu instrukcji (do wypróbowania):
-  - reguły bez motywu – sucha część instrukcji podaje tylko mechanikę (Ziemia na godzinie h → sektory h i h+1 dostają poziom),
-  - oprawa ze szlachetnym motywem – rosnąca stawka to nie rekompensata za to, że placówka jest „nie po drodze”, tylko wyraz uznania dla jej wytrwałości i obietnica, że żadna placówka nie zostanie zapomniana; kiedy Ziemia przechodzi najbliżej sektora, „zwraca się ku swoim pionierom” (realne oparcie w opozycji – najkrótsza łączność),
+  - reguły bez motywu – sucha część instrukcji podaje tylko mechanikę (Ziemia na godzinie h → sektory h i h+1 oraz dwa po przeciwnej stronie dostają poziom),
+  - oprawa ze szlachetnym motywem – rosnąca stawka to nie rekompensata za to, że placówka jest „nie po drodze”, tylko wyraz uznania dla jej wytrwałości i obietnica, że żadna placówka nie zostanie zapomniana; kiedy Ziemia przechodzi najbliżej sektora, „zwraca się ku swoim pionierom” (realne oparcie w opozycji – najkrótsza łączność); w tej samej chwili „pamięta o tych, których zasłania Słońce” – o sektorach po przeciwnej stronie (koniunkcja – łączność najtrudniejsza),
   - prawda w zdarzeniach – to, że stawka rośnie bez względu na sens w danym momencie, a kapitanowie liczą przede wszystkim zarobek, wychodzi dopiero w opisach zdarzeń (np. stawka rośnie placówce, w której właśnie trwa bunt),
   - słownictwo – „zachęta”, „opłacalność”, „optymalizacja tras” należą do prawdy, nie do ideału; w wyidealizowanej części korporacja nie płaci za obsługę, tylko „wynagradza służbę”.
 

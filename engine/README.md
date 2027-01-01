@@ -2,7 +2,7 @@
 
 *[Wersja polska](README_pl.md)*
 
-A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.6, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
+A reference implementation of the [rules](../rules.md) of S³: Solar Shuttle Service (v0.8, without random events), on the [Hayabusa](https://github.com/bsulkowski/hayabusa) board. It serves three purposes:
 
 1. **Verifying the rules.** Writing them down as code surfaces ambiguities.
 2. **Checking the flight model** against the board's [example routes](https://github.com/bsulkowski/hayabusa/blob/main/docs/routes.md).
@@ -54,7 +54,7 @@ Play a whole game with an agent:
 import { createGame, runGame, navigator } from 's3-engine';
 
 const outcome = runGame(createGame({ players: 4, seed: 42 }), navigator());
-// { rounds: 36, credits: [...], stats: [{ services, earned, earthReturns, deliveries, ... }, ...] }
+// { rounds: 30, credits: [...], stats: [{ services, earned, earthReturns, deliveries, ... }, ...] }
 ```
 
 Or drive it step by step, e.g. from a user interface:
@@ -71,14 +71,14 @@ Variants outside the rules, for comparisons – here raises of 1 credit, with th
 
 ```ts
 const fares = Array.from({ length: 55 }, (_, i) => 10 + i); // 10, 11, 12, …
-createGame({ players: 4, variant: { fares, setupLevels: [0, 0, 3, 3, 6, 6] } });
+createGame({ players: 4, variant: { fares, setupLevels: [0, 0, 3, 6] } });
 createGame({ players: 4, variant: { raises: false } });
 ```
 
-The longer games of the rules, 48 and 60 rounds:
+The longer games of the rules, 36 and 48 rounds:
 
 ```ts
-createGame({ players: 4, variant: { orbits: 8 } }); // or 10
+createGame({ players: 4, variant: { orbits: 6 } }); // or 8
 ```
 
 The building blocks can be used on their own:

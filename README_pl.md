@@ -10,6 +10,7 @@ Projekt w toku – zobacz [szkic instrukcji](rules_pl.md), [notatki projektowe](
 
 | Wersja | Data | Zmiany |
 |---|---|---|
+| 0.8 | 2027-01-01 | Mniej placówek: 4 na gracza zamiast 6<br>Szybsze podbijanie stawek: także w 2 sektorach po przeciwnej stronie Słońca<br>Gra na 30 rund, do wyboru dłuższa: 36 albo 48<br>Karta licencji ze stawkami do 125<br>Nowa przykładowa rozgrywka<br>Silnik: badania długości lotów, szybszego podbijania i krótszej gry |
 | 0.7 | 2026-12-30 | Bez limitu prędkości: prom musi tylko umieć zatrzymać się w porę<br>Przykładowa rozgrywka, z wyścigiem rozstrzygniętym prędkością 3<br>Silnik: badanie lotów bez limitu prędkości |
 | 0.6 | 2026-12-27 | Gra na 36 rund przy każdej liczbie graczy, do wyboru dłuższa: 48 albo 60<br>Stawki 80–125 oznaczane oboma pierścieniami<br>Mniej elementów: po 25 pionków, 20 czerwonych i 10 fioletowych pierścieni<br>Silnik: czujny Nawigator, badanie czasu czekania placówek<br>Licencje przewoźnika i karta tytułowa do druku |
 | 0.5 | 2026-12-27 | Szkic instrukcji do pierwszych testów (bez zdarzeń losowych)<br>Gra na 30 rund mierzona okrążeniami Ziemi<br>Awaryjna dostawa paliwa z Ziemi<br>Karty licencji<br>Wszystkie dokumenty po angielsku i po polsku<br>Silnik zasad; zasady doprecyzowane z jego pomocą |

@@ -14,8 +14,8 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 
 ### P1. Kolejność losowania placówek
 
-- **Gdzie:** Przygotowanie, punkt 4 („Gracze po kolei losują placówki … każdy po 6”).
-- **Interpretacje:** (a) każdy gracz losuje po kolei wszystkie sześć; (b) po jednej placówce, dookoła stołu, aż każdy ma sześć.
+- **Gdzie:** Przygotowanie, punkt 4 („Gracze po kolei losują placówki … każdy po 4”).
+- **Interpretacje:** (a) każdy gracz losuje po kolei wszystkie cztery; (b) po jednej placówce, dookoła stołu, aż każdy ma cztery.
 - **Przyjęto:** (a).
 - **Dlaczego:** tak brzmi naturalniej, a kolejność niczego graczom nie zmienia: pola i tak są losowe.
 - **Kod:** `state.ts` `createGame`.
@@ -23,9 +23,9 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 ### P2. Tura neutralna w pierwszej rundzie — *wynik*
 
 - **Gdzie:** Przygotowanie, punkt 1; Przebieg rundy, punkt 1.
-- **Interpretacje:** (a) pierwsza runda zaczyna się od tury neutralnej jak każda inna, więc w pierwszych turach graczy Ziemia jest już na godzinie 11, a stawki w sektorach 11 i 12 są podbite; (b) pierwsza runda nie ma tury neutralnej, Ziemia zostaje na godzinie 1.
+- **Interpretacje:** (a) pierwsza runda zaczyna się od tury neutralnej jak każda inna, więc w pierwszych turach graczy Ziemia jest już na godzinie 11, a stawki w sektorach 11, 12, 5 i 6 są podbite; (b) pierwsza runda nie ma tury neutralnej, Ziemia zostaje na godzinie 1.
 - **Przyjęto:** (a). Podbicie stawek bierze godzinę Ziemi po jej ruchu.
-- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 6 rund na okrążenie: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18 itd., więc licznik pokazuje 7 w rundzie 36, ostatniej. Przy (b) byłaby to runda 37.
+- **Dlaczego:** zasady nie wymieniają wyjątku. Interpretacja (a) daje też dokładnie 6 rund na okrążenie: Ziemia wraca na godzinę 1 w turach neutralnych rund 6, 12, 18 itd., więc licznik pokazuje 6 w rundzie 30, ostatniej. Przy (b) byłaby to runda 31.
 - **Kod:** `engine.ts` `neutralTurn`.
 
 ### P14. Pierwszy Mistrz Sfer
@@ -108,7 +108,7 @@ Silnik implementuje zasady w obecnym brzmieniu. Tam, gdzie są niejednoznaczne, 
 
 - **Gdzie:** Stawki (ponad 125 według HSN).
 - **Przyjęto:** stawka zostaje na 1000.
-- **Dlaczego:** to się nie zdarza. Stawki w każdym sektorze są podbijane raz na okrążenie Ziemi, czyli 6 razy w grze na 36 rund (najwyżej do 64) i najwyżej 10 razy w najdłuższej (60 rund, do 160).
+- **Dlaczego:** to się nie zdarza. Stawki w każdym sektorze są podbijane dwa razy na okrążenie Ziemi, czyli 10 razy w grze na 30 rund (najwyżej do 160) i 16 razy w najdłuższej (48 rund, do 640).
 - **Kod:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## Interfejs silnika

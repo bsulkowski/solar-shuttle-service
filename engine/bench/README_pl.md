@@ -9,7 +9,7 @@ npm run baselines          # 100 partii na ustawienie, około 6 minut
 npm run baselines -- 20    # mniej partii
 ```
 
-**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#eksperyment-z-ekonomią-nieprzyjęty) dotyczy eksperymentu, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady to 36 rund przy każdej liczbie graczy albo, po umówieniu się, 48 lub 60; to też domyślne ustawienie silnika. Wszystkie badania poza [lotami bez limitu prędkości](#loty-bez-limitu-prędkości) zmierzono z limitem prędkości 2, który obowiązywał do v0.6; ich skrypty same go ustawiają.
+**Które zasady:** punkty odniesienia i placówki pod koniec gry są zmierzone na v0.5, z 30 rundami przy każdej liczbie graczy; ich skrypty same ustawiają tę długość. [Ostatnia sekcja](#eksperyment-z-ekonomią-nieprzyjęty) dotyczy eksperymentu, który nie został przyjęty: długość zależała w nim od liczby graczy (60, 42, 30, 24 rundy). Obecne zasady (v0.8) to 30 rund przy każdej liczbie graczy albo, po umówieniu się, 36 lub 48, 4 placówki na gracza i podbicia po obu stronach; to też domyślne ustawienie silnika. **„Zasady” w tabelach poniżej to zasady do v0.7**: 6 placówek na gracza i podbicia tylko przy Ziemi; skrypty same je ustawiają (`rules07.ts`). Zmianę na v0.8 uzasadniają sekcje [o szybszym podbijaniu](#4-placówki-na-gracza-i-dwa-razy-szybsze-podbijanie) i [krótszej grze](#krótsza-gra). Wszystkie badania poza [lotami bez limitu prędkości](#loty-bez-limitu-prędkości) zmierzono z limitem prędkości 2, który obowiązywał do v0.6; ich skrypty same go ustawiają.
 
 ## Ustawienia
 
@@ -188,7 +188,7 @@ Loty są takie same przy każdej liczbie graczy, ale czekanie już nie: im więc
 
 ### 4 placówki na gracza i dwa razy szybsze podbijanie
 
-Podbicie obejmuje 2 sektory przy Ziemi i 2 po przeciwnej stronie, więc każda placówka drożeje co 3 rundy zamiast co 6. `npm run raises` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/raises.md)). W komórkach: zasady (6 na gracza) / 4 na gracza / 4 na gracza i szybsze podbijanie.
+Ta konfiguracja weszła do zasad w v0.8. Podbicie obejmuje 2 sektory przy Ziemi i 2 po przeciwnej stronie, więc każda placówka drożeje co 3 rundy zamiast co 6. `npm run raises` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/raises.md)). W komórkach: zasady (6 na gracza) / 4 na gracza / 4 na gracza i szybsze podbijanie.
 
 | Gracze | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ Placówki stojące na planszy po 36 rundach, według tego, ile już czekają:
 
 ### Krótsza gra
 
-Czy gra w tej konfiguracji może być krótsza niż 36 rund? `npm run lengths` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/lengths.md)).
+Czy gra w tej konfiguracji może być krótsza niż 36 rund? Może: w v0.8 ma 30 rund. `npm run lengths` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/lengths.md)).
 
 ![Histogramy czasu czekania po 18, 24, 30 i 36 rundach dla 2–5 graczy, 4 placówki na gracza i szybsze podbijanie](results/lengths.svg)
 

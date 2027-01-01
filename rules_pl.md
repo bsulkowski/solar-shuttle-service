@@ -26,7 +26,7 @@ Gra jest dla 2–5 graczy. Całą partię, z opisem ciekawszych sytuacji, pokazu
 1. Ziemię i Marsa stawia się na godzinie 1. Licznik okrążeń – kość k12 – stawia się na 1 na obrazku Ziemi przy polu stacji.
 2. Każdy gracz stawia swój prom na polu stacji Ziemi, bierze kartę licencji i kładzie na niej trzy k6 ustawione na 6 – pełne zbiorniki, 18 jednostek paliwa.
 3. Żeton Mistrza Sfer dostaje gracz, który jako pierwszy prawidłowo wskaże, w którym kierunku jest północ. Rozstrzyga kompas; jeśli nikt nie wskaże dokładnie, wygrywa ten, kto był najbliżej.
-4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy losuje od razu wszystkie swoje 6: dwie białe (stawka 10), dwie żółte (13) i dwie pomarańczowe (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
+4. Gracze po kolei losują placówki w pasie planetoid – zaczyna Mistrz Sfer, potem kolejni gracze w lewo; każdy losuje od razu wszystkie swoje 4: dwie białe (stawka 10), jedną żółtą (13) i jedną pomarańczową (16). Pole losuje się kośćmi k12 i k8, jak opisuje [plansza](https://github.com/bsulkowski/hayabusa/blob/main/docs/board_pl.md#losowe-rozmieszczenie-obiektów): k12 to sektor, k8 to pole w sektorze; przy 4 w sektorze nieparzystym rzuca się jeszcze raz obiema kośćmi. Jeśli wypadnie pole, na którym już jest placówka, też rzuca się jeszcze raz.
 5. Każdy gracz zaczyna bez kredytów. Kredytów na nic się nie wydaje – służą tylko do śledzenia zarobków. Żetony można w każdej chwili wymieniać w banku na inne nominały o tej samej sumie.
 
 ## Przebieg rundy
@@ -36,7 +36,7 @@ Runda odpowiada ok. 87 dniom. Każda runda, także pierwsza, zaczyna się od tur
 1. **Tura neutralna.** Gracz z żetonem Mistrza Sfer:
    - przesuwa Ziemię i Marsa po orbitach (Ziemia o 2 pola, Mars o 1 pole) – Mars nie pełni w grze żadnej funkcji, pokazuje tylko, jak porusza się jego pierścień,
    - gdy Ziemia wróci na godzinę 1, przekręca licznik okrążeń o 1,
-   - podbija stawki placówek w dwóch sektorach najbliższych Ziemi o jeden poziom: gdy Ziemia stoi (już po przesunięciu) na godzinie h, są to sektory h i h+1 (Ziemia na godzinie 1 → sektory 1 i 2),
+   - podbija o jeden poziom stawki placówek w dwóch sektorach najbliższych Ziemi i w dwóch sektorach po przeciwnej stronie Słońca: gdy Ziemia stoi (już po przesunięciu) na godzinie h, są to sektory h i h+1 oraz h+6 i h+7 (Ziemia na godzinie 1 → sektory 1 i 2 oraz 7 i 8; w pierwszej rundzie: 11 i 12 oraz 5 i 6),
    - przekazuje żeton graczowi po lewej.
 2. **Tury graczy.** Zaczyna gracz, który właśnie dostał żeton, potem kolejni gracze w lewo. Mistrz Sfer, który wykonał turę neutralną, gra ostatni. W następnej rundzie turę neutralną wykonuje nowy posiadacz żetonu.
 
@@ -90,7 +90,7 @@ Limitu prędkości nie ma, ale plansza jest mała: w praktyce szybciej niż 3 le
 
 ## Stawki
 
-Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Stawki do 64, w kolejności podbijania, są też na karcie licencji.
+Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](https://github.com/bsulkowski/human-scale-numbers)). Te same stawki, w kolejności podbijania, są też na karcie licencji.
 
 | Pionek | bez pierścienia | czerwony pierścień | fioletowy pierścień | oba pierścienie |
 |--------|-----------------|--------------------|---------------------|-----------------|
@@ -98,19 +98,19 @@ Stawka placówki zależy od koloru pionka i pierścienia (stawki według [HSN](h
 | żółty | 13 | 25 | 50 | 100 |
 | pomarańczowy | 16 | 32 | 64 | 125 |
 
-Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → oba naraz). W grze na 36 rund stawka nie przekracza 64; ostatnia kolumna jest na wszelki wypadek, na dłuższe gry. Ponad 125 stawki rosną dalej według HSN (160, 200…), ale może się to zdarzyć tylko w grze na 60 rund i w praktyce się nie zdarza.
+Podbicie stawki o jeden poziom: biały → żółty → pomarańczowy → biały z pierścieniem o stopień wyższym (bez pierścienia → czerwony → fioletowy → oba naraz). Każda placówka jest podbijana co 3 rundy. Ponad 125 stawki rosną dalej według HSN (160, 200…), ale w praktyce prawie się to nie zdarza, bo ktoś wcześniej obsłuży taką placówkę.
 
 Jeśli zabraknie pierścieni albo pionków jakiegoś koloru, brakujący zastępuje się dowolnym znacznikiem, np. żetonem kredytów.
 
 ## Koniec gry
 
-Gra trwa 36 rund – 6 okrążeń Ziemi. Przed grą można się umówić na dłuższą. Szacowany czas gry, bez przygotowania:
+Gra trwa 30 rund – 5 okrążeń Ziemi. Przed grą można się umówić na dłuższą. Szacowany czas gry, bez przygotowania:
 
 | Gra | Rundy | Okrążenia Ziemi | Licznik w ostatniej rundzie | 2 graczy | 3 graczy | 4 graczy | 5 graczy |
 |-----|-------|-----------------|-----------------------------|----------|----------|----------|----------|
-| zwykła | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
-| długa | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
-| bardzo długa | 60 | 10 | 11 | 2 h | 2¾ h | 3½ h | 4¼ h |
+| zwykła | 30 | 5 | 6 | 1 h | 1½ h | 1¾ h | 2¼ h |
+| długa | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
+| bardzo długa | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
 
 Gdy licznik okrążeń pokaże liczbę z tabeli – o 1 większą niż liczba okrążeń – ta runda jest ostatnia.
 

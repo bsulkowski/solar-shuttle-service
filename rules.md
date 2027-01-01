@@ -26,7 +26,7 @@ The game is for 2–5 players. A whole game, with the more interesting situation
 1. Place the Earth and Mars at 1 o'clock. Place the orbit counter – a d12 – showing 1 on the picture of the Earth by the station space.
 2. Each player places their shuttle on the Earth's station space, takes a licence card and puts three d6 set to 6 on it – full tanks, 18 units of fuel.
 3. The Master of the Spheres token goes to the player who is first to point correctly in the direction of north. A compass decides; if nobody points exactly, the closest one wins.
-4. The players take turns drawing outposts in the asteroid belt – the Master of the Spheres starts, then the other players to the left; each draws all their 6 at once: two white (fare 10), two yellow (13) and two orange (16). The hex is drawn with the d12 and d8, as described by the [board](https://github.com/bsulkowski/hayabusa/blob/main/docs/board.md#random-placement-of-objects): the d12 is the sector, the d8 the hex within the sector; a 4 in an odd sector means rolling both dice again. If the result is a hex that already has an outpost, roll again as well.
+4. The players take turns drawing outposts in the asteroid belt – the Master of the Spheres starts, then the other players to the left; each draws all their 4 at once: two white (fare 10), one yellow (13) and one orange (16). The hex is drawn with the d12 and d8, as described by the [board](https://github.com/bsulkowski/hayabusa/blob/main/docs/board.md#random-placement-of-objects): the d12 is the sector, the d8 the hex within the sector; a 4 in an odd sector means rolling both dice again. If the result is a hex that already has an outpost, roll again as well.
 5. Each player starts with no credits. Credits are not spent on anything – they only track earnings. Tokens may be exchanged at the bank at any time for other denominations of the same total.
 
 ## Round sequence
@@ -36,7 +36,7 @@ A round corresponds to about 87 days. Every round, the first one included, start
 1. **Neutral turn.** The player with the Master of the Spheres token:
    - moves the Earth and Mars along their orbits (the Earth 2 hexes, Mars 1 hex) – Mars has no function in the game, it only shows how its ring moves,
    - when the Earth returns to 1 o'clock, turns the orbit counter up by 1,
-   - raises the fares of the outposts in the two sectors nearest the Earth by one level: when the Earth is (after its move) at h o'clock, these are sectors h and h+1 (the Earth at 1 o'clock → sectors 1 and 2),
+   - raises by one level the fares of the outposts in the two sectors nearest the Earth and in the two sectors on the opposite side of the Sun: when the Earth is (after its move) at h o'clock, these are sectors h and h+1, and h+6 and h+7 (the Earth at 1 o'clock → sectors 1 and 2, and 7 and 8; in the first round: 11 and 12, and 5 and 6),
    - passes the token to the player on the left.
 2. **Players' turns.** The player who has just received the token starts, then the other players to the left. The Master of the Spheres who carried out the neutral turn plays last. In the next round, the new holder of the token carries out the neutral turn.
 
@@ -90,7 +90,7 @@ There is no speed limit, but the board is small: in practice, flying faster than
 
 ## Fares
 
-An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The fares up to 64, in the order of raising, are on the licence card too.
+An outpost's fare depends on the colour of its piece and its ring (fares according to [HSN](https://github.com/bsulkowski/human-scale-numbers)). The same fares, in the order of raising, are on the licence card too.
 
 | Piece | no ring | red ring | purple ring | both rings |
 |-------|---------|----------|-------------|------------|
@@ -98,19 +98,19 @@ An outpost's fare depends on the colour of its piece and its ring (fares accordi
 | yellow | 13 | 25 | 50 | 100 |
 | orange | 16 | 32 | 64 | 125 |
 
-Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple → both at once). In a game of 36 rounds no fare goes above 64; the last column is there just in case, for the longer games. Above 125 the fares go on rising by HSN (160, 200…), but this is possible only in a game of 60 rounds and does not happen in practice.
+Raising a fare by one level: white → yellow → orange → white with the next ring up (no ring → red → purple → both at once). Every outpost is raised once per 3 rounds. Above 125 the fares go on rising by HSN (160, 200…), but in practice this hardly ever happens, as somebody services such an outpost earlier.
 
 If the rings or the pieces of some colour run out, use any other marker in place of the missing one, e.g. a credit token.
 
 ## End of the game
 
-The game lasts 36 rounds – 6 orbits of the Earth. Before the game you can agree on a longer one. Estimated playing time, without setup:
+The game lasts 30 rounds – 5 orbits of the Earth. Before the game you can agree on a longer one. Estimated playing time, without setup:
 
 | Game | Rounds | Earth orbits | Counter in the last round | 2 players | 3 players | 4 players | 5 players |
 |------|--------|--------------|---------------------------|-----------|-----------|-----------|-----------|
-| normal | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
-| long | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
-| very long | 60 | 10 | 11 | 2 h | 2¾ h | 3½ h | 4¼ h |
+| normal | 30 | 5 | 6 | 1 h | 1½ h | 1¾ h | 2¼ h |
+| long | 36 | 6 | 7 | 1¼ h | 1¾ h | 2 h | 2½ h |
+| very long | 48 | 8 | 9 | 1½ h | 2¼ h | 2¾ h | 3½ h |
 
 When the orbit counter shows the number in the table – one more than the number of orbits – that round is the last.
 

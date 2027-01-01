@@ -64,25 +64,26 @@ The current version of the rules is a draft for the first playtests: without ran
 ### Outposts and earnings
 
 - Players earn Solar Credits for servicing outposts in the asteroid belt. The ship's cargo is not tracked.
-- At the start of the game, outposts to visit are drawn (6 × the number of players) and marked with pieces on the board. After an outpost has been serviced, another one is drawn, so that the number of outposts stays constant throughout the game.
+- At the start of the game, outposts to visit are drawn (4 × the number of players) and marked with pieces on the board. After an outpost has been serviced, another one is drawn, so that the number of outposts stays constant throughout the game.
 - Each outpost has a fare, paid to the player who visits it.
 - When docking at an outpost, first the random event, only then the outpost service: the event may affect the amount of the payment, and in an extreme case the service does not happen (a change of location, a queue at the airlock, etc.).
 - A new outpost drawn onto a hex that already has an outpost: the roll is repeated.
 - The game does not track when the ship returns from the outpost to the Earth – with limited fuel it is known that sooner or later it will.
-- Assumption: emergency refuelling and circling around a nearby area of the belt are meant to be hardly worthwhile. Such exploitation quickly exhausts the high fares, and those grow everywhere else. There are plenty of outposts, but few of them are "plums" with a high fare.
+- Assumption: emergency refuelling and circling around a nearby area of the belt are meant to be hardly worthwhile. Such exploitation quickly exhausts the high fares, and those grow everywhere else. Few of the outposts are "plums" with a high fare.
+- Why 4 per player and not 6: in the playtests most of the time went into very short flights to neighbouring outposts. With sparser outposts and faster raises the mean flight in the belt grows from 2 to 3 hexes, and fares of 32 and more make up every third service instead of every seventeenth ([engine](engine/bench/README.md#fewer-outposts-on-the-board), simulations for 4 players).
 
 ### Fares
 
 - Fares follow [HSN](https://github.com/bsulkowski/human-scale-numbers), from 10 upwards (12.5 rounded to 13).
-- Outposts at the start of the game: one third each with fares 10, 13 and 16.
+- Outposts at the start of the game: half with fare 10, a quarter each with fares 13 and 16.
 - Outposts drawn during the game get the lowest fare, 10.
-- Fare growth: every round the outposts in the 2 sectors nearest the Earth go up 1 HSN level (the Earth at 1 o'clock → sectors 1 and 2).
+- Fare growth: every round the outposts in the 2 sectors nearest the Earth and in the 2 sectors on the opposite side go up 1 HSN level (the Earth at 1 o'clock → sectors 1, 2, 7 and 8).
 - Over a longer time this gives:
-  - every 6 rounds – all outposts up 1 level (apart from those that appeared in the meantime),
-  - every ~4 years of game time (18 rounds) – fares double.
+  - every 3 rounds – all outposts up 1 level (apart from those that appeared in the meantime),
+  - every ~2 years of game time (9 rounds) – fares double.
 - Purpose: a single forgotten outpost at the "end" of the asteroid belt eventually becomes relatively tempting to visit.
 - Lore of the fare raises and how to explain it in the rulebook: [world.md](world.md#fare-raises).
-- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook as a 3 × 4 table, on the licence card – only up to 64, as higher ones do not happen in practice – as coloured circles with rings, linked by arrows in the order of raising. The table:
+- Fares exactly by HSN – the ring multiplier (×2, ×4, ×8) is only an approximation. They are marked by the colour of the piece and the ring; in the rulebook as a 3 × 4 table, on the licence card as coloured circles with rings, linked by arrows in the order of raising. The table:
 
 | Piece | no ring | red ring | purple ring | both rings |
 |-------|---------|----------|-------------|------------|
@@ -90,18 +91,18 @@ The current version of the rules is a draft for the first playtests: without ran
 | yellow | 13 | 25 | 50 | 100 |
 | orange | 16 | 32 | 64 | 125 |
 
-- In 36 rounds each outpost goes up at most 6 times, so the highest possible fare is 64 (orange with a purple ring) – exactly as much as one ring can show. The longer games reach higher in theory (100 in 48 rounds, 160 in 60), but outposts waiting that long hardly ever happen; just in case, they are marked with both rings at once, without new components.
-- Number of components: 25 pieces of each colour, 20 red and 10 purple rings (numbers by HSN). In the engine's simulations with 5 players (30 outposts, 36 and 60 rounds), players who plan their routes had at most 23 pieces of one colour, 18 red and 4 purple rings on the board at once; the rest is a reserve for beginners. Only random play, where hardly anyone services outposts, would need 30 rings of each colour; for such a case a substitute marker is enough.
-- The pace of the raises stays: 2 sectors per round under the Earth. Faster raises change little in how long the outposts wait ([engine](engine/bench/README.md#waiting-in-longer-games)), and the rule with the Earth is clear to the players.
+- In 30 rounds an outpost can be raised at most 10 times, so in theory a fare reaches 160. In the engine's simulations the highest fare on the board is usually 50–80. 100 and 125 are rare, and 160 came up once, in a game of 48 rounds. So the card and the table end at 125. Fares of 80–125 are marked with both rings at once, without new components.
+- Number of components: 25 pieces of each colour, 20 red and 10 purple rings (numbers by HSN). In the engine's simulations (2–5 players, 30 and 48 rounds) players who plan their routes had at most 14 pieces of one colour, 15 red and 7 purple rings on the board at once; the rest is a reserve for beginners. If even that runs out, a substitute marker is enough.
+- The pace of the raises: 2 sectors by the Earth and 2 on the opposite side, twice as fast as up to version 0.7. The rule still rests on the Earth's position alone, so it is clear to the players, and far outposts become worth a flight sooner.
 
 ### Game length
 
-- 36 rounds – 6 orbits of the Earth, for every number of players; a longer game to choose from: 48 or 60 rounds, with the estimated playing time given. Any balance adjustments after playtests.
-- Why 36: the players should have time to see how the economic pressure works on the whole system. According to the [engine](engine/bench/README.md#waiting-in-longer-games) the tail of waiting outposts settles after about 30 rounds; a shorter game does not show the effect in full.
-- The outposts that wait the longest, about 25–30 rounds, wait 6–7 years of game time – in line with the corporate approach: they will be serviced in the end.
+- 30 rounds – 5 orbits of the Earth, for every number of players; a longer game to choose from: 36 or 48 rounds, with the estimated playing time given. Any balance adjustments after playtests.
+- Why 30: the players should have time to see how the economic pressure works on the whole system, and to return to the Earth for fuel at least once. According to the [engine](engine/bench/README.md#a-shorter-game), with the faster raises the waiting of the outposts settles after about 24 rounds already, but in a game of 24 rounds every fifth to every fourth captain never returns. In 30 rounds nearly everyone does.
+- Up to version 0.7 the game lasted 36 rounds, with 6 outposts per player and raises only by the Earth. The games dragged on.
 - Rejected: the number of rounds inversely proportional to the number of players (60, 42, 30, 24 rounds for 2–5 players) – it evened out the pool of credits, but with 5 players the game was too short for this effect.
-- Estimates: one trip from the Earth to the belt and back is about 15–25 rounds, so in 36 rounds each player returns to the Earth once or twice. Playing time: about 45 s per player turn and 30 s per neutral turn, so a round takes about 2 min with 2 players, 3.5 min with 4 and over 4 min with 5 (to be checked in playtests).
-- Orbit counter: a d12 placed on the picture of the Earth (a d6 is not enough, as in the last round the counter shows 7, 9 or 11); the Master of the Spheres turns it when the Earth returns to 1 o'clock.
+- Estimates: one trip from the Earth to the belt and back is about 15–25 rounds, so in 30 rounds each player usually returns to the Earth once, and in 48 twice. Playing time: about 45 s per player turn and 30 s per neutral turn, so a round takes about 2 min with 2 players, 3.5 min with 4 and over 4 min with 5 (to be checked in playtests).
+- Orbit counter: a d12 placed on the picture of the Earth (a d6 is not enough, as in the last round the counter may show 7 or 9); the Master of the Spheres turns it when the Earth returns to 1 o'clock.
 
 ### Tracking
 

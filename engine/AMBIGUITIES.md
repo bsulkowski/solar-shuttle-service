@@ -15,7 +15,7 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 ### P1. Order of the setup draws
 
 - **Where:** Setup, point 4 ("The players take turns drawing outposts … each draws 6").
-- **Readings:** (a) each player draws all six in turn; (b) one outpost at a time, around the table, until everyone has six.
+- **Readings:** (a) each player draws all four in turn; (b) one outpost at a time, around the table, until everyone has four.
 - **Adopted:** (a).
 - **Why:** it reads more naturally, and the order changes nothing for the players: the hexes are random either way.
 - **Code:** `state.ts` `createGame`.
@@ -23,9 +23,9 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 ### P2. The neutral turn of the first round — *outcome*
 
 - **Where:** Setup, point 1; Round sequence, point 1.
-- **Readings:** (a) the first round starts with a neutral turn like every other, so in the players' first turns the Earth is already at 11 o'clock and sectors 11 and 12 are raised; (b) the first round has no neutral turn, the Earth stays at 1 o'clock.
+- **Readings:** (a) the first round starts with a neutral turn like every other, so in the players' first turns the Earth is already at 11 o'clock and sectors 11, 12, 5 and 6 are raised; (b) the first round has no neutral turn, the Earth stays at 1 o'clock.
 - **Adopted:** (a). The fare raise uses the Earth's hour after its move.
-- **Why:** the rules list no exception. Reading (a) also gives exactly 6 rounds per orbit: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18 and so on, so the counter shows 7 in round 36, the last. With (b) that would be round 37.
+- **Why:** the rules list no exception. Reading (a) also gives exactly 6 rounds per orbit: the Earth returns to 1 o'clock in the neutral turns of rounds 6, 12, 18 and so on, so the counter shows 6 in round 30, the last. With (b) that would be round 31.
 - **Code:** `engine.ts` `neutralTurn`.
 
 ### P14. The first Master of the Spheres
@@ -108,7 +108,7 @@ The engine implements the rules as they stand. Where they are ambiguous, it adop
 
 - **Where:** Fares (above 125 by HSN).
 - **Adopted:** the fare stays at 1000.
-- **Why:** it cannot happen. Each sector is raised once per Earth orbit, so 6 times in a game of 36 rounds (up to 64) and at most 10 times in the longest one (60 rounds, up to 160).
+- **Why:** it cannot happen. Each sector is raised twice per Earth orbit, so 10 times in a game of 30 rounds (up to 160) and 16 times in the longest one (48 rounds, up to 640).
 - **Code:** `fares.ts` `raise`, `engine.ts` `neutralTurn`.
 
 ## The engine's interface
