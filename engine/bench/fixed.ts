@@ -9,7 +9,8 @@
 //
 // With --raises: 4 outposts per player with fares raised twice as often, in the
 // sectors by the Earth and in the opposite ones too, against 4 with the raises
-// of the rules and the 6 of the rules; results/raises.*.
+// of the rules and the 6 of the rules; results/raises.*, with a histogram of the
+// standing outposts, drawn again from the JSON by: npm run raises -- charts
 //
 // Outposts standing at the end have waited for an unknown time, so the
 // distribution of the time until the service is estimated by the method of
@@ -17,7 +18,7 @@
 // results/fixed.md and .json.
 
 import { spawn } from 'node:child_process';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { availableParallelism } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -110,13 +111,68 @@ function survival(games: Game[]): number[] {
   return s;
 }
 
-if (process.argv[2] === 'part') {
+/**
+ * The histogram of the standing outposts, in the manner of waiting.ts: a row per
+ * number of players, a column per setting, the bars on one scale.
+ */
+function chart(games: number, rows: { players: number; outposts: number; fast: boolean; bars: number[] }[]) {
+  const COLUMNS = [
+    { title: '6 per player (the rules)', k: 6, fast: false },
+    { title: '4 per player', k: 4, fast: false },
+    { title: '4 per player, raises x2', k: 4, fast: true },
+  ];
+  const PLAYERS = [2, 3, 4, 5];
+  const [W, UNIT, GX, GY, L, T] = [215, 20, 22, 44, 104, 92];
+  const bars = (p: number, c: (typeof COLUMNS)[number]) => rows.find((w) => w.players === p && w.outposts === c.k * p && w.fast === c.fast)!.bars;
+  const width = L + COLUMNS.length * (W + GX);
+  const tops = PLAYERS.map((p) => Math.ceil(Math.max(...COLUMNS.flatMap((c) => bars(p, c)))));
+  const height = T + tops.reduce((sum, n) => sum + n * UNIT + GY, 0) + 18;
+  const step = W / 13;
+  const s: string[] = [];
+  const text = (x: number, y: number, t: string, extra = '') => s.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" ${extra}>${t}</text>`);
+  text(16, 26, 'How long the outposts standing after 36 rounds have waited', 'font-size="17" font-weight="600" fill="#0b0b0b"');
+  text(16, 46, `Number of standing outposts, mean per game (${games} games). Each bar covers 3 rounds of waiting, from its left edge (0–2, 3–5, …).`);
+  text(16, 62, 'Dashed line: the longest wait possible, an outpost standing since setup. Smart and aware Navigator at every seat.');
+  COLUMNS.forEach((c, i) => text(L + i * (W + GX), T - 8, c.title, 'font-weight="600" fill="#0b0b0b"'));
+  let y0 = T - GY;
+  PLAYERS.forEach((p, row) => {
+    const H = tops[row] * UNIT;
+    y0 += GY + H;
+    text(16, y0 - H / 2, `${p} players`, 'font-weight="600" fill="#0b0b0b"');
+    text(16, y0 - H / 2 + 15, `${6 * p} / ${4 * p} / ${4 * p}`);
+    text(16, y0 - H / 2 + 30, 'outposts');
+    COLUMNS.forEach((c, i) => {
+      const x0 = L + i * (W + GX);
+      for (let g = 1; g <= tops[row]; g++) {
+        const y = y0 - g * UNIT;
+        s.push(`<line x1="${x0}" x2="${x0 + W}" y1="${y}" y2="${y}" stroke="#e1e0d9"/>`);
+        if (i === 0) text(x0 - 5, y + 4, String(g), 'text-anchor="end"');
+      }
+      bars(p, c).forEach((v, b) => {
+        if (v > 0) s.push(`<rect x="${(x0 + b * step + 1).toFixed(1)}" y="${(y0 - v * UNIT).toFixed(1)}" width="${(step - 2).toFixed(1)}" height="${(v * UNIT).toFixed(1)}" fill="#2a78d6"><title>${b * 3}–${b * 3 + 2} rounds: ${v.toFixed(2)} outposts per game (${((100 * v) / (c.k * p)).toFixed(0)}%)</title></rect>`);
+      });
+      const cap = x0 + (37 / 3) * step;
+      s.push(`<line x1="${cap.toFixed(1)}" x2="${cap.toFixed(1)}" y1="${y0 - H}" y2="${y0}" stroke="#898781" stroke-dasharray="3 3"/>`);
+      s.push(`<line x1="${x0}" x2="${x0 + W}" y1="${y0}" y2="${y0}" stroke="#898781"/>`);
+      for (let t = 0; t < 39; t += 12) text(x0 + (t / 3) * step, y0 + 15, String(t), 'text-anchor="middle"');
+    });
+  });
+  writeFileSync(
+    join(out, 'raises.svg'),
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" font-family="system-ui, sans-serif" font-size="12" fill="#52514e">\n<rect width="100%" height="100%" fill="#fcfcfb"/>\n${s.join('\n')}\n</svg>\n`,
+  );
+}
+
+if (process.argv.includes('charts')) {
+  const { games, rows } = JSON.parse(readFileSync(join(out, 'raises.json'), 'utf8'));
+  chart(games, rows);
+} else if (process.argv[2] === 'part') {
   const [players, outposts, fast, from, to] = process.argv.slice(3).map(Number);
   const games: Game[] = [];
   for (let seed = from; seed < to; seed++) games.push(game(players, outposts, fast === 1, seed));
   process.stdout.write(JSON.stringify(games));
 } else {
-  const count = Number(process.argv.slice(2).find((a) => a !== '--raises') ?? (RAISES ? 24 : 32));
+  const count = Number(process.argv.slice(2).find((a) => /^\d+$/.test(a)) ?? (RAISES ? 24 : 32));
   const tasks = SETTINGS.flatMap((s, i) => Array.from({ length: Math.ceil(count / CHUNK) }, (_, c) => ({ ...s, i, from: c * CHUNK, to: Math.min(count, (c + 1) * CHUNK) })));
   tasks.sort((a, b) => b.players * b.outposts - a.players * a.outposts);
   const results: Game[][] = SETTINGS.map(() => []);
@@ -153,6 +209,8 @@ if (process.argv[2] === 'part') {
       atLeast: wait.map((x) => r(100 * x)),
       /** % of the outposts standing at the end, by rounds waited. */
       standing: BINS.map((b, k) => pct(standing.map((w) => w >= b && w < (BINS[k + 1] ?? 99)))),
+      /** Outposts standing at the end, mean per game, by rounds waited: 0–2, 3–5, … */
+      bars: Array.from({ length: 13 }, (_, b) => r(standing.filter((w) => Math.floor(w / 3) === b).length / games.length, 3)),
       oldest: r(mean(games.map((g) => Math.max(...g.standing, ...g.served.map(([w]) => w))))),
       fare: r(mean(fares)),
       fares: [[0, 12], [13, 19], [20, 31], [32, 999]].map(([a, b]) => pct(fares.map((f) => f >= a && f <= b))),
@@ -195,5 +253,6 @@ if (process.argv[2] === 'part') {
   mkdirSync(out, { recursive: true });
   writeFileSync(join(out, `${file}.json`), JSON.stringify({ games: count, rows }, null, 1) + '\n');
   writeFileSync(join(out, `${file}.md`), lines.join('\n'));
+  if (RAISES) chart(count, rows);
   console.log(lines.join('\n'));
 }

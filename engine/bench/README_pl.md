@@ -202,6 +202,10 @@ Podbicie obejmuje 2 sektory przy Ziemi i 2 po przeciwnej stronie, więc każda p
 
 Oba efekty się łączą: loty są jeszcze dłuższe niż przy samych 4 placówkach, a drogie placówki stają się częste. Najwyższa stawka w partiach to 125, czyli ostatnia oznaczana pierścieniami.
 
+Placówki stojące na planszy po 36 rundach, według tego, ile już czekają:
+
+![Histogramy czasu czekania po 36 rundach dla 2–5 graczy: zasady, 4 placówki na gracza, 4 na gracza z szybszym podbijaniem](results/raises.svg)
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

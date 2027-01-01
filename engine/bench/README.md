@@ -202,6 +202,10 @@ A raise covers 2 sectors by the Earth and 2 on the opposite side, so every outpo
 
 The two effects add up: the flights are longer still than with 4 outposts alone, and dear outposts become common. The highest fare in the games is 125, the last one marked with rings.
 
+The outposts standing on the board after 36 rounds, by how long they have waited:
+
+![Histograms of the waiting time after 36 rounds for 2–5 players: the rules, 4 outposts per player, 4 per player with faster raises](results/raises.svg)
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.
