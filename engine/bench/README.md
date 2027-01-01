@@ -186,6 +186,22 @@ As the length of flights depends on the number of outposts on the whole board, w
 
 The flights are the same for every number of players, but the waiting is not: the more players, the sooner outposts are gone and the less often they get to be dear.
 
+### 4 outposts per player and raises twice as often
+
+A raise covers 2 sectors by the Earth and 2 on the opposite side, so every outpost is raised every 3 rounds instead of every 6. `npm run raises` (24 games per setting, about 4 minutes; [full tables](results/raises.md)). In the cells: the rules (6 per player) / 4 per player / 4 per player and faster raises.
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Half of the outposts serviced within, rounds | 16 / 11 / 12 | 14 / 10 / 12 | 13 / 9 / 11 | 13 / 8 / 10 |
+| Outposts waiting 18+ rounds, % | 43 / 26 / 28 | 39 / 21 / 25 | 31 / 17 / 22 | 31 / 17 / 19 |
+| Mean distance of a flight, hexes | 2.7 / 3.1 / 3.5 | 2.4 / 2.7 / 3.1 | 2.0 / 2.5 / 3.1 | 1.9 / 2.2 / 2.7 |
+| Flights of 1 hex, % of the time of all flights | 21 / 18 / 15 | 28 / 23 / 18 | 40 / 26 / 20 | 43 / 33 / 27 |
+| Flights to the nearest outpost, % | 69 / 67 / 62 | 71 / 68 / 62 | 76 / 69 / 59 | 78 / 72 / 65 |
+| Services for 32 credits or more, % | 12 / 4 / 39 | 9 / 2 / 35 | 6 / 2 / 34 | 5 / 2 / 32 |
+| Credits per player | 234 / 189 / 298 | 246 / 199 / 303 | 268 / 209 / 305 | 276 / 220 / 311 |
+
+The two effects add up: the flights are longer still than with 4 outposts alone, and dear outposts become common. The highest fare in the games is 125, the last one marked with rings.
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.

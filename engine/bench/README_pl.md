@@ -186,6 +186,22 @@ Skoro o długości lotów decyduje liczba placówek na całej planszy, to może 
 
 Loty są takie same przy każdej liczbie graczy, ale czekanie już nie: im więcej graczy, tym szybciej placówki znikają i tym rzadziej zdążą podrożeć.
 
+### 4 placówki na gracza i dwa razy szybsze podbijanie
+
+Podbicie obejmuje 2 sektory przy Ziemi i 2 po przeciwnej stronie, więc każda placówka drożeje co 3 rundy zamiast co 6. `npm run raises` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/raises.md)). W komórkach: zasady (6 na gracza) / 4 na gracza / 4 na gracza i szybsze podbijanie.
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Połowa placówek obsłużona w ciągu, rundy | 16 / 11 / 12 | 14 / 10 / 12 | 13 / 9 / 11 | 13 / 8 / 10 |
+| Placówki czekające 18+ rund, % | 43 / 26 / 28 | 39 / 21 / 25 | 31 / 17 / 22 | 31 / 17 / 19 |
+| Średnia odległość przelotu, pola | 2,7 / 3,1 / 3,5 | 2,4 / 2,7 / 3,1 | 2,0 / 2,5 / 3,1 | 1,9 / 2,2 / 2,7 |
+| Przeloty o 1 pole, % czasu wszystkich przelotów | 21 / 18 / 15 | 28 / 23 / 18 | 40 / 26 / 20 | 43 / 33 / 27 |
+| Loty do najbliższej placówki, % | 69 / 67 / 62 | 71 / 68 / 62 | 76 / 69 / 59 | 78 / 72 / 65 |
+| Obsługi za 32 kredyty i więcej, % | 12 / 4 / 39 | 9 / 2 / 35 | 6 / 2 / 34 | 5 / 2 / 32 |
+| Kredyty na gracza | 234 / 189 / 298 | 246 / 199 / 303 | 268 / 209 / 305 | 276 / 220 / 311 |
+
+Oba efekty się łączą: loty są jeszcze dłuższe niż przy samych 4 placówkach, a drogie placówki stają się częste. Najwyższa stawka w partiach to 125, czyli ostatnia oznaczana pierścieniami.
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

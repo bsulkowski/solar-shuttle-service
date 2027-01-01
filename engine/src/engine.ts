@@ -42,15 +42,17 @@ export function neutralTurn(state: GameState, emit: Emit): void {
  * Sectors whose fares are raised in the neutral turn of a round, the current
  * one or a later one: h and h+1 with the Earth at h o'clock after its move
  * (#P2); or, in the variant, k sectors under a marker that moves k sectors per
- * round (with k = 2 the marker covers the same sectors as the Earth).
+ * round (with k = 2 the marker covers the same sectors as the Earth), or k
+ * sectors by the Earth and k opposite to them.
  */
 export function raisedSectors(state: Readonly<GameState>, round: number): number[] {
   const k = state.variant.raiseSectors;
   const first =
-    state.variant.raiseBy === 'earth'
-      ? hourOf(alongRing(state.earth, 2 * (round - state.round)))
-      : ((((12 - k * round) % 12) + 12) % 12) + 1;
-  return Array.from({ length: k }, (_, i) => ((first - 1 + i) % 12) + 1);
+    state.variant.raiseBy === 'marker'
+      ? ((((12 - k * round) % 12) + 12) % 12) + 1
+      : hourOf(alongRing(state.earth, 2 * (round - state.round)));
+  const sectors = Array.from({ length: k }, (_, i) => ((first - 1 + i) % 12) + 1);
+  return state.variant.raiseBy === 'both-sides' ? [...sectors, ...sectors.map((s) => ((s + 5) % 12) + 1)] : sectors;
 }
 
 /** One player's turn; yields the decisions with more than one option. */

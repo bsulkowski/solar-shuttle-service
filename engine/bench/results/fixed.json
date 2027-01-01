@@ -4,6 +4,7 @@
   {
    "players": 2,
    "outposts": 12,
+   "fast": false,
    "wait": [
     7.9,
     13.5,
@@ -72,6 +73,23 @@
     41,
     11
    ],
+   "earned": [
+    5,
+    29,
+    46,
+    20
+   ],
+   "highest": 50,
+   "top": 50,
+   "rings": [
+    12,
+    8,
+    2,
+    0,
+    0
+   ],
+   "gap": 47,
+   "nearest": 71,
    "credits": 238,
    "services": 12.4,
    "returns": 1.56,
@@ -83,6 +101,7 @@
   {
    "players": 3,
    "outposts": 12,
+   "fast": false,
    "wait": [
     10.7,
     18,
@@ -151,6 +170,23 @@
     32,
     2
    ],
+   "earned": [
+    8,
+    46,
+    41,
+    5
+   ],
+   "highest": 40,
+   "top": 40,
+   "rings": [
+    12,
+    6,
+    1,
+    0,
+    0
+   ],
+   "gap": 66,
+   "nearest": 68,
    "credits": 198,
    "services": 11.9,
    "returns": 1.61,
@@ -162,6 +198,7 @@
   {
    "players": 4,
    "outposts": 12,
+   "fast": false,
    "wait": [
     13.9,
     22.8,
@@ -230,6 +267,23 @@
     20,
     1
    ],
+   "earned": [
+    11,
+    59,
+    28,
+    2
+   ],
+   "highest": 32,
+   "top": 32,
+   "rings": [
+    12,
+    5,
+    0,
+    0,
+    0
+   ],
+   "gap": 69,
+   "nearest": 64,
    "credits": 180,
    "services": 11.9,
    "returns": 1.55,
@@ -241,6 +295,7 @@
   {
    "players": 5,
    "outposts": 12,
+   "fast": false,
    "wait": [
     20.5,
     25.4,
@@ -309,6 +364,23 @@
     13,
     0
    ],
+   "earned": [
+    17,
+    63,
+    19,
+    0
+   ],
+   "highest": 32,
+   "top": 32,
+   "rings": [
+    12,
+    4,
+    0,
+    0,
+    0
+   ],
+   "gap": 77,
+   "nearest": 64,
    "credits": 167,
    "services": 11.8,
    "returns": 1.6,
@@ -320,6 +392,7 @@
   {
    "players": 3,
    "outposts": 18,
+   "fast": false,
    "wait": [
     8.4,
     13.7,
@@ -388,6 +461,23 @@
     39,
     9
    ],
+   "earned": [
+    5,
+    33,
+    46,
+    16
+   ],
+   "highest": 50,
+   "top": 50,
+   "rings": [
+    18,
+    11,
+    2,
+    0,
+    0
+   ],
+   "gap": 83,
+   "nearest": 72,
    "credits": 246,
    "services": 13.3,
    "returns": 1.43,
@@ -399,6 +489,7 @@
   {
    "players": 4,
    "outposts": 24,
+   "fast": false,
    "wait": [
     10.8,
     14.1,
@@ -467,6 +558,23 @@
     38,
     6
    ],
+   "earned": [
+    7,
+    35,
+    46,
+    12
+   ],
+   "highest": 50,
+   "top": 50,
+   "rings": [
+    24,
+    15,
+    2,
+    0,
+    0
+   ],
+   "gap": 116,
+   "nearest": 76,
    "credits": 267,
    "services": 14.9,
    "returns": 1.57,
@@ -478,6 +586,7 @@
   {
    "players": 5,
    "outposts": 30,
+   "fast": false,
    "wait": [
     12.3,
     15,
@@ -546,6 +655,23 @@
     38,
     5
    ],
+   "earned": [
+    8,
+    36,
+    47,
+    9
+   ],
+   "highest": 40,
+   "top": 40,
+   "rings": [
+    30,
+    14,
+    1,
+    0,
+    0
+   ],
+   "gap": 134,
+   "nearest": 79,
    "credits": 278,
    "services": 15.9,
    "returns": 1.57,

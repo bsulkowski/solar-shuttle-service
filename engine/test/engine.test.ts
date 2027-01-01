@@ -6,7 +6,7 @@ import { describe, it } from 'node:test';
 import { AWARE_NAVIGATOR, SMART_NAVIGATOR, beltLegs, navigator, type NavigatorOptions } from '../src/agents/navigator.ts';
 import { randomAgent } from '../src/agents/random.ts';
 import { drawOutpost, outpostAt } from '../src/core.ts';
-import { drive, playRound, runGame } from '../src/engine.ts';
+import { drive, playRound, raisedSectors, runGame } from '../src/engine.ts';
 import { fare, pieceColour, ringColour } from '../src/fares.ts';
 import { DIRS, ZERO, beltField, beltHex, earthHex, equals, hexKey, hourOf, length, ring, ringHexes, type Hex } from '../src/hex.ts';
 import { FULL_TANK, LONGER_ORBITS, createGame, force, type GameState } from '../src/state.ts';
@@ -311,5 +311,17 @@ describe('whole games', () => {
     const out = runGame(createGame({ players: 2, seed: 5 }), navigator());
     assert.ok(out.credits.every((c) => c > 0));
     assert.ok(out.stats.every((st) => st.services > 0));
+  });
+});
+
+describe('a variant outside the rules: raises on both sides', () => {
+  it('raises every sector twice per orbit: by the Earth and on the opposite side', () => {
+    const state = createGame({ variant: { raiseBy: 'both-sides' } });
+    const rounds = [1, 2, 3, 4, 5, 6].map((n) => raisedSectors(state, n));
+    for (const sectors of rounds) {
+      assert.equal(new Set(sectors).size, 4);
+      assert.deepEqual(sectors.slice(2), sectors.slice(0, 2).map((s) => ((s + 5) % 12) + 1));
+    }
+    for (let s = 1; s <= 12; s++) assert.equal(rounds.flat().filter((x) => x === s).length, 2);
   });
 });

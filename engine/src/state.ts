@@ -41,9 +41,11 @@ export interface Variant {
   /**
    * Raised sectors chosen by the Earth (h, h+1, the rules) or by an
    * independent marker moving raiseSectors sectors per round, so that every
-   * sector is raised once per 12 / raiseSectors rounds.
+   * sector is raised once per 12 / raiseSectors rounds. 'both-sides': by the
+   * Earth and also the same number of sectors on the opposite side of the
+   * board, so that every sector is raised twice per orbit of the Earth.
    */
-  raiseBy: 'earth' | 'marker';
+  raiseBy: 'earth' | 'marker' | 'both-sides';
   /** Orbits of the Earth in the game: ORBITS by default; LONGER_ORBITS are within the rules too. */
   orbits: number;
 }
