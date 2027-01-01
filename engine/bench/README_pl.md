@@ -172,6 +172,20 @@ Badanie dla pytania z testów z ludźmi: większość lotów to krótkie przesko
 
 Loty się wydłużają, ale wybór celu nie staje się bogatszy. O długości lotów decyduje głównie liczba placówek na całej planszy: przy 12 jest to ok. 2,8 pola niezależnie od liczby graczy.
 
+### Stała liczba 12 placówek
+
+Skoro o długości lotów decyduje liczba placówek na całej planszy, to może lepiej ustalić ją na 12 przy każdej liczbie graczy? `npm run fixed` (32 partie na ustawienie, ok. 3 minut; [pełne tabele](results/fixed.md)) mierzy, jak długo placówki wtedy czekają. W komórkach: 12 placówek / 6 na gracza (przy 2 graczach to to samo).
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Połowa placówek obsłużona w ciągu, rundy | 15 | 10 / 14 | 8 / 13 | 6 / 12 |
+| Placówki czekające 18+ rund, % | 41 | 21 / 38 | 9 / 32 | 4 / 29 |
+| Najdłuższe czekanie w partii, średnio, rundy | 32 | 26 / 31 | 23 / 31 | 20 / 30 |
+| Obsługi za 20 kredytów i więcej, % | 52 | 34 / 48 | 21 / 44 | 13 / 43 |
+| Przeloty o 1 pole, % | 45 | 46 / 55 | 46 / 65 | 46 / 71 |
+
+Loty są takie same przy każdej liczbie graczy, ale czekanie już nie: im więcej graczy, tym szybciej placówki znikają i tym rzadziej zdążą podrożeć.
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

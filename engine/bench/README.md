@@ -172,6 +172,20 @@ A study for an observation from playtests: most flights are short hops to neighb
 
 The flights get longer, but the choice of a target does not get richer. What sets their length is mainly the number of outposts on the whole board: with 12 it is about 2.8 hexes, whatever the number of players.
 
+### A fixed number of 12 outposts
+
+As the length of flights depends on the number of outposts on the whole board, why not fix it at 12 for every number of players? `npm run fixed` (32 games per setting, about 3 minutes; [full tables](results/fixed.md)) measures how long outposts wait then. In the cells: 12 outposts / 6 per player (the same for 2 players).
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Half of the outposts serviced within, rounds | 15 | 10 / 14 | 8 / 13 | 6 / 12 |
+| Outposts waiting 18+ rounds, % | 41 | 21 / 38 | 9 / 32 | 4 / 29 |
+| The longest wait in a game, mean, rounds | 32 | 26 / 31 | 23 / 31 | 20 / 30 |
+| Services for 20 credits or more, % | 52 | 34 / 48 | 21 / 44 | 13 / 43 |
+| Flights of 1 hex, % | 45 | 46 / 55 | 46 / 65 | 46 / 71 |
+
+The flights are the same for every number of players, but the waiting is not: the more players, the sooner outposts are gone and the less often they get to be dear.
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.

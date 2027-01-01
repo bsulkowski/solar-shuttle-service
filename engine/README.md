@@ -104,6 +104,7 @@ npm run outposts
 npm run waiting                 # also: -- 40 --agents, -- 40 --lengths
 npm run speed                   # flying with a speed limit of 2 and without; also: -- flights
 npm run density                 # fewer outposts on the board: the length of flights
+npm run fixed                   # a fixed number of 12 outposts: how long they wait
 npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 
