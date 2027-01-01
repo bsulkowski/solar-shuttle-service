@@ -206,6 +206,23 @@ Placówki stojące na planszy po 36 rundach, według tego, ile już czekają:
 
 ![Histogramy czasu czekania po 36 rundach dla 2–5 graczy: zasady, 4 placówki na gracza, 4 na gracza z szybszym podbijaniem](results/raises.svg)
 
+### Krótsza gra
+
+Czy gra w tej konfiguracji może być krótsza niż 36 rund? `npm run lengths` (24 partie na ustawienie, ok. 4 minuty; [pełne tabele](results/lengths.md)).
+
+![Histogramy czasu czekania po 18, 24, 30 i 36 rundach dla 2–5 graczy, 4 placówki na gracza i szybsze podbijanie](results/lengths.svg)
+
+Czekanie ustala się już po ok. 24 rundach: udział placówek czekających 12+ rund prawie się potem nie zmienia. O długości gry decydują więc raczej powroty na Ziemię. W komórkach: gra na 24 / 30 / 36 rund.
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Kapitanowie bez powrotu na Ziemię, % | 19 / 2 / 0 | 25 / 0 / 0 | 23 / 1 / 0 | 22 / 1 / 0 |
+| Kapitanowie z co najmniej 2 powrotami, % | 0 / 6 / 60 | 3 / 1 / 53 | 0 / 3 / 47 | 0 / 5 / 50 |
+| Kredyty na gracza | 186 / 242 / 298 | 194 / 249 / 303 | 196 / 252 / 305 | 205 / 258 / 311 |
+| Obsługi za 32 kredyty i więcej, % | 31 / 38 / 39 | 29 / 33 / 35 | 28 / 31 / 34 | 24 / 28 / 32 |
+
+W 30 rundach prawie każdy kapitan wraca na Ziemię dokładnie raz, a w 24 co czwarty–piąty nie wraca wcale.
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.

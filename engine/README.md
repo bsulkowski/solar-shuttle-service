@@ -106,6 +106,7 @@ npm run speed                   # flying with a speed limit of 2 and without; al
 npm run density                 # fewer outposts on the board: the length of flights
 npm run fixed                   # a fixed number of 12 outposts: how long they wait
 npm run raises                  # 4 outposts per player and faster raises
+npm run lengths                 # a shorter game in that configuration: 24, 30 and 36 rounds
 npm run economics -- 25 plain   # also: smart, duel; then: tables
 ```
 

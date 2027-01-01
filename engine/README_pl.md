@@ -106,6 +106,7 @@ npm run speed                   # loty z limitem prędkości 2 i bez niego; tak�
 npm run density                 # mniej placówek na planszy: długość lotów
 npm run fixed                   # stałe 12 placówek: jak długo czekają
 npm run raises                  # 4 placówki na gracza i szybsze podbijanie stawek
+npm run lengths                 # krótsza gra w tej konfiguracji: 24, 30 i 36 rund
 npm run economics -- 25 plain   # także: smart, duel; potem: tables
 ```
 

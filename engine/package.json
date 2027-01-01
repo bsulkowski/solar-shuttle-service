@@ -30,6 +30,7 @@
     "speed": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/speed.ts",
     "density": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/density.ts",
     "fixed": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/fixed.ts",
-    "raises": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/fixed.ts --raises"
+    "raises": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/fixed.ts --raises",
+    "lengths": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/lengths.ts"
   }
 }

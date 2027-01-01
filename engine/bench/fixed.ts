@@ -29,6 +29,7 @@ import { drawOutpost } from '../src/core.ts';
 import { runGame } from '../src/engine.ts';
 import { hexKey, length, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
+import { histogram } from './histogram.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 const CHUNK = 4;
@@ -111,56 +112,18 @@ function survival(games: Game[]): number[] {
   return s;
 }
 
-/**
- * The histogram of the standing outposts, in the manner of waiting.ts: a row per
- * number of players, a column per setting, the bars on one scale.
- */
 function chart(games: number, rows: { players: number; outposts: number; fast: boolean; bars: number[] }[]) {
-  const COLUMNS = [
-    { title: '6 per player (the rules)', k: 6, fast: false },
-    { title: '4 per player', k: 4, fast: false },
-    { title: '4 per player, raises x2', k: 4, fast: true },
-  ];
-  const PLAYERS = [2, 3, 4, 5];
-  const [W, UNIT, GX, GY, L, T] = [215, 20, 22, 44, 104, 92];
-  const bars = (p: number, c: (typeof COLUMNS)[number]) => rows.find((w) => w.players === p && w.outposts === c.k * p && w.fast === c.fast)!.bars;
-  const width = L + COLUMNS.length * (W + GX);
-  const tops = PLAYERS.map((p) => Math.ceil(Math.max(...COLUMNS.flatMap((c) => bars(p, c)))));
-  const height = T + tops.reduce((sum, n) => sum + n * UNIT + GY, 0) + 18;
-  const step = W / 13;
-  const s: string[] = [];
-  const text = (x: number, y: number, t: string, extra = '') => s.push(`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" ${extra}>${t}</text>`);
-  text(16, 26, 'How long the outposts standing after 36 rounds have waited', 'font-size="17" font-weight="600" fill="#0b0b0b"');
-  text(16, 46, `Number of standing outposts, mean per game (${games} games). Each bar covers 3 rounds of waiting, from its left edge (0–2, 3–5, …).`);
-  text(16, 62, 'Dashed line: the longest wait possible, an outpost standing since setup. Smart and aware Navigator at every seat.');
-  COLUMNS.forEach((c, i) => text(L + i * (W + GX), T - 8, c.title, 'font-weight="600" fill="#0b0b0b"'));
-  let y0 = T - GY;
-  PLAYERS.forEach((p, row) => {
-    const H = tops[row] * UNIT;
-    y0 += GY + H;
-    text(16, y0 - H / 2, `${p} players`, 'font-weight="600" fill="#0b0b0b"');
-    text(16, y0 - H / 2 + 15, `${6 * p} / ${4 * p} / ${4 * p}`);
-    text(16, y0 - H / 2 + 30, 'outposts');
-    COLUMNS.forEach((c, i) => {
-      const x0 = L + i * (W + GX);
-      for (let g = 1; g <= tops[row]; g++) {
-        const y = y0 - g * UNIT;
-        s.push(`<line x1="${x0}" x2="${x0 + W}" y1="${y}" y2="${y}" stroke="#e1e0d9"/>`);
-        if (i === 0) text(x0 - 5, y + 4, String(g), 'text-anchor="end"');
-      }
-      bars(p, c).forEach((v, b) => {
-        if (v > 0) s.push(`<rect x="${(x0 + b * step + 1).toFixed(1)}" y="${(y0 - v * UNIT).toFixed(1)}" width="${(step - 2).toFixed(1)}" height="${(v * UNIT).toFixed(1)}" fill="#2a78d6"><title>${b * 3}–${b * 3 + 2} rounds: ${v.toFixed(2)} outposts per game (${((100 * v) / (c.k * p)).toFixed(0)}%)</title></rect>`);
-      });
-      const cap = x0 + (37 / 3) * step;
-      s.push(`<line x1="${cap.toFixed(1)}" x2="${cap.toFixed(1)}" y1="${y0 - H}" y2="${y0}" stroke="#898781" stroke-dasharray="3 3"/>`);
-      s.push(`<line x1="${x0}" x2="${x0 + W}" y1="${y0}" y2="${y0}" stroke="#898781"/>`);
-      for (let t = 0; t < 39; t += 12) text(x0 + (t / 3) * step, y0 + 15, String(t), 'text-anchor="middle"');
-    });
+  const of = (k: number, fast: boolean) => (p: number) => rows.find((w) => w.players === p && w.outposts === k * p && w.fast === fast)!.bars;
+  histogram(join(out, 'raises.svg'), {
+    title: 'How long the outposts standing after 36 rounds have waited',
+    games,
+    columns: [
+      { title: '6 per player (the rules)', bars: of(6, false), rounds: 36 },
+      { title: '4 per player', bars: of(4, false), rounds: 36 },
+      { title: '4 per player, raises x2', bars: of(4, true), rounds: 36 },
+    ],
+    label: (p) => `${6 * p} / ${4 * p} / ${4 * p}`,
   });
-  writeFileSync(
-    join(out, 'raises.svg'),
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" font-family="system-ui, sans-serif" font-size="12" fill="#52514e">\n<rect width="100%" height="100%" fill="#fcfcfb"/>\n${s.join('\n')}\n</svg>\n`,
-  );
 }
 
 if (process.argv.includes('charts')) {

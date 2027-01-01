@@ -206,6 +206,23 @@ The outposts standing on the board after 36 rounds, by how long they have waited
 
 ![Histograms of the waiting time after 36 rounds for 2–5 players: the rules, 4 outposts per player, 4 per player with faster raises](results/raises.svg)
 
+### A shorter game
+
+Could a game in this configuration be shorter than 36 rounds? `npm run lengths` (24 games per setting, about 4 minutes; [full tables](results/lengths.md)).
+
+![Histograms of the waiting time after 18, 24, 30 and 36 rounds for 2–5 players, 4 outposts per player and faster raises](results/lengths.svg)
+
+The waiting settles after about 24 rounds: the share of outposts waiting 12+ rounds hardly changes later. So it is rather the returns to the Earth that set the length of the game. In the cells: a game of 24 / 30 / 36 rounds.
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Captains with no return to the Earth, % | 19 / 2 / 0 | 25 / 0 / 0 | 23 / 1 / 0 | 22 / 1 / 0 |
+| Captains with 2 returns or more, % | 0 / 6 / 60 | 3 / 1 / 53 | 0 / 3 / 47 | 0 / 5 / 50 |
+| Credits per player | 186 / 242 / 298 | 194 / 249 / 303 | 196 / 252 / 305 | 205 / 258 / 311 |
+| Services for 32 credits or more, % | 31 / 38 / 39 | 29 / 33 / 35 | 28 / 31 / 34 | 24 / 28 / 32 |
+
+In 30 rounds almost every captain returns to the Earth exactly once, and in 24 every fourth or fifth one does not return at all.
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.
