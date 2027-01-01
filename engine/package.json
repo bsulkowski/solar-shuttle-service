@@ -27,6 +27,7 @@
     "outposts": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/outposts.ts",
     "economics": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/economics.ts",
     "waiting": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/waiting.ts",
-    "speed": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/speed.ts"
+    "speed": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/speed.ts",
+    "density": "node --experimental-strip-types --disable-warning=ExperimentalWarning bench/density.ts"
   }
 }

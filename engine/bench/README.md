@@ -157,6 +157,20 @@ Up to v0.6 the rules forbade speeds above 2. How often do players fly faster whe
 3. **Mostly across the inner rings:** about 70–90% of the fast moves. 15–34% of all fast moves go against the motion of the rings, 41–56% along it. Of the moves against it 3–11% are fast, of those within the belt about 1%.
 4. **Earnings hardly change.** Only with 5 players is the gain above two standard errors (7.4 ± 3.4).
 
+## Fewer outposts on the board
+
+A study for an observation from playtests: most flights are short hops to neighbouring outposts. Would 4 or 3 outposts per player instead of 6 make them longer? 16 games per setting, the smart and aware Navigator ([full tables](results/density.md)). In the cells: 6 / 4 / 3 outposts per player. A flight goes from one serviced outpost to the next without a visit to the Earth, measured in a straight line.
+
+| Players | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Mean distance of a flight, hexes | 2.8 / 3.0 / 3.7 | 2.3 / 2.8 / 3.3 | 1.9 / 2.7 / 2.9 | 1.9 / 2.1 / 2.6 |
+| Flights of 1 hex, % | 42 / 35 / 29 | 55 / 45 / 37 | 66 / 50 / 46 | 70 / 60 / 49 |
+| Flights to the nearest outpost, % | 69 / 67 / 66 | 70 / 66 / 59 | 75 / 64 / 62 | 76 / 69 / 62 |
+| Targets with at least 80% of the best fare per round | 1.5 / 1.4 / 1.3 | 1.5 / 1.5 / 1.4 | 1.6 / 1.6 / 1.5 | 1.7 / 1.6 / 1.5 |
+| Credits per player | 229 / 192 / 158 | 253 / 197 / 166 | 269 / 205 / 179 | 270 / 222 / 184 |
+
+The flights get longer, but the choice of a target does not get richer. What sets their length is mainly the number of outposts on the whole board: with 12 it is about 2.8 hexes, whatever the number of players.
+
 ## An economics experiment (not kept)
 
 The baselines and outposts above were measured on v0.5, with 30 rounds for every number of players. `npm run economics` compares the game length inversely proportional to the number of players (10, 7, 5, 4 Earth orbits: 60, 42, 30, 24 rounds) with v0.5, and adds two changes outside the rules on top of it: 4 outposts per player instead of 6 (2 × 10, 1 × 13, 1 × 16) and faster raises (3 neighbouring sectors per round under an independent marker: every sector once per 4 rounds instead of 6). The Navigator and the smart Navigator (trips through up to 3 outposts, raises anticipated) at every seat, 25 games per setting; a duel of the two, 5 games per setting and seating. Results in `results/economics.md`.

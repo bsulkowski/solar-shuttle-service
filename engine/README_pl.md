@@ -103,6 +103,7 @@ npm run baselines
 npm run outposts
 npm run waiting                 # także: -- 40 --agents, -- 40 --lengths
 npm run speed                   # loty z limitem prędkości 2 i bez niego; także: -- flights
+npm run density                 # mniej placówek na planszy: długość lotów
 npm run economics -- 25 plain   # także: smart, duel; potem: tables
 ```
 

@@ -157,6 +157,20 @@ Do v0.6 zasady zakazywały prędkości ponad 2. Jak często gracze latają szybc
 3. **Głównie przez pierścienie wewnętrzne:** około 70–90% szybkich ruchów. Pod prąd idzie 15–34% wszystkich szybkich ruchów, z prądem 41–56%. Z ruchów pod prąd szybkich jest 3–11%, z ruchów w samym pasie około 1%.
 4. **Zarobków prawie nie zmienia.** Tylko przy 5 graczach zysk przekracza dwa błędy standardowe (7,4 ± 3,4).
 
+## Mniej placówek na planszy
+
+Badanie dla pytania z testów z ludźmi: większość lotów to krótkie przeskoki do sąsiednich placówek. Czy 4 albo 3 placówki na gracza zamiast 6 je wydłużą? Po 16 partii na ustawienie, sprytny i czujny Nawigator ([pełne tabele](results/density.md)). W komórkach: 6 / 4 / 3 placówki na gracza. Przelot to droga między kolejnymi obsłużonymi placówkami bez wizyty na Ziemi, mierzona w linii prostej.
+
+| Gracze | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Średnia odległość przelotu, pola | 2,8 / 3,0 / 3,7 | 2,3 / 2,8 / 3,3 | 1,9 / 2,7 / 2,9 | 1,9 / 2,1 / 2,6 |
+| Przeloty o 1 pole, % | 42 / 35 / 29 | 55 / 45 / 37 | 66 / 50 / 46 | 70 / 60 / 49 |
+| Loty do najbliższej placówki, % | 69 / 67 / 66 | 70 / 66 / 59 | 75 / 64 / 62 | 76 / 69 / 62 |
+| Cele o stawce na rundę co najmniej 80% najlepszej | 1,5 / 1,4 / 1,3 | 1,5 / 1,5 / 1,4 | 1,6 / 1,6 / 1,5 | 1,7 / 1,6 / 1,5 |
+| Kredyty na gracza | 229 / 192 / 158 | 253 / 197 / 166 | 269 / 205 / 179 | 270 / 222 / 184 |
+
+Loty się wydłużają, ale wybór celu nie staje się bogatszy. O długości lotów decyduje głównie liczba placówek na całej planszy: przy 12 jest to ok. 2,8 pola niezależnie od liczby graczy.
+
 ## Eksperyment z ekonomią (nieprzyjęty)
 
 Punkty odniesienia i placówki opisane wyżej pochodzą z v0.5, z 30 rundami przy każdej liczbie graczy. `npm run economics` porównuje z v0.5 długość gry odwrotnie proporcjonalną do liczby graczy (10, 7, 5, 4 okrążenia Ziemi: 60, 42, 30, 24 rundy) i dokłada na nią dwie zmiany poza zasadami: 4 placówki na gracza zamiast 6 (2 × 10, 1 × 13, 1 × 16) i szybsze podbicia (3 sąsiednie sektory na rundę pod niezależnym wskaźnikiem: każdy sektor raz na 4 rundy zamiast 6). Nawigator i sprytny Nawigator (trasy przez najwyżej 3 placówki, przewidywanie podbić) na każdym miejscu, 25 partii na ustawienie; pojedynek obu, 5 partii na ustawienie i rozsadzenie. Wyniki w `results/economics.md`.
