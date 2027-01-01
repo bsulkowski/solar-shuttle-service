@@ -19,6 +19,7 @@ import { AWARE_NAVIGATOR, SMART_NAVIGATOR, beltLegs, navigator, type NavigatorOp
 import { runGame } from '../src/engine.ts';
 import { hexKey, length, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 const CHUNK = 4;
@@ -62,7 +63,7 @@ function game(agent: string, players: number, k: number, seed: number): Game {
   const burnt: number[] = Array(players).fill(0);
   const fuel: number[] = Array(players).fill(18);
   let served = -1;
-  const state = createGame({ players, seed, variant: { setupLevels: LEVELS[k] } });
+  const state = createGame({ players, seed, variant: { ...RULES_07, setupLevels: LEVELS[k] } });
   const outcome = runGame(state, navigator({ ...AGENTS[agent].options, onTarget: (p, t) => { target[p] = t; } }), {
     onEvent: (e) => {
       if (e.type === 'turn') fuel[e.player] = state.shuttles[e.player].fuel;

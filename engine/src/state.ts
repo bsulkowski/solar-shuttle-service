@@ -14,36 +14,37 @@ export const FULL_TANK = 18;
 export const DELIVERY = 4;
 /** Emergency refuelling in the belt, per full turn of stopover. */
 export const EMERGENCY_REFUEL = 1;
-/** Orbits of the Earth in a game: 36 rounds. */
-export const ORBITS = 6;
-/** Orbits in the longer games the players can agree on: 48 and 60 rounds. */
-export const LONGER_ORBITS: readonly number[] = [8, 10];
+/** Orbits of the Earth in a game: 30 rounds. */
+export const ORBITS = 5;
+/** Orbits in the longer games the players can agree on: 36 and 48 rounds. */
+export const LONGER_ORBITS: readonly number[] = [6, 8];
 /** Rounds per orbit of the Earth. */
 export const ROUNDS_PER_ORBIT = 6;
 export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 5;
-/** Outposts each player draws at setup, by fare level: two white, two yellow, two orange. */
-export const SETUP_LEVELS: readonly number[] = [0, 0, 1, 1, 2, 2];
+/** Outposts each player draws at setup, by fare level: two white, one yellow, one orange. */
+export const SETUP_LEVELS: readonly number[] = [0, 0, 1, 2];
 
 /**
  * Variants for comparisons outside the rules. The rules: the HSN fare table,
- * setup levels 0, 0, 1, 1, 2, 2 (fares 10, 13, 16), raises on.
+ * setup levels 0, 0, 1, 2 (fares 10, 10, 13, 16), raises on both sides.
  */
 export interface Variant {
   /** Fare by level; a raise moves one level up, and the last level stays. */
   fares: number[];
-  /** Fare levels of the outposts each player draws at setup, one per outpost; six in the rules. */
+  /** Fare levels of the outposts each player draws at setup, one per outpost; four in the rules. */
   setupLevels: number[];
   /** Whether the neutral turn raises fares. */
   raises: boolean;
-  /** Sectors raised per round, default 2. */
+  /** Sectors raised per round, default 2; with 'both-sides' as many again on the opposite side. */
   raiseSectors: number;
   /**
-   * Raised sectors chosen by the Earth (h, h+1, the rules) or by an
-   * independent marker moving raiseSectors sectors per round, so that every
-   * sector is raised once per 12 / raiseSectors rounds. 'both-sides': by the
-   * Earth and also the same number of sectors on the opposite side of the
-   * board, so that every sector is raised twice per orbit of the Earth.
+   * Raised sectors: 'both-sides', the rules, are those by the Earth (h, h+1)
+   * and the opposite ones (h+6, h+7), so that every sector is raised twice per
+   * orbit of the Earth, once per 3 rounds. 'earth': only those by the Earth,
+   * the rules up to version 0.7. 'marker': by an independent marker moving
+   * raiseSectors sectors per round, so that every sector is raised once per
+   * 12 / raiseSectors rounds.
    */
   raiseBy: 'earth' | 'marker' | 'both-sides';
   /** Orbits of the Earth in the game: ORBITS by default; LONGER_ORBITS are within the rules too. */
@@ -55,7 +56,7 @@ export const RULES_VARIANT: Readonly<Variant> = {
   setupLevels: [...SETUP_LEVELS],
   raises: true,
   raiseSectors: 2,
-  raiseBy: 'earth',
+  raiseBy: 'both-sides',
   orbits: ORBITS,
 };
 
@@ -161,7 +162,7 @@ export function createGame(options: GameOptions = {}): GameState {
     lastCounter: variant.orbits + 1,
     rounds: variant.orbits * ROUNDS_PER_ORBIT,
   };
-  // The Master starts, then the others to the left; each draws all six in turn (#P1).
+  // The Master starts, then the others to the left; each draws all four in turn (#P1).
   for (let i = 0; i < players; i++) {
     const seat = (master + i) % players;
     for (const level of state.variant.setupLevels) {

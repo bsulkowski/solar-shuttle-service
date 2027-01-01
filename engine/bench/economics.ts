@@ -30,6 +30,7 @@ import { runGame } from '../src/engine.ts';
 import { setSpeedLimit } from '../src/flight.ts';
 import { hexKey } from '../src/hex.ts';
 import { createGame, type Variant } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 setSpeedLimit(2); // the rules of the time, up to version 0.6
 
@@ -126,7 +127,7 @@ function setting(variant: Partial<Variant>, players: number, games: number, seat
 
 /** One setting: a row of measures, or for the duel the mean credits of both kinds. */
 function run(agent: string, variantName: string, players: number, games: number): Record<string, unknown> {
-  const variant = { orbits: NORMALIZED[players], ...VARIANTS[variantName].variant };
+  const variant = { ...RULES_07, orbits: NORMALIZED[players], ...VARIANTS[variantName].variant };
   if (agent !== 'duel') return { variant: variantName, players, ...setting(variant, players, games, AGENTS[agent].seats) };
   // Seats 0 and 1 smart, the rest plain, every seating rotated, so both kinds
   // sit everywhere; 2 players: 1 against 1.

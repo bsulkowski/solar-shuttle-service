@@ -23,6 +23,7 @@ import { runGame } from '../src/engine.ts';
 import { NO_SPEED_LIMIT, orbit, setSpeedLimit, turns } from '../src/flight.ts';
 import { ZERO, add, alongRing, clock, crossed, earthHex, hexKey, length, ring, ringHexes, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 /** The limit of the rules up to version 0.6. */
@@ -77,7 +78,7 @@ function game(style: string, players: number, limit: number, seed: number): Game
   const open: number[] = Array(players).fill(0);
   const last: ('earth' | 'outpost')[] = Array(players).fill('earth');
   const count = (w: Where, n: number) => { if (n) where[w] = (where[w] ?? 0) + n; };
-  const outcome = runGame(createGame({ players, seed }), navigator({ ...SMART_NAVIGATOR, ...AWARE_NAVIGATOR, ...STYLES[style].options }), {
+  const outcome = runGame(createGame({ players, seed, variant: RULES_07 }), navigator({ ...SMART_NAVIGATOR, ...AWARE_NAVIGATOR, ...STYLES[style].options }), {
     onEvent: (e) => {
       if (e.type === 'flight') {
         const v = { q: e.to.q - e.begin.q, r: e.to.r - e.begin.r };

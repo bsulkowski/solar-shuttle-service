@@ -112,7 +112,7 @@ function log(lang: Lang): string {
   const out = [t.head, `## ${t.setup}\n`, t.setupHead];
   SETUP.forEach((line, p) => {
     const f = line.split(' ');
-    out.push(`| ${CAPTAINS[p]} | ${f[0]}, ${f[1]} | ${f[2]}, ${f[3]} | ${f[4]}, ${f[5]} |`);
+    out.push(`| ${CAPTAINS[p]} | ${f[0]}, ${f[1]} | ${f[2]} | ${f[3]} |`);
   });
   for (const r of rounds) {
     const s = r.neutral;

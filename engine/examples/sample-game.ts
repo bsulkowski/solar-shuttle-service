@@ -1,6 +1,6 @@
-// The example game of the rules: 4 captains, 36 rounds, every turn and every
+// The example game of the rules: 4 captains, 30 rounds, every turn and every
 // draw written out, so it does not depend on any agent. It grew out of a game
-// of Navigators (seed 354); some turns were changed by hand to show more of the
+// of Navigators (seed 205); some turns were changed by hand to show more of the
 // rules. replay() plays it on the engine, which checks that every turn is legal.
 //
 //   npm run example     writes the turn logs and the data for visualization
@@ -10,92 +10,80 @@ import type { Change, GameEvent, GameState, Hex } from '../src/index.ts';
 
 export const CAPTAINS = ['Ada', 'Bruno', 'Celina', 'Daniel'] as const;
 
-/** Outposts drawn at setup, by captain: two white, two yellow, two orange each. */
+/** Outposts drawn at setup, by captain: two white, one yellow, one orange each. */
 export const SETUP: readonly string[] = [
-  '3/2 2/2 2/7 12/8 1/5 9/5', // Ada
-  '6/6 3/7 5/6 5/1 11/3 10/4', // Bruno
-  '6/3 8/3 3/3 10/7 3/8 11/1', // Celina
-  '12/6 4/6 1/2 10/6 12/7 4/8', // Daniel
+  '11/6 10/5 8/4 2/1', // Ada
+  '1/2 12/6 6/6 5/8', // Bruno
+  '12/1 2/2 2/4 7/8', // Celina
+  '2/8 12/4 4/3 5/1', // Daniel
 ];
 
 /** One line per round: the speed changes before/after the move, by captain. */
 export const TURNS: readonly string[] = [
-  'W/-   NW/-  NW/-  W/-', // 1
-  '-/-   NE/-  -/SE  NE/-', // 2
-  '-/E   SW/SE NW/-  -/SE', // 3
-  'NE/-  W/E   SW/E  E/-', // 4
-  'SE/W  -/E   E/-   NE/-', // 5
-  'NE/-  E/-   E/-   -/-', // 6
-  'E/-   -/-   -/-   W/SW', // 7
-  '-/-   W/W   W/W   E/W', // 8
-  'SE/-  SE/-  E/W   E/W', // 9
-  'SW/-  -/-   SE/-  SW/E', // 10
-  'SW/-  -/NW  -/NW  SE/-', // 11
-  'NW/NW SE/-  SW/-  -/-', // 12
-  'SE/NW -/NW  SW/-  NW/NW', // 13
-  '-/-   SE/-  -/-   -/-', // 14
-  '-/W   -/NW  -/NE  W/-', // 15
-  'W/-   SW/NE NW/E  -/-', // 16
-  '-/E   -/-   SE/-  SE/NE', // 17
-  'E/SW  -/-   SW/-  -/SW', // 18
-  '-/E   SW/-  SW/NE SW/E', // 19
-  'SE/-  NE/-  NE/NW E/-', // 20
-  'NW/NW -/-   -/-   NW/NW', // 21
-  'E/W   -/-   W/E   W/-', // 22
-  'NE/SW W/E   -/NW  SE/NE', // 23
-  'E/W   -/-   W/-   NW/-', // 24
-  'NE/-  -/-   -/-   -/SE', // 25
-  'W/SE  SE/NW -/-   SW/NE', // 26
-  '-/-   -/-   SE/E  W/E', // 27
-  'W/-   -/-   E/W   NE/-', // 28
-  '-/E   W/-   NW/-  -/-', // 29
-  'E/-   -/-   -/-   -/SW', // 30
-  'NW/SW -/E   -/SE  SE/NW', // 31
-  'E/W   -/-   W/-   NW/-', // 32
-  'E/W   -/-   -/E   -/SE', // 33
-  'SE/NW W/E   -/-   -/-', // 34
-  'SE/-  -/-   SE/NW SE/-', // 35
-  '-/NW  -/-   -/-   NE/W', // 36
+  '-/-   SW/W  -/-   SW/W', // 1
+  'SE/-  W/E   SE/-  -/-', // 2
+  '-/-   E/NE  -/-   NE/E', // 3
+  'NE/W  E/E   W/-   SE/-', // 4
+  'NW/E  SW/W  W/-   E/-', // 5
+  'NE/-  W/NE  E/NE  -/-', // 6
+  'SW/SW NE/-  NE/-  W/NW', // 7
+  'W/E   NE/-  -/SW  NE/NE', // 8
+  'NW/SE SE/SW NW/-  NW/-', // 9
+  'NW/SE SW/-  -/-   SW/-', // 10
+  'SW/-  -/NW  E/-   SW/-', // 11
+  'E/NW  -/-   NW/-  -/SE', // 12
+  'NE/-  -/-   -/SW  NE/SW', // 13
+  '-/SW  E/W   SW/-  -/-', // 14
+  'NW/-  -/-   -/-   SW/-', // 15
+  '-/SE  -/-   -/-   E/-', // 16
+  'W/E   SW/NE SE/-  -/-', // 17
+  'E/E   -/-   -/NE  -/NW', // 18
+  'SE/-  -/-   SE/-  NE/-', // 19
+  '-/NW  SW/NE -/-   E/-', // 20
+  'W/W   -/-   -/-   E/W', // 21
+  'SE/-  -/-   NW/-  W/SW', // 22
+  '-/-   NE/-  NE/-  SE/-', // 23
+  '-/-   -/-   W/-   SW/-', // 24
+  '-/NW  -/SW  SE/SW SE/NW', // 25
+  'NW/-  -/-   SW/-  NW/NE', // 26
+  'SE/-  -/-   NE/NE SW/-', // 27
+  'W/-   -/-   W/E   SW/NE', // 28
+  '-/E   W/-   E/-   NW/E', // 29
+  '-/-   SE/NE -/W   -/-', // 30
 ];
 
 /** One line per round: the fields of the outposts drawn after services, in order. */
 export const DRAWS: readonly string[] = [
   '', // 1
-  '7/6', // 2
-  '8/8 2/4 11/3', // 3
-  '12/5 10/2 7/3', // 4
-  '2/8', // 5
-  '', // 6
-  '4/5', // 7
-  '9/2 8/7 7/2', // 8
-  '5/2 11/1', // 9
-  '', // 10
-  '4/4 8/1', // 11
-  '1/7', // 12
-  '10/2 1/2 12/6', // 13
-  '', // 14
-  '4/7', // 15
-  '7/7', // 16
-  '', // 17
-  '', // 18
+  '', // 2
+  '1/7 7/3', // 3
+  '3/7', // 4
+  '', // 5
+  '6/2 4/6', // 6
+  '6/1 4/1', // 7
+  '12/8 8/3', // 8
+  '3/8', // 9
+  '7/8', // 10
+  '5/3', // 11
+  '3/6', // 12
+  '7/1', // 13
+  '3/1 10/8', // 14
+  '', // 15
+  '12/1', // 16
+  '7/3 10/2', // 17
+  '8/1', // 18
   '', // 19
-  '12/3 2/7', // 20
-  '6/1 1/8', // 21
-  '3/2 12/2', // 22
-  '8/2 4/1 6/4', // 23
-  '6/6 11/7', // 24
-  '6/3', // 25
-  '12/8 1/3 3/3', // 26
-  '10/1 1/5', // 27
-  '7/1', // 28
-  '', // 29
-  '', // 30
-  '7/2 11/2 2/1', // 31
-  '8/4', // 32
-  '9/6 2/2', // 33
-  '6/8 2/8', // 34
-  '1/6', // 35
-  '8/3 7/5', // 36
+  '2/7', // 20
+  '7/2', // 21
+  '4/7', // 22
+  '', // 23
+  '', // 24
+  '4/3 10/7', // 25
+  '8/8', // 26
+  '12/5 8/3', // 27
+  '11/1 8/6', // 28
+  '6/3 9/8', // 29
+  '2/2 9/7', // 30
 ];
 
 export interface Round {

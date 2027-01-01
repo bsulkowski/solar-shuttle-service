@@ -32,6 +32,7 @@ import { runGame } from '../src/engine.ts';
 import { setSpeedLimit } from '../src/flight.ts';
 import { hexKey } from '../src/hex.ts';
 import { createGame, type Variant } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 setSpeedLimit(2); // the rules of the time, up to version 0.6
 
@@ -106,7 +107,7 @@ interface Game {
 
 /** Plays one game of the given number of rounds; the ages at the given rounds, the last one included. */
 function game({ variant, options }: Setting, players: number, seed: number, rounds: number, snapshots: number[]): Game {
-  const state = createGame({ players, seed, variant: { ...variant, orbits: rounds / 6 } });
+  const state = createGame({ players, seed, variant: { ...RULES_07, ...variant, orbits: rounds / 6 } });
   const drawn = new Map(state.outposts.map((o) => [hexKey(o.hex), 0]));
   const targets: (number | null)[] = Array(players).fill(null);
   const ages: number[][] = [];

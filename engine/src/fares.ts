@@ -1,8 +1,9 @@
 // Fares (rules "Fares"): levels with fares from Human Scale Numbers. A raise
 // moves an outpost one level up. The first twelve levels are marked by the
 // colour of the outpost piece and its ring (white → yellow → orange → white with
-// the next ring up, and after the purple ring both); a game of 36 rounds needs
-// nine. The levels above have no marking: they do not happen in practice.
+// the next ring up, and after the purple ring both); the card of the
+// licence shows them all. The levels above have no marking: they do not happen in
+// practice.
 
 export const FARES: readonly number[] = [
   10, 13, 16, 20, 25, 32, 40, 50, 64, 80, 100, 125, 160, 200, 250, 320, 400, 500, 640, 800, 1000,

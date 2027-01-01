@@ -19,6 +19,7 @@ import { runGame } from '../src/engine.ts';
 import { setSpeedLimit } from '../src/flight.ts';
 import { hexKey } from '../src/hex.ts';
 import { createGame, type Variant } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 const games = Number(process.argv[2] ?? 50);
 setSpeedLimit(2); // the rules of the time, up to version 0.6
@@ -63,7 +64,7 @@ for (const [name, { variant }] of Object.entries(VARIANTS)) {
     let survivors = 0;
     let credits = 0;
     for (let i = 0; i < games; i++) {
-      const state = createGame({ players, seed: i, variant: { orbits: 5, ...variant } });
+      const state = createGame({ players, seed: i, variant: { ...RULES_07, orbits: 5, ...variant } });
       const drawn = new Map(state.outposts.map((o) => [hexKey(o.hex), 0]));
       const o = runGame(state, navigator(), {
         onEvent: (e) => {

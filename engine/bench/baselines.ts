@@ -19,6 +19,7 @@ import { runGame } from '../src/engine.ts';
 import { setSpeedLimit } from '../src/flight.ts';
 import { FARES } from '../src/fares.ts';
 import { createGame } from '../src/state.ts';
+import { RULES_07 } from './rules07.ts';
 
 const games = Number(process.argv[2] ?? 100);
 setSpeedLimit(2); // the rules of the time, up to version 0.6
@@ -80,7 +81,7 @@ for (const [name, make] of Object.entries(AGENTS)) {
     const start = performance.now();
     for (let i = 0; i < games; i++) {
       const agent = make(i);
-      const o = runGame(createGame({ players, seed: i, variant: { orbits: 5 } }), agent, {
+      const o = runGame(createGame({ players, seed: i, variant: { ...RULES_07, orbits: 5 } }), agent, {
         onEvent: (e) => {
           if (e.type === 'service') {
             fareCounts.set(e.fare, (fareCounts.get(e.fare) ?? 0) + 1);

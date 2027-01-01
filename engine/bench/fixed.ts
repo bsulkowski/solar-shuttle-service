@@ -30,6 +30,7 @@ import { runGame } from '../src/engine.ts';
 import { hexKey, length, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
 import { histogram } from './histogram.ts';
+import { RULES_07 } from './rules07.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 const CHUNK = 4;
@@ -60,7 +61,7 @@ interface Game {
 
 function game(players: number, outposts: number, fast: boolean, seed: number): Game {
   const g: Game = { served: [], standing: [], legs: [], nearest: 0, rings: [0, 0, 0, 0, 0], top: 0, credits: [], returns: 0, lost: 0 };
-  const state = createGame({ players, seed, variant: { setupLevels: [], ...(fast ? { raiseBy: 'both-sides' as const } : {}) } });
+  const state = createGame({ players, seed, variant: { ...RULES_07, setupLevels: [], ...(fast ? { raiseBy: 'both-sides' as const } : {}) } });
   // White, yellow and orange in equal numbers.
   for (let i = 0; i < outposts; i++) drawOutpost(state, i % 3);
   const drawn = new Map(state.outposts.map((o) => [hexKey(o.hex), 0]));

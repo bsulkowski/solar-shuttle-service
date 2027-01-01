@@ -22,6 +22,7 @@ import { runGame } from '../src/engine.ts';
 import { hexKey, length, type Hex } from '../src/hex.ts';
 import { createGame } from '../src/state.ts';
 import { bars, histogram } from './histogram.ts';
+import { RULES_07 } from './rules07.ts';
 
 const out = join(dirname(fileURLToPath(import.meta.url)), 'results');
 const CHUNK = 4;
@@ -43,7 +44,7 @@ interface Game {
 
 function game(players: number, rounds: number, seed: number): Game {
   const g: Game = { ages: [], credits: [], returns: [], fares: [], legs: [], deliveries: 0 };
-  const state = createGame({ players, seed, variant: { setupLevels: [], raiseBy: 'both-sides', orbits: rounds / 6 } });
+  const state = createGame({ players, seed, variant: { ...RULES_07, setupLevels: [], raiseBy: 'both-sides', orbits: rounds / 6 } });
   for (let i = 0; i < 4 * players; i++) drawOutpost(state, i % 3);
   const drawn = new Map(state.outposts.map((o) => [hexKey(o.hex), 0]));
   const last: ([Hex, number] | null)[] = Array(players).fill(null);

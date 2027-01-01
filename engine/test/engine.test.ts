@@ -36,12 +36,12 @@ describe('setup', () => {
     }
   });
 
-  it('draws 6 outposts per player, two of each colour, on distinct belt hexes', () => {
+  it('draws 4 outposts per player, two white, one yellow, one orange, on distinct belt hexes', () => {
     for (let players = 2; players <= 5; players++) {
       const s = createGame({ players, seed: players });
-      assert.equal(s.outposts.length, 6 * players);
-      for (const level of [0, 1, 2]) assert.equal(s.outposts.filter((o) => o.level === level).length, 2 * players);
-      assert.equal(new Set(s.outposts.map((o) => `${o.hex.q},${o.hex.r}`)).size, 6 * players);
+      assert.equal(s.outposts.length, 4 * players);
+      for (const level of [0, 1, 2]) assert.equal(s.outposts.filter((o) => o.level === level).length, (level ? 1 : 2) * players);
+      assert.equal(new Set(s.outposts.map((o) => `${o.hex.q},${o.hex.r}`)).size, 4 * players);
       assert.ok(s.outposts.every((o) => beltField(o.hex)));
     }
   });
@@ -62,12 +62,12 @@ describe('setup', () => {
 });
 
 describe('rounds', () => {
-  it('last 6 Earth orbits for every number of players', () => {
-    for (const players of [2, 3, 4, 5]) assert.equal(runGame(createGame({ players, seed: 1 }), stayer).rounds, 36);
+  it('last 5 Earth orbits for every number of players', () => {
+    for (const players of [2, 3, 4, 5]) assert.equal(runGame(createGame({ players, seed: 1 }), stayer).rounds, 30);
   });
 
-  it('last 8 or 10 orbits in the longer games; the counter shows 9 or 11 at the end', () => {
-    assert.deepEqual(LONGER_ORBITS, [8, 10]);
+  it('last 6 or 8 orbits in the longer games; the counter shows 7 or 9 at the end', () => {
+    assert.deepEqual(LONGER_ORBITS, [6, 8]);
     for (const orbits of LONGER_ORBITS) {
       const s = createGame({ players: 2, seed: 1, variant: { orbits } });
       assert.equal(runGame(s, stayer).rounds, orbits * 6);
@@ -75,9 +75,9 @@ describe('rounds', () => {
     }
   });
 
-  it('raise no fare above 64 in 36 rounds, and above 125 only in 60', () => {
-    // Nobody services anything: the orange outposts from setup go up once per orbit.
-    for (const [orbits, top] of [[6, 64], [8, 100], [10, 160]]) {
+  it('raise an outpost that nobody services twice per orbit, in 30 rounds up to 160', () => {
+    // The orange outposts from setup, 10, 12 and 16 levels up.
+    for (const [orbits, top] of [[5, 160], [6, 250], [8, 640]]) {
       const s = createGame({ players: 5, seed: 1, variant: { orbits } });
       runGame(s, stayer);
       assert.equal(Math.max(...s.outposts.map((o) => fare(o.level))), top);
@@ -87,31 +87,34 @@ describe('rounds', () => {
     assert.deepEqual([fare(11), pieceColour(11), ringColour(11), ringColour(12)], [125, 'orange', 'red and purple', null]);
   });
 
-  it('of a game: the Earth orbits 6 times, the counter turns to 7, the token goes left', () => {
+  it('of a game: the Earth orbits 5 times, the counter turns to 6, the token goes left', () => {
     const { events, onEvent } = recorder();
     const s = createGame({ players: 4, seed: 3, firstMaster: 1 });
     const out = runGame(s, stayer, { onEvent });
-    assert.equal(out.rounds, 36);
+    assert.equal(out.rounds, 30);
     const neutral = events.flatMap((e) => (e.type === 'neutral-turn' ? [e] : []));
-    assert.equal(neutral.length, 36);
+    assert.equal(neutral.length, 30);
     assert.deepEqual(neutral.slice(0, 7).map((e) => hourOf(e.earth)), [11, 9, 7, 5, 3, 1, 11]);
     assert.deepEqual(
       neutral.filter((e, i) => e.counter !== (neutral[i - 1]?.counter ?? 1)).map((e) => e.round),
-      [6, 12, 18, 24, 30, 36],
+      [6, 12, 18, 24, 30],
     );
-    assert.equal(neutral.at(-1)!.counter, 7);
+    assert.equal(neutral.at(-1)!.counter, 6);
     assert.deepEqual(neutral.slice(0, 3).map((e) => [e.by, e.master]), [[1, 2], [2, 3], [3, 0]]);
     // The new holder plays first, the Master who did the neutral turn last.
     const firstRound = events.filter((e) => e.type === 'turn' && e.round === 1).map((e) => (e.type === 'turn' ? e.player : -1));
     assert.deepEqual(firstRound, [2, 3, 0, 1]);
   });
 
-  it('raise the fares in sectors h and h+1 when the Earth is at h o’clock', () => {
-    const s = bare([10, 11, 12, 1].map((sector) => ({ hex: beltHex(sector, 2)!, level: 0 })));
+  it('raise the fares in sectors h and h+1, and the opposite ones, when the Earth is at h o’clock', () => {
+    const s = bare(Array.from({ length: 12 }, (_, i) => ({ hex: beltHex(i + 1, 2)!, level: 0 })));
+    const raised = (level: number) => s.outposts.flatMap((o, i) => (o.level === level ? [i + 1] : []));
     rounds(s, stayer, 1); // the Earth moves to 11 o'clock
-    assert.deepEqual(s.outposts.map((o) => o.level), [0, 1, 1, 0]);
-    rounds(s, stayer, 5); // back at 1 o'clock: sectors 1 and 2
-    assert.deepEqual(s.outposts.map((o) => o.level), [1, 1, 1, 1]);
+    assert.deepEqual(raised(1), [5, 6, 11, 12]);
+    rounds(s, stayer, 2); // 9 and 7 o'clock: every sector once in 3 rounds
+    assert.equal(raised(1).length, 12);
+    rounds(s, stayer, 3); // back at 1 o'clock
+    assert.equal(raised(2).length, 12);
   });
 
   it('move a shuttle at the station together with the Earth', () => {
@@ -148,7 +151,8 @@ describe('flights and docking', () => {
     force(s, 8, 8);
     rounds(s, script(1, [['W', 'E']]), 1);
     const sh = s.shuttles[1];
-    assert.deepEqual([sh.credits, sh.fuel, sh.v, sh.stats.services], [13, 8, DIRS.E, 1]);
+    // In round 1 the Earth at 11 o'clock also raises sectors 5 and 6, on the opposite side.
+    assert.deepEqual([sh.credits, sh.fuel, sh.v, sh.stats.services], [fare(2), 8, DIRS.E, 1]);
   });
 
   it('pays nothing and leaves the outpost without the licence card', () => {
@@ -231,7 +235,7 @@ describe('variants outside the rules', () => {
     assert.deepEqual(s.outposts.map((o) => o.level), before);
     const v = createGame().variant;
     assert.deepEqual(v.fares.slice(0, 12), [10, 13, 16, 20, 25, 32, 40, 50, 64, 80, 100, 125]);
-    assert.deepEqual([v.setupLevels, v.raises, v.raiseSectors, v.raiseBy], [[0, 0, 1, 1, 2, 2], true, 2, 'earth']);
+    assert.deepEqual([v.setupLevels, v.raises, v.raiseSectors, v.raiseBy], [[0, 0, 1, 2], true, 2, 'both-sides']);
   });
 
   it('raise 3 sectors per round by a marker: every sector once per 4 rounds', () => {
@@ -244,7 +248,7 @@ describe('variants outside the rules', () => {
   });
 
   it('a marker over 2 sectors raises the same sectors as the Earth', () => {
-    const a = createGame({ players: 3, seed: 9 });
+    const a = createGame({ players: 3, seed: 9, variant: { raiseBy: 'earth' } });
     const b = createGame({ players: 3, seed: 9, variant: { raiseBy: 'marker' } });
     rounds(a, stayer, 13);
     rounds(b, stayer, 13);
@@ -252,7 +256,7 @@ describe('variants outside the rules', () => {
   });
 
   it('can set the number of orbits', () => {
-    assert.equal(runGame(createGame({ players: 2, variant: { orbits: 5 } }), stayer).rounds, 30);
+    assert.equal(runGame(createGame({ players: 2, variant: { orbits: 7 } }), stayer).rounds, 42);
   });
 });
 
@@ -269,7 +273,7 @@ describe('whole games', () => {
               assert.ok(sh.fuel >= length(sh.v) && sh.fuel <= FULL_TANK, 'fuel within 0–18 and at least the speed');
               assert.ok(ring(sh.pos) >= 2 && ring(sh.pos) <= 6);
             }
-            if (e.type !== 'service') assert.equal(s.outposts.length, 6 * players); // the new one follows the service
+            if (e.type !== 'service') assert.equal(s.outposts.length, 4 * players); // the new one follows the service
           },
         });
         assert.equal(out.rounds, s.rounds);
@@ -314,14 +318,19 @@ describe('whole games', () => {
   });
 });
 
-describe('a variant outside the rules: raises on both sides', () => {
-  it('raises every sector twice per orbit: by the Earth and on the opposite side', () => {
-    const state = createGame({ variant: { raiseBy: 'both-sides' } });
+describe('raised sectors', () => {
+  it('cover every sector twice per orbit: by the Earth and on the opposite side', () => {
+    const state = createGame();
     const rounds = [1, 2, 3, 4, 5, 6].map((n) => raisedSectors(state, n));
     for (const sectors of rounds) {
       assert.equal(new Set(sectors).size, 4);
       assert.deepEqual(sectors.slice(2), sectors.slice(0, 2).map((s) => ((s + 5) % 12) + 1));
     }
     for (let s = 1; s <= 12; s++) assert.equal(rounds.flat().filter((x) => x === s).length, 2);
+  });
+
+  it('in a variant, the rules up to 0.7, are only the two by the Earth', () => {
+    const state = createGame({ variant: { raiseBy: 'earth' } });
+    assert.deepEqual([1, 2, 6].map((n) => raisedSectors(state, n)), [[11, 12], [9, 10], [1, 2]]);
   });
 });
