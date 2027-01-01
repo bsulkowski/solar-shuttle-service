@@ -165,6 +165,7 @@ A study for an observation from playtests: most flights are short hops to neighb
 |---|---|---|---|---|
 | Mean distance of a flight, hexes | 2.8 / 3.0 / 3.7 | 2.3 / 2.8 / 3.3 | 1.9 / 2.7 / 2.9 | 1.9 / 2.1 / 2.6 |
 | Flights of 1 hex, % | 42 / 35 / 29 | 55 / 45 / 37 | 66 / 50 / 46 | 70 / 60 / 49 |
+| Flights of 1 hex, % of the time of all flights | 19 / 16 / 11 | 31 / 23 / 17 | 40 / 25 / 21 | 43 / 34 / 25 |
 | Flights to the nearest outpost, % | 69 / 67 / 66 | 70 / 66 / 59 | 75 / 64 / 62 | 76 / 69 / 62 |
 | Targets with at least 80% of the best fare per round | 1.5 / 1.4 / 1.3 | 1.5 / 1.5 / 1.4 | 1.6 / 1.6 / 1.5 | 1.7 / 1.6 / 1.5 |
 | Credits per player | 229 / 192 / 158 | 253 / 197 / 166 | 269 / 205 / 179 | 270 / 222 / 184 |

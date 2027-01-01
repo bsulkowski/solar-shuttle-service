@@ -153,6 +153,11 @@ if (process.argv[2] === 'part') {
       distance: r(mean(legs.map((l) => l.distance)), 2),
       error: r(Math.sqrt(mean(byGame.map((x) => (x - m) ** 2)) / Math.max(1, games.length - 1)), 2),
       distances: [1, 2, 3, 4, 5].map((d) => r(share(legs.map((l) => (d === 5 ? l.distance >= 5 : l.distance === d))), 0)),
+      // By distance, 1–12 hexes: the number of flights, and the rounds they took.
+      histogram: Array.from({ length: 12 }, (_, d) => {
+        const some = legs.filter((l) => l.distance === d + 1);
+        return [some.length, some.reduce((a, l) => a + l.rounds, 0)];
+      }),
       under: r((100 * games.reduce((a, g) => a + g.under, 0)) / Math.max(1, legs.length)),
       rounds: r(mean(legs.map((l) => l.rounds)), 2),
       fuel: r(mean(legs.map((l) => l.fuel)), 2),
@@ -174,6 +179,15 @@ if (process.argv[2] === 'part') {
     '| Navigator | Players | Per player | Outposts | Distance, hexes | 1 / 2 / 3 / 4 / 5+ hexes, % | Rounds | Fuel | To the nearest, % | Good targets | Only one, % | Lost to another |',
     '|---|---|---|---|---|---|---|---|---|---|---|---|',
     ...rows.map((w) => `| ${AGENTS[w.agent].label} | ${w.players} | ${w.k} | ${w.outposts} | ${w.distance} ± ${w.error} | ${w.distances.join(' / ')} | ${w.rounds} | ${w.fuel} | ${w.nearest} | ${w.good} | ${w.single} | ${w.lost} |`),
+    '', 'By distance, % of the flights and, after the slash, % of the time of all flights. The last column: rounds per captain and game spent on these flights, out of 36.', '',
+    '| Navigator | Players | Per player | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9+ | Rounds |',
+    '|---|---|---|---|---|---|---|---|---|---|---|---|---|',
+    ...rows.map((w) => {
+      const sum = (i: number, from = 0) => w.histogram.slice(from).reduce((a, h) => a + h[i], 0);
+      const cell = (n: number, t: number) => `${r((100 * n) / sum(0), 0)} / ${r((100 * t) / sum(1), 0)}`;
+      const cells = [...w.histogram.slice(0, 8).map((h) => cell(h[0], h[1])), cell(sum(0, 8), sum(1, 8))];
+      return `| ${AGENTS[w.agent].label} | ${w.players} | ${w.k} | ${cells.join(' | ')} | ${r(sum(1) / (count * w.players))} |`;
+    }),
     '', 'Per captain and game:', '',
     '| Navigator | Players | Per player | Credits | Services | Mean fare | Returns to the Earth | Emergency deliveries | Emergency refuelling, rounds |',
     '|---|---|---|---|---|---|---|---|---|',

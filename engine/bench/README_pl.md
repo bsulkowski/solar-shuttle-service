@@ -165,6 +165,7 @@ Badanie dla pytania z testów z ludźmi: większość lotów to krótkie przesko
 |---|---|---|---|---|
 | Średnia odległość przelotu, pola | 2,8 / 3,0 / 3,7 | 2,3 / 2,8 / 3,3 | 1,9 / 2,7 / 2,9 | 1,9 / 2,1 / 2,6 |
 | Przeloty o 1 pole, % | 42 / 35 / 29 | 55 / 45 / 37 | 66 / 50 / 46 | 70 / 60 / 49 |
+| Przeloty o 1 pole, % czasu wszystkich przelotów | 19 / 16 / 11 | 31 / 23 / 17 | 40 / 25 / 21 | 43 / 34 / 25 |
 | Loty do najbliższej placówki, % | 69 / 67 / 66 | 70 / 66 / 59 | 75 / 64 / 62 | 76 / 69 / 62 |
 | Cele o stawce na rundę co najmniej 80% najlepszej | 1,5 / 1,4 / 1,3 | 1,5 / 1,5 / 1,4 | 1,6 / 1,6 / 1,5 | 1,7 / 1,6 / 1,5 |
 | Kredyty na gracza | 229 / 192 / 158 | 253 / 197 / 166 | 269 / 205 / 179 | 270 / 222 / 184 |
